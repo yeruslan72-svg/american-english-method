@@ -1,0 +1,77 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/ocean-vuong.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Ocean Vuong — Contemporary American Poetry" description="Discover Ocean Vuong, Vietnamese American poet and novelist, with guided poetry study, historical context, vocabulary, and free English-learning resources.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">CONTEMPORARY AMERICAN POETRY</span>
+        <span class="source-path">OCEAN VUONG · BORN 1988</span>
+      </div>
+      <figure class="vuong-hero">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ocean_Vuong_%28cropped%29.jpg/500px-Ocean_Vuong_%28cropped%29.jpg" alt="Poet Ocean Vuong speaking into a microphone at a literary event" loading="eager" fetchpriority="high" />
+        <figcaption>
+          Ocean Vuong, photographed at a literary event on August 4, 2019. Photograph by Slowking4, cropped from the original image. Creative Commons Attribution-ShareAlike 2.0 (CC BY-SA 2.0).
+          <a href="https://commons.wikimedia.org/wiki/File:Ocean_Vuong_(cropped).jpg" target="_blank" rel="noreferrer">View the image record and licence</a>.
+        </figcaption>
+      </figure>
+      <section class="vuong-gallery" aria-labelledby="vuong-gallery-title">
+        <h2 id="vuong-gallery-title">A historical image connected with “Aubade with Burning City”</h2>
+        <p class="gallery-intro">This U.S. Marine Corps photograph documents Vietnamese refugees boarding a helicopter in Saigon on April 29, 1975, during the final evacuation. It provides historical context for the poem; it is not an illustration made for the poem.</p>
+        <figure>
+          <a href="https://commons.wikimedia.org/wiki/File:Evacuation_from_LZ39.jpg" target="_blank" rel="noreferrer">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Evacuation_from_LZ39.jpg/330px-Evacuation_from_LZ39.jpg" alt="Vietnamese refugees boarding a U.S. Marine Corps helicopter in Saigon on April 29, 1975" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>Saigon evacuation, April 29, 1975</strong>
+            Official U.S. Marine Corps photograph. Public domain as a work of the U.S. federal government.
+            <a href="https://commons.wikimedia.org/wiki/File:Evacuation_from_LZ39.jpg" target="_blank" rel="noreferrer">Image source and rights information</a>.
+          </figcaption>
+        </figure>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details>
+          <summary>In this feature</summary>
+          <ol>
+            {headings.map((heading) => (
+              <li class:list={{ "toc-subsection": heading.level === 3 }}>
+                <a href={"#" + heading.id}>{heading.text}</a>
+              </li>
+            ))}
+          </ol>
+        </details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.vuong-hero{max-width:560px;margin:2rem auto 2.5rem}
+.vuong-hero img{display:block;width:100%;max-height:680px;object-fit:contain;background:#f1eee8}
+.vuong-hero figcaption,.vuong-gallery figcaption{margin-top:10px;color:#727b86;font-size:12px;line-height:1.7}
+.vuong-hero figcaption a,.vuong-gallery figcaption a{display:inline-block;margin-left:4px;color:#8b6b32;text-decoration:underline;text-underline-offset:3px}
+.vuong-gallery{margin:2.8rem auto 2rem;padding:28px;background:#f7f5f0;border:1px solid #e5e0d6}
+.vuong-gallery h2{margin:0 0 8px;color:#172538;font:600 27px "Playfair Display",serif}
+.gallery-intro{max-width:790px;color:#596574;line-height:1.7}
+.vuong-gallery figure{max-width:760px;margin:22px auto 0}
+.vuong-gallery figure>a{display:flex;align-items:center;justify-content:center;max-height:520px;overflow:hidden;background:#e9e8e4}
+.vuong-gallery img{display:block;width:100%;max-height:520px;object-fit:contain}
+.vuong-gallery figcaption strong{display:block;color:#253448;font-size:14px;margin-bottom:4px}
+@media(max-width:700px){.vuong-gallery{padding:20px}}
+</style>
