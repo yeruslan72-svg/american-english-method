@@ -1,0 +1,77 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/tracy-k-smith.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Tracy K. Smith — Contemporary American Poetry" description="Discover Tracy K. Smith, Pulitzer Prize-winning poet and former U.S. Poet Laureate, with guided poetry study and free English-learning resources.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">CONTEMPORARY AMERICAN POETRY</span>
+        <span class="source-path">TRACY K. SMITH · BORN 1972</span>
+      </div>
+      <figure class="smith-hero">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tracy_K_Smith_-_2017_%28cropped%29.jpeg/500px-Tracy_K_Smith_-_2017_%28cropped%29.jpeg" alt="Tracy K. Smith, U.S. Poet Laureate, in a Library of Congress portrait photograph from 2017" loading="eager" fetchpriority="high" />
+        <figcaption>
+          Tracy K. Smith, U.S. Poet Laureate, at the Library of Congress in September 2017. Original photograph by Shawn Miller, Library of Congress; cropped derivative by Innisfree987. Public domain; the Library of Congress records no known copyright restrictions.
+          <a href="https://commons.wikimedia.org/wiki/File:Tracy_K_Smith_-_2017_%28cropped%29.jpeg" target="_blank" rel="noreferrer">View the image record and rights information</a>.
+        </figcaption>
+      </figure>
+      <section class="smith-gallery" aria-labelledby="smith-gallery-title">
+        <h2 id="smith-gallery-title">Tracy K. Smith with fellow poets at the 2025 National Book Festival</h2>
+        <p class="gallery-intro">A recent public-event photograph brings Smith together with fellow poets Ada Limón and Joy Harjo. The image documents a conversation among contemporary American poets, rather than illustrating a poem.</p>
+        <figure>
+          <a href="https://commons.wikimedia.org/wiki/File:Tracy_K._Smith,_Ada_Lim%C3%B3n,_and_Joy_Harjo_at_the_Library_of_Congress_National_Book_Festival_-_2025_-_34.jpg" target="_blank" rel="noreferrer">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Tracy_K._Smith%2C_Ada_Lim%C3%B3n%2C_and_Joy_Harjo_at_the_Library_of_Congress_National_Book_Festival_-_2025_-_34.jpg/960px-Tracy_K._Smith%2C_Ada_Lim%C3%B3n%2C_and_Joy_Harjo_at_the_Library_of_Congress_National_Book_Festival_-_2025_-_34.jpg" alt="Tracy K. Smith, Ada Limón, and Joy Harjo at the Library of Congress National Book Festival in 2025" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>National Book Festival, September 6, 2025</strong>
+            Photograph by Hassan Albadawi. Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0).
+            <a href="https://commons.wikimedia.org/wiki/File:Tracy_K._Smith,_Ada_Lim%C3%B3n,_and_Joy_Harjo_at_the_Library_of_Congress_National_Book_Festival_-_2025_-_34.jpg" target="_blank" rel="noreferrer">Image source and licence</a>.
+          </figcaption>
+        </figure>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details>
+          <summary>In this feature</summary>
+          <ol>
+            {headings.map((heading) => (
+              <li class:list={{ "toc-subsection": heading.level === 3 }}>
+                <a href={"#" + heading.id}>{heading.text}</a>
+              </li>
+            ))}
+          </ol>
+        </details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.smith-hero{max-width:560px;margin:2rem auto 2.5rem}
+.smith-hero img{display:block;width:100%;max-height:680px;object-fit:contain;background:#f1eee8}
+.smith-hero figcaption,.smith-gallery figcaption{margin-top:10px;color:#727b86;font-size:12px;line-height:1.7}
+.smith-hero figcaption a,.smith-gallery figcaption a{display:inline-block;margin-left:4px;color:#8b6b32;text-decoration:underline;text-underline-offset:3px}
+.smith-gallery{margin:2.8rem auto 2rem;padding:28px;background:#f7f5f0;border:1px solid #e5e0d6}
+.smith-gallery h2{margin:0 0 8px;color:#172538;font:600 27px "Playfair Display",serif}
+.gallery-intro{max-width:790px;color:#596574;line-height:1.7}
+.smith-gallery figure{max-width:760px;margin:22px auto 0}
+.smith-gallery figure>a{display:flex;align-items:center;justify-content:center;max-height:520px;overflow:hidden;background:#e9e8e4}
+.smith-gallery img{display:block;width:100%;max-height:520px;object-fit:contain}
+.smith-gallery figcaption strong{display:block;color:#253448;font-size:14px;margin-bottom:4px}
+@media(max-width:700px){.smith-gallery{padding:20px}}
+</style>
