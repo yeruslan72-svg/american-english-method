@@ -27,10 +27,36 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
         <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Georgia-O%27Keeffe.jpg/500px-Georgia-O%27Keeffe.jpg" alt="Black-and-white portrait of Georgia O’Keeffe photographed by Alfred Stieglitz around 1918" loading="eager" fetchpriority="high" />
         <figcaption>
           <strong>Georgia O’Keeffe, c. 1918</strong>
-          Photograph by Alfred Stieglitz, Photograph by Alfred Stieglitz, 1918. Public domain in the United States.
+          Photograph by Alfred Stieglitz, 1918. Public domain in the United States.
           <a href="https://commons.wikimedia.org/wiki/File:Georgia_O%27Keeffe.jpg" target="_blank" rel="noreferrer">View the image record and rights information</a>.
         </figcaption>
       </figure>
+      <section class="okeeffe-gallery artworks" aria-labelledby="okeeffe-artworks-title">
+        <h2 id="okeeffe-artworks-title">Two works by Georgia O’Keeffe</h2>
+        <p class="gallery-intro">Look closely at how O’Keeffe transforms flowers into bold shapes, flowing lines, and fields of colour. These two works show different approaches to her floral subjects.</p>
+        <div class="artwork-grid">
+          <figure>
+            <a href="https://commons.wikimedia.org/wiki/File:Red_Cannas_by_Georgia_O%E2%80%99Keeffe.jpg" target="_blank" rel="noreferrer">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Red_Cannas_by_Georgia_O%E2%80%99Keeffe.jpg/500px-Red_Cannas_by_Georgia_O%E2%80%99Keeffe.jpg" alt="Red Cannas, a floral watercolor by Georgia O’Keeffe, with red and blue flower forms" loading="lazy" />
+            </a>
+            <figcaption>
+              <strong>Red Cannas (1919)</strong>
+              Watercolour. Notice the energetic red petals and the strong blue shapes beneath them.
+              <a href="https://commons.wikimedia.org/wiki/File:Red_Cannas_by_Georgia_O%E2%80%99Keeffe.jpg" target="_blank" rel="noreferrer">Image source and rights: public domain in the United States</a>.
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="https://commons.wikimedia.org/wiki/File:Flower_Abstraction_O%27Keeffe_1924.jpg" target="_blank" rel="noreferrer">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Flower_Abstraction_O%27Keeffe_1924.jpg/500px-Flower_Abstraction_O%27Keeffe_1924.jpg" alt="Flower Abstraction, a close-up abstract flower painting in soft pink, cream, and white tones" loading="lazy" />
+            </a>
+            <figcaption>
+              <strong>Flower Abstraction (1924)</strong>
+              Oil on canvas. The close-up view turns the flower into a composition of soft curves, light, and colour.
+              <a href="https://commons.wikimedia.org/wiki/File:Flower_Abstraction_O%27Keeffe_1924.jpg" target="_blank" rel="noreferrer">Image source and rights: public domain in the United States</a>.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
       <section class="okeeffe-gallery" aria-labelledby="okeeffe-gallery-title">
         <h2 id="okeeffe-gallery-title">The landscape of New Mexico</h2>
         <p class="gallery-intro">O’Keeffe first visited New Mexico in 1929 and later made it her home. The region’s cliffs, open skies, desert light, and distinctive colours became important subjects in her art. This is a photograph of Ghost Ranch, not a painting by O’Keeffe.</p>
@@ -72,7 +98,7 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
 .okeeffe-gallery{margin:2.8rem auto 2rem;padding:28px;background:#f7f5f0;border:1px solid #e5e0d6}
 .okeeffe-gallery h2{margin:0 0 8px;color:#172538;font:600 27px "Playfair Display",serif}
 .gallery-intro{max-width:790px;color:#596574;line-height:1.7}
-.okeeffe-gallery figure{max-width:760px;margin:22px auto 0}
+.okeeffe-gallery figure{max-width:760px;margin:22px auto 0}\n.artwork-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:22px}\n.artworks figure{margin:0;min-width:0}\n.artworks figure>a{display:flex;align-items:center;justify-content:center;min-height:300px;max-height:520px;overflow:hidden;background:#e9e8e4}\n.artworks img{display:block;width:100%;height:100%;max-height:520px;object-fit:contain}\n@media(max-width:700px){.artwork-grid{grid-template-columns:1fr}}
 .okeeffe-gallery figure>a{display:flex;align-items:center;justify-content:center;max-height:520px;overflow:hidden;background:#e9e8e4}
 .okeeffe-gallery img{display:block;width:100%;max-height:520px;object-fit:contain}
 @media(max-width:700px){.okeeffe-gallery{padding:20px}}
