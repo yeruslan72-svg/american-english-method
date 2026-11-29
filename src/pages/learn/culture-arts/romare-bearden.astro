@@ -1,0 +1,82 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/romare-bearden.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Romare Bearden — American Artists" description="Explore Romare Bearden, his influential collage technique, American life, jazz, and visual storytelling through English learning activities.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">ROMARE BEARDEN · 1911–1988</span>
+      </div>
+      <section class="bearden-portrait" aria-labelledby="bearden-portrait-title">
+        <h2 id="bearden-portrait-title">Who Was Romare Bearden?</h2>
+        <figure>
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Portrait_of_Romare_Bearden_LCCN2004662578.jpg/500px-Portrait_of_Romare_Bearden_LCCN2004662578.jpg" alt="Black-and-white 1944 portrait photograph of artist Romare Bearden by Carl Van Vechten" loading="lazy" />
+          <figcaption>Romare Bearden, photographed by Carl Van Vechten on April 15, 1944. Library of Congress, Prints and Photographs Division, Van Vechten Collection. The Library of Congress reports no known copyright restrictions for this collection; the estate requests proper credit and that photographs remain unaltered. <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Romare_Bearden_LCCN2004662578.jpg" target="_blank" rel="noreferrer">Image source, rights notes and full-resolution file ↗</a></figcaption>
+        </figure>
+      </section>
+      <section class="bearden-visual" aria-labelledby="collage-visual-title">
+        <h2 id="collage-visual-title">How does collage work?</h2>
+        <p>This original learning illustration demonstrates the idea of building one composition from separate pieces of paper, colour, texture, and shape. It is not a reproduction of a Bearden artwork.</p>
+        <figure>
+          <svg viewBox="0 0 960 420" role="img" aria-labelledby="collage-svg-title collage-svg-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="collage-svg-title">An original educational illustration showing the layers of a collage</title>
+            <desc id="collage-svg-desc">A composition of overlapping geometric paper-like shapes in blue, ochre, cream, rust, and green, with a small abstract figure and musical notes.</desc>
+            <rect width="960" height="420" fill="#eee7d9"/>
+            <rect x="54" y="46" width="852" height="328" fill="#f8f3e9" stroke="#c7bca9" stroke-width="3"/>
+            <path d="M75 75 H390 V205 H75 Z" fill="#315c73"/>
+            <path d="M390 75 H865 V150 H390 Z" fill="#d3a34f"/>
+            <path d="M75 205 H275 V345 H75 Z" fill="#b85d43"/>
+            <path d="M275 205 H580 V345 H275 Z" fill="#66816b"/>
+            <path d="M580 150 H865 V345 H580 Z" fill="#e1c9a0"/>
+            <path d="M390 75 L530 75 L460 205 L390 205 Z" fill="#e8d9bc"/>
+            <circle cx="690" cy="235" r="68" fill="#315c73"/>
+            <path d="M640 205 Q690 150 740 205 L724 274 Q690 303 656 274 Z" fill="#b85d43"/>
+            <path d="M660 286 L625 342 L685 342 L700 286 Z" fill="#d3a34f"/>
+            <path d="M710 286 L700 342 L760 342 L730 280 Z" fill="#315c73"/>
+            <circle cx="674" cy="226" r="6" fill="#f8f3e9"/><circle cx="706" cy="226" r="6" fill="#f8f3e9"/>
+            <path d="M680 250 Q690 258 700 250" fill="none" stroke="#f8f3e9" stroke-width="4" stroke-linecap="round"/>
+            <path d="M160 265 C190 230 225 230 250 265" fill="none" stroke="#f8f3e9" stroke-width="7" stroke-linecap="round"/>
+            <g fill="#f8f3e9" font-family="Georgia,serif" font-size="54" font-weight="700">
+              <text x="120" y="165">♪</text><text x="300" y="315">♫</text><text x="790" y="128">♪</text>
+            </g>
+            <text x="480" y="400" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#6c6255">An original collage-inspired study · not an artwork by Romare Bearden</text>
+          </svg>
+          <figcaption>In collage, the artist cuts, arranges, and combines separate materials to create a new visual story.</figcaption>
+        </figure>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.bearden-portrait,.bearden-visual{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
+.bearden-portrait h2,.bearden-visual h2{margin:0 0 10px;color:#172538;font:600 27px "Playfair Display",serif}
+.bearden-portrait figure{margin:18px auto 0;max-width:560px;text-align:center}
+.bearden-portrait img{display:block;width:min(100%,390px);max-height:560px;object-fit:contain;margin:0 auto;background:#fff;border:8px solid #fff;box-shadow:0 8px 24px rgba(20,25,30,.1)}
+.bearden-portrait figcaption,.bearden-visual figcaption{margin:12px auto 0;color:#697482;font-size:12px;line-height:1.7;text-align:left}
+.bearden-portrait a{color:#8b6b32;font-weight:700}
+.bearden-visual>p{color:#596574;line-height:1.7}
+.bearden-visual figure{margin:22px 0 0}
+.bearden-visual svg{display:block;width:100%;height:auto;border:8px solid #fffefa;box-shadow:0 8px 24px rgba(20,25,30,.09)}
+@media(max-width:700px){.bearden-portrait,.bearden-visual{padding:18px}}
+</style>
