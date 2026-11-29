@@ -1,0 +1,91 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/edward-hopper.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Edward Hopper — American Artists" description="Explore Edward Hopper, American realist painter, through his life, Nighthawks, Early Sunday Morning, visual analysis, vocabulary, and free museum resources.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">EDWARD HOPPER · 1882–1967</span>
+      </div>
+      <figure class="hopper-hero">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Edward_Hopper%2C_New_York_artist_LCCN2016871478_%28cropped%29.jpg/500px-Edward_Hopper%2C_New_York_artist_LCCN2016871478_%28cropped%29.jpg" alt="Black-and-white portrait of American painter Edward Hopper, photographed by Harris and Ewing in 1937" loading="eager" fetchpriority="high" />
+        <figcaption>
+          <strong>Edward Hopper, 1937</strong>
+          Photograph by Harris &amp; Ewing. Library of Congress, no known restrictions on publication.
+          <a href="https://commons.wikimedia.org/wiki/File:Edward_Hopper,_New_York_artist_LCCN2016871478_(cropped).jpg" target="_blank" rel="noreferrer">Image record and rights information</a>.
+        </figcaption>
+      </figure>
+      <section class="hopper-gallery" aria-labelledby="hopper-artworks-title">
+        <h2 id="hopper-artworks-title">Two works by Edward Hopper</h2>
+        <p class="gallery-intro">Hopper often transformed ordinary places into memorable scenes through light, architecture, and carefully arranged space. Compare a night-time diner with a quiet street in the morning.</p>
+        <div class="artwork-grid">
+          <figure>
+            <a href="https://commons.wikimedia.org/wiki/File:Hopper_Nighthawks.jpg" target="_blank" rel="noreferrer">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Hopper_Nighthawks.jpg/960px-Hopper_Nighthawks.jpg" alt="Nighthawks, Edward Hopper’s 1942 painting of people inside a brightly lit diner at night" loading="lazy" />
+            </a>
+            <figcaption>
+              <strong>Nighthawks (1942)</strong>
+              Oil on canvas. The bright diner stands out against the dark, almost empty street.
+              <a href="https://commons.wikimedia.org/wiki/File:Hopper_Nighthawks.jpg" target="_blank" rel="noreferrer">Image source and rights: public domain in the United States</a>.
+            </figcaption>
+          </figure>
+          <figure>
+            <a href="https://commons.wikimedia.org/wiki/File:Early_Sunday_Morning,_by_Edward_Hopper.jpg" target="_blank" rel="noreferrer">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Early_Sunday_Morning%2C_by_Edward_Hopper.jpg/960px-Early_Sunday_Morning%2C_by_Edward_Hopper.jpg" alt="Early Sunday Morning, Edward Hopper’s 1930 painting of a row of shops on a quiet city street" loading="lazy" />
+            </a>
+            <figcaption>
+              <strong>Early Sunday Morning (1930)</strong>
+              Oil on canvas. Repeated windows, warm brick, and long shadows create a quiet urban scene.
+              <a href="https://commons.wikimedia.org/wiki/File:Early_Sunday_Morning,_by_Edward_Hopper.jpg" target="_blank" rel="noreferrer">Image source and rights: public domain in the United States</a>.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details>
+          <summary>In this feature</summary>
+          <ol>
+            {headings.map((heading) => (
+              <li class:list={{ "toc-subsection": heading.level === 3 }}>
+                <a href={"#" + heading.id}>{heading.text}</a>
+              </li>
+            ))}
+          </ol>
+        </details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.hopper-hero{max-width:520px;margin:2rem auto 2.5rem}
+.hopper-hero img{display:block;width:100%;max-height:620px;object-fit:contain;background:#f1eee8}
+.hopper-hero figcaption,.hopper-gallery figcaption{margin-top:10px;color:#727b86;font-size:12px;line-height:1.7}
+.hopper-hero figcaption a,.hopper-gallery figcaption a{display:inline-block;margin-left:4px;color:#8b6b32;text-decoration:underline;text-underline-offset:3px}
+.hopper-hero figcaption strong,.hopper-gallery figcaption strong{display:block;color:#253448;font-size:14px;margin-bottom:4px}
+.hopper-gallery{margin:2.8rem auto 2rem;padding:28px;background:#f7f5f0;border:1px solid #e5e0d6}
+.hopper-gallery h2{margin:0 0 8px;color:#172538;font:600 27px "Playfair Display",serif}
+.gallery-intro{max-width:790px;color:#596574;line-height:1.7}
+.artwork-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:22px}
+.artwork-grid figure{margin:0;min-width:0}
+.artwork-grid figure>a{display:flex;align-items:center;justify-content:center;min-height:260px;max-height:520px;overflow:hidden;background:#e9e8e4}
+.artwork-grid img{display:block;width:100%;height:100%;max-height:520px;object-fit:contain}
+@media(max-width:700px){.hopper-gallery{padding:20px}.artwork-grid{grid-template-columns:1fr}}
+</style>
