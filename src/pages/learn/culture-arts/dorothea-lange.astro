@@ -1,0 +1,82 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/dorothea-lange.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Dorothea Lange — American Artists" description="Discover Dorothea Lange, American documentary photographer, through her life, photographs, the Great Depression, and free historical resources.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">DOROTHEA LANGE · 1895–1965</span>
+      </div>
+      <section class="lange-portrait" aria-labelledby="lange-portrait-title">
+        <h2 id="lange-portrait-title">Who Was Dorothea Lange?</h2>
+        <figure>
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Dorothea_Lange_1936_portrait.jpg/960px-Dorothea_Lange_1936_portrait.jpg" alt="Dorothea Lange sitting on a car and holding her large-format camera during a 1936 photographic assignment" loading="eager" fetchpriority="high" />
+          <figcaption>Dorothea Lange in California, February 1936, working as a photographer for the Resettlement Administration. The portrait is a U.S. federal government photograph and is in the public domain in the United States. <a href="https://commons.wikimedia.org/wiki/File:Dorothea_Lange_1936_portrait.jpg" target="_blank" rel="noreferrer">Image source and rights information ↗</a></figcaption>
+        </figure>
+      </section>
+      <section class="lange-gallery" aria-labelledby="lange-gallery-title">
+        <h2 id="lange-gallery-title">Three photographs by Dorothea Lange</h2>
+        <p class="gallery-intro">These photographs show different aspects of Lange’s documentary work: migration during the Great Depression and the forced removal of Japanese Americans during World War II. Each image links to its source record.</p>
+        <div class="photo-grid">
+          <figure>
+            <a href="https://commons.wikimedia.org/wiki/File:Migrant_Mother_(LOC_fsa.8b29516).jpg" target="_blank" rel="noreferrer">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Migrant_Mother_%28LOC_fsa.8b29516%29.jpg/960px-Migrant_Mother_%28LOC_fsa.8b29516%29.jpg" alt="Migrant Mother, 1936: Florence Owens Thompson with two of her children close beside her" loading="lazy" />
+            </a>
+            <figcaption><strong><em>Migrant Mother</em> (1936)</strong><br/>Florence Owens Thompson with her children at a pea-pickers’ camp in Nipomo, California. Library of Congress / FSA. Public domain in the United States. <a href="https://www.loc.gov/item/93506674/" target="_blank" rel="noreferrer">Library of Congress record ↗</a></figcaption>
+          </figure>
+          <figure>
+            <a href="https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Drought_refugees_from_Oklahoma_camping_by_the_roadside,_Blythe,_California,_1936.jpg" target="_blank" rel="noreferrer">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Dorothea_Lange%2C_Drought_refugees_from_Oklahoma_camping_by_the_roadside%2C_Blythe%2C_California%2C_1936.jpg/960px-Dorothea_Lange%2C_Drought_refugees_from_Oklahoma_camping_by_the_roadside%2C_Blythe%2C_California%2C_1936.jpg" alt="A mother and child among drought refugees camping by the roadside in California, 1936" loading="lazy" />
+            </a>
+            <figcaption><strong><em>Drought Refugees from Oklahoma Camping by the Roadside</em> (1936)</strong><br/>A family travelling in search of agricultural work. Library of Congress / FSA. Public domain in the United States. <a href="https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Drought_refugees_from_Oklahoma_camping_by_the_roadside,_Blythe,_California,_1936.jpg" target="_blank" rel="noreferrer">Image record and rights ↗</a></figcaption>
+          </figure>
+          <figure>
+            <a href="https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Japanese-American_boarding_up_store_front_before_relocation,_San_Francisco,_1942.jpg" target="_blank" rel="noreferrer">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Dorothea_Lange%2C_Japanese-American_boarding_up_store_front_before_relocation%2C_San_Francisco%2C_1942.jpg/960px-Dorothea_Lange%2C_Japanese-American_boarding_up_store_front_before_relocation%2C_San_Francisco%2C_1942.jpg" alt="A Japanese-American man boards up a storefront in San Francisco before forced removal in 1942" loading="lazy" />
+            </a>
+            <figcaption><strong><em>Japanese-American Storefront, San Francisco</em> (1942)</strong><br/>A record of the forced removal of Japanese Americans during World War II. Library of Congress. Public domain in the United States. <a href="https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Japanese-American_boarding_up_store_front_before_relocation,_San_Francisco,_1942.jpg" target="_blank" rel="noreferrer">Image record and rights ↗</a></figcaption>
+          </figure>
+        </div>
+        <p class="rights-note">The photographs shown here were made by Dorothea Lange as part of U.S. federal government assignments. Their source records identify them as public domain in the United States or as having no known restrictions on publication. Copyright rules may differ in other countries.</p>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.lange-portrait,.lange-gallery{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
+.lange-portrait h2,.lange-gallery h2{margin:0 0 16px;color:#172538;font:600 27px "Playfair Display",serif}
+.lange-portrait figure{margin:18px auto 0;max-width:680px;text-align:center}
+.lange-portrait img{display:block;width:100%;max-width:600px;max-height:620px;object-fit:contain;margin:0 auto;background:#fff;border:8px solid #fff;box-shadow:0 8px 24px rgba(20,25,30,.1)}
+.lange-portrait figcaption,.lange-gallery figcaption{margin:12px auto 0;color:#697482;font-size:12px;line-height:1.7;text-align:left}
+.lange-portrait a,.lange-gallery a{color:#8b6b32;font-weight:700}
+.gallery-intro{max-width:790px;color:#596574;line-height:1.7}
+.photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.photo-grid figure{margin:0;padding:14px;background:#fffefa;border:1px solid #e5e0d6;min-width:0}
+.photo-grid figure>a{display:flex;align-items:center;justify-content:center;height:340px;background:#eeece7;overflow:hidden}
+.photo-grid img{display:block;width:100%;height:100%;object-fit:contain}
+.photo-grid figcaption{padding:8px 3px 2px}
+.rights-note{margin:20px 0 0;color:#697482;font-size:12px;line-height:1.7}
+@media(max-width:850px){.photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.lange-portrait,.lange-gallery{padding:18px}.photo-grid{grid-template-columns:1fr}.photo-grid figure>a{height:auto;min-height:260px;max-height:440px}.photo-grid img{max-height:440px}}
+</style>
