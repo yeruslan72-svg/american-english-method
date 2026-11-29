@@ -82,8 +82,12 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
       </section>
       <section class="warhol-portrait" aria-labelledby="warhol-portrait-title">
         <h2 id="warhol-portrait-title">Who Was Andy Warhol?</h2>
-        <p>Discover Warhol’s life through the illustrated biography published by The Andy Warhol Museum, including archival family photographs and images from his career.</p>
-        <a class="museum-feature-link" href="https://www.warhol.org/andy-warhols-life/" target="_blank" rel="noreferrer">Explore the museum biography and photographs ↗</a>
+        <figure class="warhol-portrait-figure">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Andy_Warhol1975.jpg/500px-Andy_Warhol1975.jpg" alt="Portrait of American artist Andy Warhol at his Ladies and Gentlemen exhibition in Ferrara, Italy, in November 1975" loading="lazy" />
+          <figcaption>Andy Warhol at the exhibition <em>Ladies and Gentlemen</em>, Ferrara, Italy, November 1975. Photograph by Walter Mori; image from Wikimedia Commons. The file is marked public domain in Italy under the 20-year term for simple photographs and public domain in the United States. <a href="https://commons.wikimedia.org/wiki/File:Andy_Warhol1975.jpg" target="_blank" rel="noreferrer">View photograph source and rights information ↗</a></figcaption>
+        </figure>
+        <p>Discover more about Warhol’s life through the illustrated biography published by The Andy Warhol Museum, including archival family photographs and images from his career.</p>
+        <a class="museum-feature-link" href="https://www.warhol.org/andy-warhols-life/" target="_blank" rel="noreferrer">Explore the museum biography ↗</a>
       </section>
       <nav class="lesson-toc" aria-label="Page contents">
         <details>
@@ -115,6 +119,10 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
 .warhol-principles strong{margin-bottom:6px;color:#172538}
 .warhol-principles span{color:#697482;font-size:13px;line-height:1.5}
 .warhol-portrait{max-width:760px}
+.warhol-portrait-figure{margin:18px auto 22px;text-align:center}
+.warhol-portrait-figure img{display:block;width:min(100%,390px);max-height:560px;object-fit:contain;margin:0 auto;background:#fff;border:8px solid #fff;box-shadow:0 8px 24px rgba(20,25,30,.10)}
+.warhol-portrait-figure figcaption{max-width:660px;margin:12px auto 0;color:#697482;font-size:12px;line-height:1.7;text-align:left}
+.warhol-portrait-figure figcaption a{color:#8b6b32;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .museum-feature-link{display:inline-block;margin-top:8px;padding:12px 16px;background:#172538;color:#fffefa;font-weight:700;text-decoration:none}
 .museum-feature-link:hover{background:#8b6b32}
 @media(max-width:700px){.warhol-visual,.warhol-portrait{padding:18px}.warhol-principles{grid-template-columns:1fr}}
