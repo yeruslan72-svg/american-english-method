@@ -111,7 +111,45 @@ Spielberg is known for visual storytelling: camera movement, framing, editing, s
 
 **Explore:** [Steven Spielberg — biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Steven-Spielberg) · [AFI Catalog of Feature Films](https://catalog.afi.com/)
 
-## 4. How a Film Tells a Story
+## 4. Legendary American Actors Across Generations
+
+The four figures above offer only a small introduction to American screen history. The actors below represent different generations, styles, and turning points in film. This is a selection for exploration, not a ranking: many other performers deserve recognition too.
+
+### Mid-century icons
+
+**James Stewart (1908–1997)** — Known for his warm, recognisable screen presence and for roles in *It's a Wonderful Life*, *Rear Window*, and *Vertigo*. His performances often combined ordinary human vulnerability with quiet courage. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/James-Stewart).
+
+**Marlon Brando (1924–2004)** — A major influence on modern screen acting. His naturalistic, emotionally intense performances in *A Streetcar Named Desire*, *On the Waterfront*, and *The Godfather* helped change expectations of film performance. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Marlon-Brando).
+
+**Marilyn Monroe (1926–1962)** — One of the most recognisable stars in cinema history. Beyond her public image, she showed strong comic timing and emotional depth in films such as *Some Like It Hot* and *The Misfits*. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Marilyn-Monroe).
+
+### The generation that reshaped modern cinema
+
+**Robert De Niro (born 1943)** — Celebrated for his detailed character work and collaborations with director Martin Scorsese. His films include *Taxi Driver*, *Raging Bull*, and *Goodfellas*. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Robert-De-Niro).
+
+**Al Pacino (born 1940)** — Known for intense performances in *The Godfather* trilogy, *Serpico*, and *Dog Day Afternoon*. His work has made him one of the defining actors of American crime drama. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Al-Pacino).
+
+**Meryl Streep (born 1949)** — Widely admired for her versatility, precise character work, and ability to inhabit very different voices and personalities. Notable films include *Kramer vs. Kramer*, *Sophie's Choice*, and *The Devil Wears Prada*. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Meryl-Streep).
+
+**Denzel Washington (born 1954)** — An acclaimed actor and director whose roles range from historical figures to complex contemporary characters. His films include *Glory*, *Malcolm X*, *Training Day*, and *Fences*. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Denzel-Washington).
+
+**Jodie Foster (born 1962)** — Began acting as a child and developed into an acclaimed performer and director. Her work in *Taxi Driver*, *The Accused*, and *The Silence of the Lambs* demonstrates a wide dramatic range. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Jodie-Foster).
+
+### Contemporary screen icons
+
+**Tom Hanks (born 1956)** — Known for performances that combine humour, warmth, and emotional openness. His best-known films include *Big*, *Philadelphia*, *Forrest Gump*, and *Saving Private Ryan*. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Tom-Hanks).
+
+**Julia Roberts (born 1967)** — Became one of the most recognisable stars of the 1990s, with leading roles in *Pretty Woman*, *My Best Friend's Wedding*, and *Erin Brockovich*. Her work spans romantic comedy and serious drama. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Julia-Roberts).
+
+**Leonardo DiCaprio (born 1974)** — Built a career across independent films, historical dramas, and major productions. His performances include *What's Eating Gilbert Grape*, *Titanic*, *The Aviator*, *The Revenant*, and *Once Upon a Time in Hollywood*. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Leonardo-DiCaprio).
+
+**Viola Davis (born 1965)** — Recognised for powerful performances on stage, television, and film. Her work in *Doubt*, *The Help*, *Fences*, and *Ma Rainey's Black Bottom* has made her one of the most respected actors of her generation. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Viola-Davis).
+
+**Frances McDormand (born 1957)** — Known for distinctive, grounded performances and collaborations with independent filmmakers. Her films include *Fargo*, *Almost Famous*, *Three Billboards Outside Ebbing, Missouri*, and *Nomadland*. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Frances-McDormand).
+
+For a historical starting point, the [American Film Institute's 50 Greatest American Screen Legends](https://www.afi.com/afis-100-years-100-stars/) is a useful reference for classic cinema. Its list focuses on performers whose screen careers meet AFI's historical criteria; the selection above extends the conversation into later generations.
+
+## 5. How a Film Tells a Story
 
 A film usually brings together several elements:
 
@@ -126,7 +164,7 @@ A film usually brings together several elements:
 
 A director works with actors, writers, cinematographers, editors, designers, composers, and many other professionals. A finished film is a collaborative work.
 
-## 5. English You Can Hear on Screen
+## 6. English You Can Hear on Screen
 
 Film dialogue is useful because people speak to achieve something: to ask for help, explain a problem, disagree, apologise, make a joke, or persuade another person. Notice not only the words but also the speaker's tone, speed, pauses, and body language.
 
@@ -176,7 +214,7 @@ Film dialogue is useful because people speak to achieve something: to ask for he
 
 Film dialogue is written and performed. It can sound natural, but it is not always identical to spontaneous conversation. Actors may speak more clearly, dramatically, or formally than people do in everyday life. Listen for contractions such as *I'm, we're, don't,* and *I've*, as well as informal phrases and differences in pronunciation.
 
-## 6. Listening and Viewing Practice
+## 7. Listening and Viewing Practice
 
 The Library of Congress National Screening Room offers a selection of historical films from its collections for online viewing. Some films are public domain; others are presented under specific permissions. Always check the viewing and reuse information on the individual film page.
 
@@ -204,7 +242,7 @@ Choose a short scene or an archival film clip that is legally available to watch
 4. Which expression would be useful in everyday conversation?
 5. What do the camera and music add to the scene?
 
-## 7. Speaking and Writing Practice
+## 8. Speaking and Writing Practice
 
 ### Speaking
 
@@ -227,7 +265,7 @@ Write 120–150 words on one topic:
 
 Use linking expressions such as *although, however, because, for example, in contrast,* and *in my opinion*.
 
-## 8. Free and Reliable Film Resources
+## 9. Free and Reliable Film Resources
 
 - [Library of Congress — National Screening Room](https://www.loc.gov/collections/national-screening-room/) — historical films selected from the Library's collections.
 - [Library of Congress — National Film Registry: films to watch online](https://www.loc.gov/programs/national-film-preservation-board/film-registry/watch-films-on-the-national-film-registry/) — viewing links for selected registry films.
