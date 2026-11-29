@@ -130,6 +130,8 @@ The four figures above offer only a small introduction to American screen histor
   <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_DiCaprio.jpg?width=500" alt="Portrait of Leonardo DiCaprio" loading="lazy"><figcaption><strong>Leonardo DiCaprio</strong><br><a href="https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio.jpg" target="_blank" rel="noreferrer">Photo: Greg Hernandez · CC BY 2.0</a></figcaption></figure>
   <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Viola_Davis.jpg?width=500" alt="Viola Davis at the Screen Actors Guild Awards in 2015" loading="lazy"><figcaption><strong>Viola Davis</strong><br><a href="https://commons.wikimedia.org/wiki/File:Viola_Davis.jpg" target="_blank" rel="noreferrer">Photo: Red Carpet Report, 2015 · Wikimedia Commons</a></figcaption></figure>
   <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Frances_McDormand.jpg?width=500" alt="Portrait of Frances McDormand" loading="lazy"><figcaption><strong>Frances McDormand</strong><br><a href="https://commons.wikimedia.org/wiki/File:Frances_McDormand.jpg" target="_blank" rel="noreferrer">Photo: John Turner, 2007 · CC BY 2.0</a></figcaption></figure>
+  <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chuck_Norris_%281976%29.jpg?width=500" alt="Portrait of Chuck Norris photographed in 1976" loading="lazy"><figcaption><strong>Chuck Norris</strong><br><a href="https://commons.wikimedia.org/wiki/File:Chuck_Norris_(1976).jpg" target="_blank" rel="noreferrer">Photo: Alan Light, 1976 · CC BY 2.0</a></figcaption></figure>
+  <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Mel_Gibson.jpg?width=500" alt="Portrait of actor Mel Gibson" loading="lazy"><figcaption><strong>Mel Gibson</strong><br><a href="https://commons.wikimedia.org/wiki/File:Mel_Gibson.jpg" target="_blank" rel="noreferrer">Photo: Bruno Biagioni Neto, 2006 · CC BY 2.0</a></figcaption></figure>
 </div>
 
 ### Mid-century icons
@@ -181,6 +183,8 @@ Action films became one of the most internationally successful parts of American
 **Dwayne Johnson (born 1972)** — American actor and former professional wrestler, widely known as “The Rock.” He moved from sports entertainment into leading roles in films such as *The Scorpion King*, *Fast & Furious* titles, and *Jumanji: Welcome to the Jungle*. His screen persona often combines physical strength, comedy, and an approachable sense of humour. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Dwayne-Johnson).
 
 **Jason Statham (born 1967)** — English actor and former competitive diver who became a familiar face in modern action cinema. His films include *The Transporter*, *Crank*, *The Expendables*, and the *Fast & Furious* series. His style is associated with fast-paced choreography, martial-arts-inspired action, and dry British humour. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Jason-Statham).
+
+**Mel Gibson (born 1956)** — American-born actor and filmmaker who grew up in Australia and became an international star. Audiences know him from the *Mad Max* films, the *Lethal Weapon* series, and *Braveheart*. He has also directed films, including *Braveheart* and *Hacksaw Ridge*. His career connects action cinema with historical drama and filmmaking behind the camera. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Mel-Gibson).
 
 ### More action stars worth discovering
 
