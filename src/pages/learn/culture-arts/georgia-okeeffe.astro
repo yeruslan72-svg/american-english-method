@@ -1,0 +1,79 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/georgia-okeeffe.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Georgia O’Keeffe — American Artists" description="Discover Georgia O’Keeffe, a pioneering American modernist, through her life, artistic style, New Mexico landscapes, vocabulary, and free museum resources.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">GEORGIA O’KEEFFE · 1887–1986</span>
+      </div>
+      <figure class="okeeffe-hero">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Georgia_O%27Keeffe.jpg/381px-Georgia_O%27Keeffe.jpg" alt="Black-and-white portrait of Georgia O’Keeffe photographed by Alfred Stieglitz around 1918" loading="eager" fetchpriority="high" />
+        <figcaption>
+          <strong>Georgia O’Keeffe, c. 1918</strong>
+          Photograph by Alfred Stieglitz, from the collection of The Metropolitan Museum of Art. The photograph is in the public domain.
+          <a href="https://commons.wikimedia.org/wiki/File:Georgia_O%27Keeffe.jpg" target="_blank" rel="noreferrer">View the image record and rights information</a>.
+        </figcaption>
+      </figure>
+      <section class="okeeffe-gallery" aria-labelledby="okeeffe-gallery-title">
+        <h2 id="okeeffe-gallery-title">The landscape of New Mexico</h2>
+        <p class="gallery-intro">O’Keeffe first visited New Mexico in 1929 and later made it her home. The region’s cliffs, open skies, desert light, and distinctive colours became important subjects in her art. This is a photograph of Ghost Ranch, not a painting by O’Keeffe.</p>
+        <figure>
+          <a href="https://commons.wikimedia.org/wiki/File:Ghost_Ranch_redrock_cliffs,_clouds.jpg" target="_blank" rel="noreferrer">
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ghost_Ranch_redrock_cliffs%2C_clouds.jpg/960px-Ghost_Ranch_redrock_cliffs%2C_clouds.jpg" alt="Red sandstone cliffs and dramatic clouds at Ghost Ranch near Abiquiu, New Mexico" loading="lazy" />
+          </a>
+          <figcaption>
+            <strong>Ghost Ranch, near Abiquiú, New Mexico</strong>
+            Photograph by Larry Lamsa, 2010. Creative Commons Attribution 2.0 (CC BY 2.0).
+            <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noreferrer">View licence</a>.
+            <a href="https://commons.wikimedia.org/wiki/File:Ghost_Ranch_redrock_cliffs,_clouds.jpg" target="_blank" rel="noreferrer">Image source</a>.
+          </figcaption>
+        </figure>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details>
+          <summary>In this feature</summary>
+          <ol>
+            {headings.map((heading) => (
+              <li class:list={{ "toc-subsection": heading.level === 3 }}>
+                <a href={"#" + heading.id}>{heading.text}</a>
+              </li>
+            ))}
+          </ol>
+        </details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.okeeffe-hero{max-width:520px;margin:2rem auto 2.5rem}
+.okeeffe-hero img{display:block;width:100%;max-height:620px;object-fit:contain;background:#f1eee8}
+.okeeffe-hero figcaption,.okeeffe-gallery figcaption{margin-top:10px;color:#727b86;font-size:12px;line-height:1.7}
+.okeeffe-hero figcaption a,.okeeffe-gallery figcaption a{display:inline-block;margin-left:4px;color:#8b6b32;text-decoration:underline;text-underline-offset:3px}
+.okeeffe-hero figcaption strong,.okeeffe-gallery figcaption strong{display:block;color:#253448;font-size:14px;margin-bottom:4px}
+.okeeffe-gallery{margin:2.8rem auto 2rem;padding:28px;background:#f7f5f0;border:1px solid #e5e0d6}
+.okeeffe-gallery h2{margin:0 0 8px;color:#172538;font:600 27px "Playfair Display",serif}
+.gallery-intro{max-width:790px;color:#596574;line-height:1.7}
+.okeeffe-gallery figure{max-width:760px;margin:22px auto 0}
+.okeeffe-gallery figure>a{display:flex;align-items:center;justify-content:center;max-height:520px;overflow:hidden;background:#e9e8e4}
+.okeeffe-gallery img{display:block;width:100%;max-height:520px;object-fit:contain}
+@media(max-width:700px){.okeeffe-gallery{padding:20px}}
+</style>
