@@ -1,0 +1,53 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/jackson-pollock.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Jackson Pollock — American Artists" description="Explore Jackson Pollock and Abstract Expressionism through his life, drip painting, two major works, visual analysis, vocabulary, and free museum resources.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">JACKSON POLLOCK · 1912–1956</span>
+      </div>
+      <section class="pollock-portrait-note">
+        <p><strong>Meet the artist</strong></p>
+        <p>View a historical 1928 portrait of Jackson Pollock in the Wikimedia Commons record. The photograph is marked public domain in the United States, but its status may differ in Germany, so this site links to the portrait rather than reproducing it.</p>
+        <a href="https://commons.wikimedia.org/wiki/File:Jackson_Pollock.jpg" target="_blank" rel="noreferrer">Open the 1928 portrait and rights information ↗</a>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details>
+          <summary>In this feature</summary>
+          <ol>
+            {headings.map((heading) => (
+              <li class:list={{ "toc-subsection": heading.level === 3 }}>
+                <a href={"#" + heading.id}>{heading.text}</a>
+              </li>
+            ))}
+          </ol>
+        </details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.pollock-portrait-note{max-width:760px;margin:2rem auto 2.5rem;padding:22px 26px;background:#f7f5f0;border-left:3px solid #b89552;color:#465363;line-height:1.75}
+.pollock-portrait-note p{margin:5px 0 10px}
+.pollock-portrait-note strong{color:#172538;font:600 21px "Playfair Display",serif}
+.pollock-portrait-note a{color:#8b6b32;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+</style>
