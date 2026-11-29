@@ -18,6 +18,13 @@ The series is held jointly by The Phillips Collection in Washington, D.C., and t
 - [Explore Jacob Lawrence at MoMA](https://www.moma.org/collection/artists/3418)
 - [Read the Library of Congress Jacob Lawrence guide](https://guides.loc.gov/jacob-lawrence)
 
+### Two Paintings from The Migration Series
+
+View these two original works in the Museum of Modern Art’s online collection:
+
+- [*The migrants arrived in great numbers* (1940–1941)](https://www.moma.org/collection/works/78539) — MoMA collection page with the artwork image and historical context.
+- [*The trains were packed continually with migrants* (1940–1941)](https://www.moma.org/collection/works/78549) — MoMA collection page with the artwork image and historical context.
+
 ## Other Important Series
 
 Lawrence created several other historical and narrative series. *The Life of Toussaint L’Ouverture* (1937–1938) tells the story of the leader of the Haitian Revolution. He also made series about Frederick Douglass, Harriet Tubman, John Brown, and life in Harlem. His *War Series* reflects on his own service in the United States Coast Guard during the Second World War.
