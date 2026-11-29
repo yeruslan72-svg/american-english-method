@@ -4,7 +4,54 @@ American cinema has entertained audiences, challenged social attitudes, introduc
 
 This feature is also a practical English lesson. Films expose learners to natural conversation, different speaking styles, humour, emotion, and the language people use in real situations. We will focus on film history and screen language without reproducing copyrighted scripts or song lyrics.
 
-## 1. A Brief History of American Cinema
+## 1. How Hollywood and the American Film Industry Began
+
+Before Hollywood became famous, American filmmaking was spread across several places, especially New York, New Jersey, and Chicago. In the early 1900s, films were short and often shown in small theatres called **nickelodeons**.
+
+### Why did filmmakers move west?
+
+Around 1910, production companies began sending crews to Southern California. The region offered several practical advantages: sunshine for outdoor filming, varied landscapes within a short distance, available land, and room to build studios. There was another important reason. Some independent filmmakers wanted to work farther from the powerful film-patent interests associated with Thomas Edison and the Motion Picture Patents Company in the East.
+
+Hollywood was then a small community near Los Angeles, not yet the world-famous centre we know today. The area was annexed to Los Angeles in 1910. A film studio was established there around 1911, and by the middle of the decade many major production companies had moved to the Los Angeles area. Hollywood grew into the symbolic heart of an industry whose studios were also spread across places such as Burbank and Culver City.
+
+### The rise of the major studios
+
+The film business grew from small production companies into large organisations that could finance films, employ actors and crews, distribute movies, and sometimes own cinemas. A few important studio histories show how this happened:
+
+| Studio | Early history |
+|---|---|
+| **Universal Pictures** | Carl Laemmle helped establish the Universal Film Manufacturing Company in 1912. Universal City, a large purpose-built production site, opened in 1915. |
+| **Paramount Pictures** | Its roots go back to Adolph Zukor's Famous Players Film Company, founded in 1912. A series of mergers helped create the Paramount studio identity. |
+| **Warner Bros.** | Brothers Harry, Albert, Sam, and Jack Warner formally incorporated Warner Bros. in 1923. The studio became a pioneer of sound cinema with *The Jazz Singer* in 1927. |
+| **The Walt Disney Studio** | Walt Disney and his brother Roy began the Disney Brothers Cartoon Studio in 1923. Their early *Alice Comedies* combined live action with animation. |
+| **Columbia Pictures** | The company that became Columbia Pictures was incorporated under that name in 1924, after beginning as a smaller film-sales business. |
+| **Metro-Goldwyn-Mayer (MGM)** | MGM was formed in 1924 through the combination of several existing film companies. It became one of the most celebrated studios of Hollywood's classic era. |
+
+These companies did not all begin in exactly the same way. Some grew from film theatres or distribution businesses; others began as production partnerships or animation studios. Their histories show that Hollywood was built by entrepreneurs, artists, technicians, performers, and business people—not by one person or one company.
+
+### The sound revolution
+
+In 1927, Warner Bros. released *The Jazz Singer*, a landmark feature film with synchronised spoken dialogue and songs. It helped accelerate the industry's move from silent films to “talkies.” Sound changed acting and filmmaking: performers had to work with dialogue and microphones, studios needed new equipment, and audiences could hear characters speak.
+
+### Walt Disney and the growth of animation
+
+Walt Disney's story is an important part of film history, but animation developed through the work of many artists and studios. Walt and Roy Disney established their cartoon studio in 1923. The company later introduced Mickey Mouse in *Steamboat Willie* (1928), a landmark early sound cartoon, and released *Snow White and the Seven Dwarfs* (1937), the first full-length cel-animated feature produced by the studio.
+
+### A little Hollywood trivia
+
+The famous Hollywood sign did not originally advertise the film industry. Erected in 1923, it read **HOLLYWOODLAND** and advertised a new housing development in the hills. The final four letters were removed in 1949, leaving the familiar HOLLYWOOD sign.
+
+**Explore the history through reliable sources:**
+- [History.com — Hollywood: the origins of the film capital](https://www.history.com/articles/hollywood)
+- [University of Wisconsin–Madison — American Cinema in the 1910s](https://wcftr.commarts.wisc.edu/index.php/exhibits/the-harry-roy-aitken-papers/american-cinema-in-the-1910s/)
+- [Universal Pictures — official studio history](https://www.universalpictures.com/about/)
+- [Paramount — official company history](https://www.paramount.com/history)
+- [Warner Bros. Discovery — the studio's centennial history](https://www.wbd.com/warner-bros-discovery-kicks-off-year-long-centennial-celebration-for-studios-100th-anniversary)
+- [The Walt Disney Company — how the company began](https://thewaltdisneycompany.com/news/disney100-anniversary-disney-contract/)
+- [Sony — Columbia Pictures' 100-year history](https://www.sony.com/en/SonyInfo/blog/2024/01/24/)
+- [Turner Classic Movies — MGM at 100](https://www.tcm.com/articles/021897/tcm-spotlight-mgm-100th)
+
+## 2. A Brief History of American Cinema
 
 ### The silent era
 
