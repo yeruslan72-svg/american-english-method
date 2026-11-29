@@ -50,7 +50,7 @@ National Gallery of Art
 
 This work connects Thomas's interest in flowers and colour with a musical idea. Its title invites viewers to think about a painting as a visual composition with rhythm and variation.
 
-[Explore Red Rose Cantata at the National Gallery of Art](https://www.nga.gov/artworks/122696-red-rose-cantata)
+[Explore Red Rose Cantata at the National Gallery of Art](https://www.nga.gov/artworks/55740-red-rose-cantata)
 
 ## 4. The Teacher Who Became a Celebrated Artist
 
