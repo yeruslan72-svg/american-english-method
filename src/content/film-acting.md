@@ -179,7 +179,51 @@ Action films became one of the most internationally successful parts of American
 
 These performers have different national backgrounds and acting traditions. Their inclusion here is about their influence on Hollywood and international action cinema, not a claim that they were all born in the United States.
 
-## 6. How a Film Tells a Story
+## 6. Western Heroes — Герои американских вестернов
+
+The Western is one of the most recognisable American film genres. Its stories often take place in the nineteenth-century American West and explore courage, justice, loyalty, freedom, conflict, and life on the frontier. The classic Western hero might be a sheriff, a cowboy, a rancher, or a drifter. Over time, the genre changed: later films presented more complicated heroes and questioned the old myths of the frontier.
+
+### The classic Western screen legends
+
+**John Wayne (1907–1979)** — One of the most famous stars of the classic Western. His roles in *Stagecoach*, *The Searchers*, *Rio Bravo*, and *True Grit* helped define the image of the American cowboy and frontier hero. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/John-Wayne).
+
+**Clint Eastwood (born 1930)** — Became internationally famous through Westerns such as Sergio Leone's *Dollars Trilogy* and later directed and starred in *Unforgiven*. His screen characters often appear quiet and independent, but the films explore violence, justice, and moral choices. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Clint-Eastwood).
+
+**Gary Cooper (1901–1961)** — Remembered for *High Noon*, in which a town marshal faces danger while the community hesitates to support him. Cooper's restrained performance became an influential portrait of courage and personal responsibility. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Gary-Cooper).
+
+**James Arness (1923–2011)** — Best known for playing Marshal Matt Dillon in the long-running television Western *Gunsmoke*. His performance made him one of the most familiar lawmen in American television history. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/James-Arness).
+
+**Chuck Connors (1921–1992)** — Played Lucas McCain, the rancher and skilled marksman in the television Western *The Rifleman*. The series became a popular example of the family-centred television Western. [The Rifleman — television history at IMDb](https://www.imdb.com/title/tt0050032/).
+
+### Westerns in later generations
+
+**Sam Elliott (born 1944)** — Recognisable for his deep voice and distinctive screen presence. He has appeared in Westerns and stories about the American West, including *Tombstone*, *The Quick and the Dead*, and *1883*. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Sam-Elliott).
+
+**Kevin Costner (born 1955)** — Starred in and directed *Dances with Wolves*, a major modern Western, and later explored the frontier in the television series *Yellowstone* and the film project *Horizon: An American Saga*. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Kevin-Costner).
+
+**Kurt Russell (born 1951)** — Appeared in Westerns including *Tombstone* and Quentin Tarantino's *The Hateful Eight*. His roles show how the genre can move between traditional frontier stories and darker, revisionist Westerns. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Kurt-Russell).
+
+### Chuck Norris: action hero and modern Western lawman
+
+**Chuck Norris (1940–2026)** is best known internationally as a martial-arts and action star, rather than as a leading figure of the classic cowboy Western. However, he belongs in this wider conversation because he played a modern Texas lawman in the television series *Walker, Texas Ranger* and appeared in films with Western themes, including *Lone Wolf McQuade*. These stories combine the Western tradition of the lone lawman and frontier justice with contemporary action and martial arts.
+
+This distinction is useful for learners: **a classic Western** is usually set in the historical American frontier, while **a modern Western** uses Western themes in a more recent setting.
+
+### Watch and compare
+
+When you explore a Western, pay attention to the landscape, clothing, horses, weapons, town buildings, and the way characters speak. Compare a classic Western such as *High Noon* with a modern story such as *Walker, Texas Ranger*.
+
+Useful vocabulary:
+- **sheriff** — шериф
+- **marshal** — федеральный или городской служитель закона (в зависимости от эпохи и контекста)
+- **ranch** — ранчо
+- **rancher** — владелец ранчо
+- **frontier** — фронтир, пограничные земли
+- **outlaw** — преступник, беглец от закона
+- **gunslinger** — стрелок, обычно персонаж вестерна
+- **to stand your ground** — не отступать, стоять на своём
+
+## 7. How a Film Tells a Story
 
 A film usually brings together several elements:
 
@@ -194,7 +238,7 @@ A film usually brings together several elements:
 
 A director works with actors, writers, cinematographers, editors, designers, composers, and many other professionals. A finished film is a collaborative work.
 
-## 7. English You Can Hear on Screen
+## 8. English You Can Hear on Screen
 
 Film dialogue is useful because people speak to achieve something: to ask for help, explain a problem, disagree, apologise, make a joke, or persuade another person. Notice not only the words but also the speaker's tone, speed, pauses, and body language.
 
@@ -244,7 +288,7 @@ Film dialogue is useful because people speak to achieve something: to ask for he
 
 Film dialogue is written and performed. It can sound natural, but it is not always identical to spontaneous conversation. Actors may speak more clearly, dramatically, or formally than people do in everyday life. Listen for contractions such as *I'm, we're, don't,* and *I've*, as well as informal phrases and differences in pronunciation.
 
-## 8. Listening and Viewing Practice
+## 9. Listening and Viewing Practice
 
 The Library of Congress National Screening Room offers a selection of historical films from its collections for online viewing. Some films are public domain; others are presented under specific permissions. Always check the viewing and reuse information on the individual film page.
 
@@ -272,7 +316,7 @@ Choose a short scene or an archival film clip that is legally available to watch
 4. Which expression would be useful in everyday conversation?
 5. What do the camera and music add to the scene?
 
-## 9. Speaking and Writing Practice
+## 10. Speaking and Writing Practice
 
 ### Speaking
 
@@ -295,7 +339,7 @@ Write 120–150 words on one topic:
 
 Use linking expressions such as *although, however, because, for example, in contrast,* and *in my opinion*.
 
-## 10. Free and Reliable Film Resources
+## 11. Free and Reliable Film Resources
 
 - [Library of Congress — National Screening Room](https://www.loc.gov/collections/national-screening-room/) — historical films selected from the Library's collections.
 - [Library of Congress — National Film Registry: films to watch online](https://www.loc.gov/programs/national-film-preservation-board/film-registry/watch-films-on-the-national-film-registry/) — viewing links for selected registry films.
