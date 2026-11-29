@@ -1,0 +1,74 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/jacob-lawrence.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Jacob Lawrence — American Artists" description="Explore Jacob Lawrence, his vivid narrative paintings, the Migration Series, and American history through English learning activities.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">JACOB LAWRENCE · 1917–2000</span>
+      </div>
+      <section class="lawrence-portrait" aria-labelledby="lawrence-portrait-title">
+        <h2 id="lawrence-portrait-title">Who Was Jacob Lawrence?</h2>
+        <figure>
+          <img src="https://tile.loc.gov/storage-services/service/pnp/van/5a52000/5a52200/5a52278r.jpg" alt="Black-and-white 1941 portrait of the young American painter Jacob Lawrence, photographed by Carl Van Vechten" loading="lazy" />
+          <figcaption>Jacob Lawrence, photographed by Carl Van Vechten in 1941. Library of Congress, Prints and Photographs Division. <a href="https://www.loc.gov/item/2004663191/" target="_blank" rel="noreferrer">View the Library of Congress record and rights information ↗</a></figcaption>
+        </figure>
+      </section>
+      <section class="lawrence-visual" aria-labelledby="migration-visual-title">
+        <h2 id="migration-visual-title">A visual introduction to the Great Migration</h2>
+        <p>This original educational diagram shows the broad movement from the rural South toward northern and western cities. It is a simplified historical illustration, not a map of individual journeys and not a reproduction of Lawrence’s artwork.</p>
+        <figure>
+          <svg viewBox="0 0 960 420" role="img" aria-labelledby="migration-svg-title migration-svg-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="migration-svg-title">Simplified illustration of the Great Migration in the United States</title>
+            <desc id="migration-svg-desc">A stylised map-like composition shows routes from the southern United States toward Chicago, Detroit, New York, and other northern cities.</desc>
+            <rect width="960" height="420" fill="#f3eee4"/>
+            <path d="M170 95 L330 72 L505 90 L690 75 L820 130 L790 245 L690 285 L555 270 L430 325 L290 290 L180 225 Z" fill="#e2d9c8" stroke="#9a8d78" stroke-width="3"/>
+            <path d="M270 255 C330 205 385 175 470 135 M330 280 C420 230 510 180 620 120 M400 290 C500 245 600 205 735 170" fill="none" stroke="#c45b43" stroke-width="8" stroke-linecap="round" stroke-dasharray="14 12"/>
+            <g fill="#172538" stroke="#fffefa" stroke-width="5">
+              <circle cx="270" cy="255" r="13"/><circle cx="330" cy="280" r="13"/><circle cx="400" cy="290" r="13"/>
+              <circle cx="470" cy="135" r="13"/><circle cx="620" cy="120" r="13"/><circle cx="735" cy="170" r="13"/>
+            </g>
+            <g font-family="Arial,sans-serif" fill="#172538" font-size="21" font-weight="700">
+              <text x="220" y="235">South</text><text x="420" y="105">Chicago</text><text x="580" y="88">Detroit</text><text x="750" y="145">New York</text>
+            </g>
+            <text x="480" y="375" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#6c6255">A simplified learning diagram · not a geographic reference map</text>
+          </svg>
+          <figcaption>Many families moved in search of safety, jobs, education, and new opportunities. The movement took place over decades and followed many different routes.</figcaption>
+        </figure>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.lawrence-portrait,.lawrence-visual{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
+.lawrence-portrait h2,.lawrence-visual h2{margin:0 0 10px;color:#172538;font:600 27px "Playfair Display",serif}
+.lawrence-portrait figure{margin:18px auto 0;max-width:560px;text-align:center}
+.lawrence-portrait img{display:block;width:min(100%,390px);max-height:560px;object-fit:contain;margin:0 auto;background:#fff;border:8px solid #fff;box-shadow:0 8px 24px rgba(20,25,30,.1)}
+.lawrence-portrait figcaption,.lawrence-visual figcaption{margin:12px auto 0;color:#697482;font-size:12px;line-height:1.7;text-align:left}
+.lawrence-portrait a{color:#8b6b32;font-weight:700}
+.lawrence-visual>p{color:#596574;line-height:1.7}
+.lawrence-visual figure{margin:22px 0 0}
+.lawrence-visual svg{display:block;width:100%;height:auto;border:8px solid #fffefa;box-shadow:0 8px 24px rgba(20,25,30,.09)}
+@media(max-width:700px){.lawrence-portrait,.lawrence-visual{padding:18px}}
+</style>
