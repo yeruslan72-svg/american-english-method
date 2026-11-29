@@ -1,0 +1,82 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/norman-rockwell.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Norman Rockwell — American Artists" description="Discover Norman Rockwell, American illustrator and painter, through his life, visual storytelling, the Four Freedoms, civil-rights era work, vocabulary, and free museum resources.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">NORMAN ROCKWELL · 1894–1978</span>
+      </div>
+      <figure class="rockwell-hero">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Rockwell-Norman-LOC.jpg/500px-Rockwell-Norman-LOC.jpg" alt="Black-and-white portrait of Norman Rockwell by Underwood and Underwood, published in 1921" loading="eager" fetchpriority="high" />
+        <figcaption>
+          <strong>Norman Rockwell, 1921</strong>
+          Photograph by Underwood &amp; Underwood. Library of Congress; no known copyright restrictions on publication.
+          <a href="https://commons.wikimedia.org/wiki/File:Rockwell-Norman-LOC.jpg" target="_blank" rel="noreferrer">Image record and rights information</a>.
+        </figcaption>
+      </figure>
+      <section class="rockwell-feature" aria-labelledby="rockwell-feature-title">
+        <h2 id="rockwell-feature-title">Explore two major works</h2>
+        <p>Rockwell's best-known paintings are still protected by copyright in many countries. We therefore link to free museum and archive presentations rather than copying the paintings into this page.</p>
+        <div class="work-links">
+          <article>
+            <h3>The Four Freedoms (1943)</h3>
+            <p>Four paintings inspired by President Roosevelt's speech: Freedom of Speech, Freedom of Worship, Freedom from Want, and Freedom from Fear.</p>
+            <a href="https://www.archives.gov/exhibits/powers-of-persuasion" target="_blank" rel="noreferrer">View the National Archives exhibition</a>
+          </article>
+          <article>
+            <h3>The Problem We All Live With (1964)</h3>
+            <p>A powerful work about Ruby Bridges and the desegregation of an elementary school in New Orleans.</p>
+            <a href="https://www.nrm.org/2017/11/the-problem-we-all-live-with/" target="_blank" rel="noreferrer">Read the Norman Rockwell Museum feature</a>
+          </article>
+        </div>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details>
+          <summary>In this feature</summary>
+          <ol>
+            {headings.map((heading) => (
+              <li class:list={{ "toc-subsection": heading.level === 3 }}>
+                <a href={"#" + heading.id}>{heading.text}</a>
+              </li>
+            ))}
+          </ol>
+        </details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.rockwell-hero{max-width:520px;margin:2rem auto 2.5rem}
+.rockwell-hero img{display:block;width:100%;max-height:620px;object-fit:contain;background:#f1eee8}
+.rockwell-hero figcaption{margin-top:10px;color:#727b86;font-size:12px;line-height:1.7}
+.rockwell-hero figcaption a{display:inline-block;margin-left:4px;color:#8b6b32;text-decoration:underline;text-underline-offset:3px}
+.rockwell-hero figcaption strong{display:block;color:#253448;font-size:14px;margin-bottom:4px}
+.rockwell-feature{margin:2.8rem auto 2rem;padding:28px;background:#f7f5f0;border:1px solid #e5e0d6}
+.rockwell-feature h2{margin:0 0 8px;color:#172538;font:600 27px "Playfair Display",serif}
+.rockwell-feature>p{max-width:790px;color:#596574;line-height:1.7}
+.work-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:22px}
+.work-links article{padding:20px;background:#fffefa;border:1px solid #e5e0d6}
+.work-links h3{margin:0 0 8px;color:#172538;font:600 20px "Playfair Display",serif}
+.work-links p{color:#596574;line-height:1.7}
+.work-links a{color:#8b6b32;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+@media(max-width:700px){.rockwell-feature{padding:20px}.work-links{grid-template-columns:1fr}}
+</style>
