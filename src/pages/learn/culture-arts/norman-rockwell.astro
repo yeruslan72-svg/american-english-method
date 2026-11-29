@@ -38,12 +38,12 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
           <article>
             <h3>The Four Freedoms (1943)</h3>
             <p>Four paintings inspired by President Roosevelt's speech: Freedom of Speech, Freedom of Worship, Freedom from Want, and Freedom from Fear.</p>
-            <a href="https://www.archives.gov/exhibits/powers-of-persuasion" target="_blank" rel="noreferrer">View the National Archives exhibition</a>
+            <a class="artwork-link" href="https://www.archives.gov/exhibits/powers-of-persuasion" target="_blank" rel="noreferrer"><span class="artwork-link-kicker">OPEN THE ARTWORK GALLERY</span><span>View all four paintings at the U.S. National Archives ↗</span></a>
           </article>
           <article>
             <h3>The Problem We All Live With (1964)</h3>
             <p>A powerful work about Ruby Bridges and the desegregation of an elementary school in New Orleans.</p>
-            <a href="https://www.nrm.org/2017/11/the-problem-we-all-live-with/" target="_blank" rel="noreferrer">Read the Norman Rockwell Museum feature</a>
+            <a class="artwork-link" href="https://www.nrm.org/2017/11/the-problem-we-all-live-with/" target="_blank" rel="noreferrer"><span class="artwork-link-kicker">VIEW THE ORIGINAL WORK</span><span>Open the painting and its story at the Norman Rockwell Museum ↗</span></a>
           </article>
         </div>
       </section>
@@ -77,6 +77,6 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
 .work-links article{padding:20px;background:#fffefa;border:1px solid #e5e0d6}
 .work-links h3{margin:0 0 8px;color:#172538;font:600 20px "Playfair Display",serif}
 .work-links p{color:#596574;line-height:1.7}
-.work-links a{color:#8b6b32;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.work-links .artwork-link{display:flex;flex-direction:column;gap:6px;margin-top:18px;padding:15px 17px;background:#172538;color:#fff;text-decoration:none;border-left:4px solid #b18a43;transition:background .2s ease}\n.work-links .artwork-link:hover{background:#293e57}\n.artwork-link-kicker{font-size:10px;letter-spacing:.13em;color:#e3c88e;font-weight:700}\n.artwork-link span:last-child{font-size:14px;line-height:1.5;font-weight:650}
 @media(max-width:700px){.rockwell-feature{padding:20px}.work-links{grid-template-columns:1fr}}
 </style>
