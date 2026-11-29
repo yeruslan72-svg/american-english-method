@@ -1,0 +1,75 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/mary-cassatt.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Mary Cassatt — American Artists" description="Discover Mary Cassatt, American Impressionist painter and printmaker, through her life, paintings, vocabulary, and free museum resources.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">19TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">MARY CASSATT · 1844–1926</span>
+      </div>
+      <section class="cassatt-portrait" aria-labelledby="cassatt-portrait-title">
+        <h2 id="cassatt-portrait-title">Who Was Mary Cassatt?</h2>
+        <figure>
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Mary_Cassatt_photograph_1913.jpg/960px-Mary_Cassatt_photograph_1913.jpg" alt="Mary Cassatt seated outdoors with an umbrella, photographed by Durand-Ruel in 1913" loading="eager" fetchpriority="high" />
+          <figcaption>Mary Cassatt, photographed by Durand-Ruel in 1913. The Frick Collection/Frick Art Reference Library Archives. The photograph is identified as public domain in the United States. <a href="https://commons.wikimedia.org/wiki/File:Mary_Cassatt_photograph_1913.jpg" target="_blank" rel="noreferrer">Image source and rights information ↗</a></figcaption>
+        </figure>
+      </section>
+      <section class="cassatt-gallery" aria-labelledby="cassatt-gallery-title">
+        <h2 id="cassatt-gallery-title">Two works by Mary Cassatt</h2>
+        <p class="gallery-intro">Cassatt often portrayed the everyday lives of women and children. Compare the intimate domestic scene in the first painting with the bold outdoor composition of the second.</p>
+        <div class="artwork-grid">
+          <figure>
+            <a href="https://commons.wikimedia.org/wiki/File:The_Child%27s_Bath_by_Mary_Cassatt_1893.jpg" target="_blank" rel="noreferrer">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/The_Child%27s_Bath_by_Mary_Cassatt_1893.jpg/500px-The_Child%27s_Bath_by_Mary_Cassatt_1893.jpg" alt="The Child's Bath, 1893, by Mary Cassatt: a woman washing a child in a patterned domestic interior" loading="lazy" />
+            </a>
+            <figcaption><strong><em>The Child's Bath</em> (1893)</strong><br/>An intimate domestic scene with a high viewpoint, patterned surfaces, and carefully balanced figures. Public-domain reproduction via Wikimedia Commons. <a href="https://www.artic.edu/artworks/111442/the-childs-bath" target="_blank" rel="noreferrer">Art Institute of Chicago record ↗</a></figcaption>
+          </figure>
+          <figure>
+            <a href="https://www.nga.gov/artworks/46569-boating-party" target="_blank" rel="noreferrer">
+              <img src="https://api.nga.gov/iiif/f8b6727d-6998-4f2a-9708-8694b9c69f54/full/full/0/default.jpg" alt="The Boating Party, 1893–1894, by Mary Cassatt: a woman and child in a green boat with a man rowing across blue water" loading="lazy" />
+            </a>
+            <figcaption><strong><em>The Boating Party</em> (1893–1894)</strong><br/>A striking composition of blue water, a green boat, and figures seen from an unusual angle. The National Gallery of Art makes this image available under its Open Access policy. <a href="https://www.nga.gov/artworks/46569-boating-party" target="_blank" rel="noreferrer">National Gallery of Art record ↗</a></figcaption>
+          </figure>
+        </div>
+        <p class="rights-note">The artist died in 1926. The reproductions on this page are identified by their source institutions or Wikimedia Commons as public domain / Open Access. Copyright rules can differ by country; consult the linked source records for details.</p>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.cassatt-portrait,.cassatt-gallery{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
+.cassatt-portrait h2,.cassatt-gallery h2{margin:0 0 16px;color:#172538;font:600 27px "Playfair Display",serif}
+.cassatt-portrait figure{margin:18px auto 0;max-width:680px;text-align:center}
+.cassatt-portrait img{display:block;width:100%;max-width:600px;max-height:560px;object-fit:contain;margin:0 auto;background:#fff;border:8px solid #fff;box-shadow:0 8px 24px rgba(20,25,30,.1)}
+.cassatt-portrait figcaption,.cassatt-gallery figcaption{margin:12px auto 0;color:#697482;font-size:12px;line-height:1.7;text-align:left}
+.cassatt-portrait a,.cassatt-gallery a{color:#8b6b32;font-weight:700}
+.gallery-intro{max-width:790px;color:#596574;line-height:1.7}
+.artwork-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
+.artwork-grid figure{margin:0;padding:14px;background:#fffefa;border:1px solid #e5e0d6;min-width:0}
+.artwork-grid figure>a{display:flex;align-items:center;justify-content:center;height:370px;background:#eeece7;overflow:hidden}
+.artwork-grid img{display:block;width:100%;height:100%;object-fit:contain}
+.artwork-grid figcaption{padding:8px 3px 2px}
+.rights-note{margin:20px 0 0;color:#697482;font-size:12px;line-height:1.7}
+@media(max-width:700px){.cassatt-portrait,.cassatt-gallery{padding:18px}.artwork-grid{grid-template-columns:1fr}.artwork-grid figure>a{height:auto;min-height:260px;max-height:440px}.artwork-grid img{max-height:440px}}
+</style>
