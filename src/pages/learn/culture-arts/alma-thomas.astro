@@ -1,0 +1,68 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/alma-thomas.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Alma Thomas — American Artists" description="Discover Alma Thomas, American abstract painter and art educator, through her life, art, colour, and free museum resources.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">ALMA THOMAS · 1891–1978</span>
+      </div>
+      <section class="thomas-portrait" aria-labelledby="thomas-portrait-title">
+        <h2 id="thomas-portrait-title">Who Was Alma Thomas?</h2>
+        <figure>
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Alma_Thomas_Official_Photo.jpg/960px-Alma_Thomas_Official_Photo.jpg" alt="Alma Thomas, photographed by the United States government in 1969" loading="eager" fetchpriority="high" />
+          <figcaption>Alma Thomas, official photograph dated August 14, 1969. Photograph by the United States Government; identified as public domain in the United States. <a href="https://commons.wikimedia.org/wiki/File:Alma_Thomas_Official_Photo.jpg" target="_blank" rel="noreferrer">Image source and rights information ↗</a></figcaption>
+        </figure>
+      </section>
+      <section class="thomas-gallery" aria-labelledby="thomas-gallery-title">
+        <h2 id="thomas-gallery-title">Three works by Alma Thomas</h2>
+        <p class="gallery-intro">Explore three paintings through the official museum records. The paintings remain protected by copyright, so we provide direct museum links rather than reproducing images without permission.</p>
+        <div class="work-links">
+          <article><span class="work-date">1970</span><h3><em>The Eclipse</em></h3><p>A painting inspired by the total solar eclipse of March 1970, with a dark centre and radiating rings of colour.</p><a href="https://americanart.si.edu/artwork/eclipse-24007" target="_blank" rel="noreferrer">View at Smithsonian American Art Museum ↗</a></article>
+          <article><span class="work-date">1973</span><h3><em>Aquatic Gardens</em></h3><p>A colourful abstract response to the water gardens and plant life of Washington, D.C.</p><a href="https://americanart.si.edu/artwork/aquatic-gardens-23999" target="_blank" rel="noreferrer">View at Smithsonian American Art Museum ↗</a></article>
+          <article><span class="work-date">1973</span><h3><em>Red Rose Cantata</em></h3><p>A work that connects floral inspiration with the rhythm and structure suggested by music.</p><a href="https://www.nga.gov/artworks/122696-red-rose-cantata" target="_blank" rel="noreferrer">View at National Gallery of Art ↗</a></article>
+        </div>
+        <p class="rights-note">The linked museum pages provide the authoritative images, descriptions, and collection information. Please consult each institution's rights and reproduction guidance before reusing an artwork image.</p>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.thomas-portrait,.thomas-gallery{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
+.thomas-portrait h2,.thomas-gallery h2{margin:0 0 16px;color:#172538;font:600 27px "Playfair Display",serif}
+.thomas-portrait figure{margin:18px auto 0;max-width:680px;text-align:center}
+.thomas-portrait img{display:block;width:100%;max-width:520px;max-height:650px;object-fit:contain;margin:0 auto;background:#fff;border:8px solid #fff;box-shadow:0 8px 24px rgba(20,25,30,.1)}
+.thomas-portrait figcaption{margin:12px auto 0;color:#697482;font-size:12px;line-height:1.7;text-align:left}
+.thomas-portrait a,.thomas-gallery a{color:#8b6b32;font-weight:700}
+.gallery-intro{max-width:790px;color:#596574;line-height:1.7}
+.work-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.work-links article{padding:20px;background:#fffefa;border:1px solid #e5e0d6;min-width:0}
+.work-date{font-size:11px;letter-spacing:.12em;color:#8b6b32;font-weight:700}
+.work-links h3{margin:8px 0;color:#172538;font:600 22px "Playfair Display",serif}
+.work-links p{color:#596574;line-height:1.65;font-size:14px}
+.work-links a{font-size:13px}
+.rights-note{margin:20px 0 0;color:#697482;font-size:12px;line-height:1.7}
+@media(max-width:850px){.work-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.thomas-portrait,.thomas-gallery{padding:18px}.work-links{grid-template-columns:1fr}}
+</style>
