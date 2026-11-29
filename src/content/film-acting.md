@@ -51,7 +51,7 @@ The famous Hollywood sign did not originally advertise the film industry. Erecte
 - [Sony — Columbia Pictures' 100-year history](https://www.sony.com/en/SonyInfo/blog/2024/01/24/)
 - [Turner Classic Movies — MGM at 100](https://www.tcm.com/articles/021897/tcm-spotlight-mgm-100th)
 
-## 3. A Brief History of American Cinema
+## 2. A Brief History of American Cinema
 
 ### The silent era
 
