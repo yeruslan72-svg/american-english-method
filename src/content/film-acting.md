@@ -191,9 +191,9 @@ The Western is one of the most recognisable American film genres. Its stories of
 
 **Gary Cooper (1901–1961)** — Remembered for *High Noon*, in which a town marshal faces danger while the community hesitates to support him. Cooper's restrained performance became an influential portrait of courage and personal responsibility. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Gary-Cooper).
 
-**James Arness (1923–2011)** — Best known for playing Marshal Matt Dillon in the long-running television Western *Gunsmoke*. His performance made him one of the most familiar lawmen in American television history. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/James-Arness).
+**James Arness (1923–2011)** — Best known for playing Marshal Matt Dillon in the long-running television Western *Gunsmoke*. His performance made him one of the most familiar lawmen in American television history. [Biography at Encyclopaedia Britannica](https://www.imdb.com/name/nm0000790/bio/).
 
-**Chuck Connors (1921–1992)** — Played Lucas McCain, the rancher and skilled marksman in the television Western *The Rifleman*. The series became a popular example of the family-centred television Western. [The Rifleman — television history at IMDb](https://www.imdb.com/title/tt0050032/).
+**Chuck Connors (1921–1992)** — Played Lucas McCain, the rancher and skilled marksman in the television Western *The Rifleman*. The series became a popular example of the family-centred television Western. [The Rifleman — television history at IMDb](https://sabr.org/bioproj/person/chuck-connors/).
 
 ### Westerns in later generations
 
