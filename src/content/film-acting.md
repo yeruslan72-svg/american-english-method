@@ -149,7 +149,37 @@ The four figures above offer only a small introduction to American screen histor
 
 For a historical starting point, the [American Film Institute's 50 Greatest American Screen Legends](https://www.afi.com/afis-100-years-100-stars/) is a useful reference for classic cinema. Its list focuses on performers whose screen careers meet AFI's historical criteria; the selection above extends the conversation into later generations.
 
-## 5. How a Film Tells a Story
+## 5. Action Movie Legends — Легенды боевиков
+
+Action films became one of the most internationally successful parts of American popular cinema. Their stars brought together physical skill, screen presence, memorable characters, spectacular stunts, and often a recognisable sense of humour. Many leading action performers were born outside the United States, but their work became an important part of Hollywood film history.
+
+### The stars who defined the genre
+
+**Sylvester Stallone (born 1946)** — Actor, screenwriter, and director. He created two of the best-known action heroes in cinema: boxer Rocky Balboa in *Rocky* and soldier John Rambo in *First Blood* and its sequels. Stallone's career is also an example of how an actor can shape a character by writing the story himself. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Sylvester-Stallone).
+
+**Arnold Schwarzenegger (born 1947)** — Austrian-born actor, former professional bodybuilder, and politician who became a major Hollywood star. His role as the Terminator made him an international icon; other popular films include *Predator*, *Total Recall*, and *True Lies*. His career is a striking example of an international performer becoming a central figure in American popular culture. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Arnold-Schwarzenegger).
+
+**Dolph Lundgren (born 1957)** — Swedish actor, director, and martial artist. International audiences noticed him as the formidable Ivan Drago in *Rocky IV*. He later appeared in action films such as *Universal Soldier* and *The Expendables*. His background in martial arts helped shape his screen identity. [Biography at Encyclopaedia Britannica](https://www.britannica.com/).
+
+**Dwayne Johnson (born 1972)** — American actor and former professional wrestler, widely known as “The Rock.” He moved from sports entertainment into leading roles in films such as *The Scorpion King*, *Fast & Furious* titles, and *Jumanji: Welcome to the Jungle*. His screen persona often combines physical strength, comedy, and an approachable sense of humour. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Dwayne-Johnson).
+
+**Jason Statham (born 1967)** — English actor and former competitive diver who became a familiar face in modern action cinema. His films include *The Transporter*, *Crank*, *The Expendables*, and the *Fast & Furious* series. His style is associated with fast-paced choreography, martial-arts-inspired action, and dry British humour. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Jason-Statham).
+
+### More action stars worth discovering
+
+**Bruce Willis (1955–2025)** — Known internationally for playing John McClane in the *Die Hard* films, as well as roles in *Pulp Fiction* and *The Fifth Element*. His characters often combine toughness with sarcasm and vulnerability. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Bruce-Willis).
+
+**Keanu Reeves (born 1964)** — Canadian actor whose work in American productions includes *Speed*, *The Matrix* series, and *John Wick*. He is especially admired for the physical preparation and precise action choreography in his roles. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Keanu-Reeves).
+
+**Jackie Chan (born 1954)** — Hong Kong-born actor, martial artist, and filmmaker whose innovative combination of martial arts, physical comedy, and dangerous stunts influenced action cinema around the world. Hollywood audiences know him from *Rush Hour* and other international productions. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Jackie-Chan).
+
+**Chuck Norris (1940–2026)** — Martial artist and actor who became a familiar action-film and television star through *The Way of the Dragon*, *Missing in Action*, and the series *Walker, Texas Ranger*. His screen image became part of American action-culture folklore. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Chuck-Norris).
+
+**Michelle Yeoh (born 1962)** — Malaysian actor celebrated for her martial-arts performances and dramatic range. Her international career includes *Tomorrow Never Dies*, *Crouching Tiger, Hidden Dragon*, and *Everything Everywhere All at Once*. She demonstrates how action cinema can combine athletic performance with complex character work. [Biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Michelle-Yeoh).
+
+These performers have different national backgrounds and acting traditions. Their inclusion here is about their influence on Hollywood and international action cinema, not a claim that they were all born in the United States.
+
+## 6. How a Film Tells a Story
 
 A film usually brings together several elements:
 
@@ -164,7 +194,7 @@ A film usually brings together several elements:
 
 A director works with actors, writers, cinematographers, editors, designers, composers, and many other professionals. A finished film is a collaborative work.
 
-## 6. English You Can Hear on Screen
+## 7. English You Can Hear on Screen
 
 Film dialogue is useful because people speak to achieve something: to ask for help, explain a problem, disagree, apologise, make a joke, or persuade another person. Notice not only the words but also the speaker's tone, speed, pauses, and body language.
 
@@ -214,7 +244,7 @@ Film dialogue is useful because people speak to achieve something: to ask for he
 
 Film dialogue is written and performed. It can sound natural, but it is not always identical to spontaneous conversation. Actors may speak more clearly, dramatically, or formally than people do in everyday life. Listen for contractions such as *I'm, we're, don't,* and *I've*, as well as informal phrases and differences in pronunciation.
 
-## 7. Listening and Viewing Practice
+## 8. Listening and Viewing Practice
 
 The Library of Congress National Screening Room offers a selection of historical films from its collections for online viewing. Some films are public domain; others are presented under specific permissions. Always check the viewing and reuse information on the individual film page.
 
@@ -242,7 +272,7 @@ Choose a short scene or an archival film clip that is legally available to watch
 4. Which expression would be useful in everyday conversation?
 5. What do the camera and music add to the scene?
 
-## 8. Speaking and Writing Practice
+## 9. Speaking and Writing Practice
 
 ### Speaking
 
@@ -265,7 +295,7 @@ Write 120–150 words on one topic:
 
 Use linking expressions such as *although, however, because, for example, in contrast,* and *in my opinion*.
 
-## 9. Free and Reliable Film Resources
+## 10. Free and Reliable Film Resources
 
 - [Library of Congress — National Screening Room](https://www.loc.gov/collections/national-screening-room/) — historical films selected from the Library's collections.
 - [Library of Congress — National Film Registry: films to watch online](https://www.loc.gov/programs/national-film-preservation-board/film-registry/watch-films-on-the-national-film-registry/) — viewing links for selected registry films.
