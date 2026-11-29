@@ -51,7 +51,7 @@ The famous Hollywood sign did not originally advertise the film industry. Erecte
 - [Sony — Columbia Pictures' 100-year history](https://www.sony.com/en/SonyInfo/blog/2024/01/24/)
 - [Turner Classic Movies — MGM at 100](https://www.tcm.com/articles/021897/tcm-spotlight-mgm-100th)
 
-## 2. A Brief History of American Cinema
+## 3. A Brief History of American Cinema
 
 ### The silent era
 
@@ -77,7 +77,7 @@ From the late 1960s and through the 1970s, younger filmmakers experimented with 
 
 Today, American filmmaking includes studio blockbusters, independent features, documentaries, animation, streaming productions, and films made by creators from many different backgrounds. Technology has changed how movies are produced and distributed, but character, conflict, dialogue, and storytelling remain central.
 
-## 2. Four People Who Shaped the Screen
+## 3. Four People Who Shaped the Screen
 
 ## Buster Keaton (1895–1966)
 
@@ -111,7 +111,7 @@ Spielberg is known for visual storytelling: camera movement, framing, editing, s
 
 **Explore:** [Steven Spielberg — biography at Encyclopaedia Britannica](https://www.britannica.com/biography/Steven-Spielberg) · [AFI Catalog of Feature Films](https://catalog.afi.com/)
 
-## 3. How a Film Tells a Story
+## 4. How a Film Tells a Story
 
 A film usually brings together several elements:
 
@@ -126,7 +126,7 @@ A film usually brings together several elements:
 
 A director works with actors, writers, cinematographers, editors, designers, composers, and many other professionals. A finished film is a collaborative work.
 
-## 4. English You Can Hear on Screen
+## 5. English You Can Hear on Screen
 
 Film dialogue is useful because people speak to achieve something: to ask for help, explain a problem, disagree, apologise, make a joke, or persuade another person. Notice not only the words but also the speaker's tone, speed, pauses, and body language.
 
@@ -176,7 +176,7 @@ Film dialogue is useful because people speak to achieve something: to ask for he
 
 Film dialogue is written and performed. It can sound natural, but it is not always identical to spontaneous conversation. Actors may speak more clearly, dramatically, or formally than people do in everyday life. Listen for contractions such as *I'm, we're, don't,* and *I've*, as well as informal phrases and differences in pronunciation.
 
-## 5. Listening and Viewing Practice
+## 6. Listening and Viewing Practice
 
 The Library of Congress National Screening Room offers a selection of historical films from its collections for online viewing. Some films are public domain; others are presented under specific permissions. Always check the viewing and reuse information on the individual film page.
 
@@ -204,7 +204,7 @@ Choose a short scene or an archival film clip that is legally available to watch
 4. Which expression would be useful in everyday conversation?
 5. What do the camera and music add to the scene?
 
-## 6. Speaking and Writing Practice
+## 7. Speaking and Writing Practice
 
 ### Speaking
 
@@ -227,7 +227,7 @@ Write 120–150 words on one topic:
 
 Use linking expressions such as *although, however, because, for example, in contrast,* and *in my opinion*.
 
-## 7. Free and Reliable Film Resources
+## 8. Free and Reliable Film Resources
 
 - [Library of Congress — National Screening Room](https://www.loc.gov/collections/national-screening-room/) — historical films selected from the Library's collections.
 - [Library of Congress — National Film Registry: films to watch online](https://www.loc.gov/programs/national-film-preservation-board/film-registry/watch-films-on-the-national-film-registry/) — viewing links for selected registry films.
