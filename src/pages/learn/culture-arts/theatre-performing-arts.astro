@@ -1,0 +1,78 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/theatre-performing-arts.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Theatre & Performing Arts — American Culture & Arts" description="Explore Broadway, American theatre, musical theatre, modern dance, performers, and stage English.">
+  <article class="section lesson-page theatre-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">AMERICAN CULTURE &amp; ARTS · 06</span>
+        <span class="source-path">THEATRE &amp; PERFORMING ARTS</span>
+      </div>
+      <section class="theatre-hero">
+        <p class="eyebrow">BROADWAY · MUSICAL THEATRE · STAGE TRADITIONS</p>
+        <h1>Theatre &amp; Performing Arts</h1>
+        <p>Meet Broadway, American theatre, dance, and performers who brought stories to the stage.</p>
+        <p class="translation">Знакомимся с Бродвеем, американским театром, мюзиклами, танцем и артистами, которые оживляют истории на сцене.</p>
+      </section>
+      <section class="theatre-gallery" aria-labelledby="theatre-gallery-title">
+        <h2 id="theatre-gallery-title">Four influential stage artists</h2>
+        <div class="theatre-grid">
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Lin-Manuel_Miranda.jpg/500px-Lin-Manuel_Miranda.jpg" alt="Lin-Manuel Miranda, composer and performer of Hamilton" loading="eager" />
+            <figcaption><strong>Lin-Manuel Miranda</strong><br/>Composer, lyricist, and performer<br/><a href="https://commons.wikimedia.org/wiki/File:Lin-Manuel_Miranda.jpg" target="_blank" rel="noreferrer">U.S. Department of the Treasury, 2016 · public domain in the U.S. ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Ailey_Portrait.webp/500px-Ailey_Portrait.webp" alt="Portrait of choreographer Alvin Ailey" loading="lazy" />
+            <figcaption><strong>Alvin Ailey</strong><br/>Dancer and choreographer · 1931–1989<br/><a href="https://commons.wikimedia.org/wiki/File:Ailey_Portrait.webp" target="_blank" rel="noreferrer">Library of Congress, 1955 · CC0 ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Martha_Graham_by_Nickolas_Muray.jpg/500px-Martha_Graham_by_Nickolas_Muray.jpg" alt="Portrait of modern dance pioneer Martha Graham" loading="lazy" />
+            <figcaption><strong>Martha Graham</strong><br/>Modern dancer and choreographer · 1894–1991<br/><a href="https://commons.wikimedia.org/wiki/File:Martha_Graham_by_Nickolas_Muray.jpg" target="_blank" rel="noreferrer">Photo: Nickolas Muray, 1922 · public domain in the U.S. ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Audra_mcdonald_2021_1.jpg/500px-Audra_mcdonald_2021_1.jpg" alt="Audra McDonald at the Tony Awards in 2021" loading="lazy" />
+            <figcaption><strong>Audra McDonald</strong><br/>Stage and screen performer · born 1970<br/><a href="https://commons.wikimedia.org/wiki/File:Audra_mcdonald_2021_1.jpg" target="_blank" rel="noreferrer">The Tony Awards, 2021 · CC BY 3.0 ↗</a></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">Each portrait links to its original Wikimedia Commons file page with source information and the applicable reuse license. Public-domain status may apply specifically in the United States.</p>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.theatre-hero{margin:28px 0 34px;padding:48px 42px;background:linear-gradient(120deg,#0d1929,#263b51);color:#fffefa}
+.theatre-hero h1{margin:10px 0 14px;font:600 clamp(34px,5vw,54px)/1.15 "Playfair Display",serif}
+.theatre-hero>p:not(.eyebrow){max-width:760px;color:#e0e4e9;font-size:18px;line-height:1.7}
+.theatre-hero .translation{color:#c5cdd6;font-size:14px}
+.theatre-gallery{margin:34px 0 30px}
+.theatre-gallery h2{margin-bottom:18px;color:#172538;font:600 27px "Playfair Display",serif}
+.theatre-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.theatre-grid figure{margin:0;overflow:hidden;border:1px solid #e2ded5;background:#fffefa}
+.theatre-grid img{display:block;width:100%;height:280px;object-fit:cover;object-position:center top;background:#f2f0eb}
+.theatre-grid figcaption{padding:13px 14px;color:#596575;font-size:12px;line-height:1.65}
+.theatre-grid figcaption strong{color:#172538;font-size:15px}
+.theatre-grid a{color:#8b6b32;text-decoration:underline;text-underline-offset:2px}
+.gallery-note{margin-top:12px;color:#7b8490;font-size:12px;line-height:1.6}
+@media(max-width:850px){.theatre-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.theatre-hero{padding:34px 24px}.theatre-grid{grid-template-columns:1fr 1fr;gap:10px}.theatre-grid img{height:220px}.theatre-grid figcaption{padding:10px;font-size:11px}}
+</style>
