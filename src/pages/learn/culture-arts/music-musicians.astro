@@ -1,0 +1,78 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/music-musicians.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Music & Musicians — American Culture & Arts" description="Explore American music traditions, Louis Armstrong, Bessie Smith, Johnny Cash, Aretha Franklin, and learn English through music.">
+  <article class="section lesson-page music-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">AMERICAN CULTURE &amp; ARTS · 04</span>
+        <span class="source-path">MUSIC &amp; MUSICIANS</span>
+      </div>
+      <section class="music-hero">
+        <p class="eyebrow">THE SOUND OF AMERICA</p>
+        <h1>Music &amp; Musicians</h1>
+        <p>Discover the traditions, voices, and stories that shaped American music — and build your English through listening, reading, and speaking.</p>
+        <p class="translation">Знакомимся с американской музыкой и музыкантами, одновременно расширяя словарный запас и практикуя английский язык.</p>
+      </section>
+      <section class="musician-gallery" aria-labelledby="musician-gallery-title">
+        <h2 id="musician-gallery-title">Four influential voices</h2>
+        <div class="musician-grid">
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Louis_Armstrong.jpg/960px-Louis_Armstrong.jpg" alt="Jazz musician and trumpeter Louis Armstrong, photographed in 1953" loading="eager" />
+            <figcaption><strong>Louis Armstrong</strong><br/>Jazz trumpeter and singer · 1901–1971<br/><a href="https://commons.wikimedia.org/wiki/File:Louis_Armstrong.jpg" target="_blank" rel="noreferrer">1953 portrait · public domain ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/BessieSmith.jpg/960px-BessieSmith.jpg" alt="Blues singer Bessie Smith, photographed by Carl Van Vechten in 1936" loading="lazy" />
+            <figcaption><strong>Bessie Smith</strong><br/>Blues singer · c. 1895–1937<br/><a href="https://commons.wikimedia.org/wiki/File:BessieSmith.jpg" target="_blank" rel="noreferrer">1936 portrait · public domain mark ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Johnny_Cash_1977.jpg/500px-Johnny_Cash_1977.jpg" alt="Country singer Johnny Cash in a 1977 portrait" loading="lazy" />
+            <figcaption><strong>Johnny Cash</strong><br/>Country singer and songwriter · 1932–2003<br/><a href="https://commons.wikimedia.org/wiki/File:Johnny_Cash_1977.jpg" target="_blank" rel="noreferrer">1977 portrait · public domain in the U.S. ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Aretha_Franklin_on_January_20%2C_2009.jpg/960px-Aretha_Franklin_on_January_20%2C_2009.jpg" alt="Aretha Franklin singing at the 2009 presidential inauguration" loading="lazy" />
+            <figcaption><strong>Aretha Franklin</strong><br/>Soul singer · 1942–2018<br/><a href="https://commons.wikimedia.org/wiki/File:Aretha_Franklin_on_January_20,_2009.jpg" target="_blank" rel="noreferrer">Official U.S. Air Force photograph · public domain in the U.S. ↗</a></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">The photographs are credited to their archives and photographers. Rights statements are linked with each image; some public-domain determinations apply specifically in the United States.</p>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.music-hero{margin:28px 0 34px;padding:48px 42px;background:linear-gradient(120deg,#0d1929,#263b51);color:#fffefa}
+.music-hero h1{margin:10px 0 14px;font:600 clamp(38px,5vw,56px)/1.12 "Playfair Display",serif}
+.music-hero>p:not(.eyebrow){max-width:760px;color:#e4e8ec;font-size:18px;line-height:1.75}
+.music-hero .translation{font-size:14px;color:#c5cdd6}
+.musician-gallery{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
+.musician-gallery h2{margin:0 0 20px;color:#172538;font:600 27px "Playfair Display",serif}
+.musician-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.musician-grid figure{margin:0;padding:12px;background:#fffefa;border:1px solid #e5e0d6;min-width:0}
+.musician-grid img{display:block;width:100%;height:280px;object-fit:contain;background:#efede8}
+.musician-grid figcaption{padding:10px 2px 3px;color:#596574;font-size:12px;line-height:1.65}
+.musician-grid figcaption strong{color:#172538;font-size:15px}
+.musician-grid a{color:#8b6b32;font-weight:700}
+.gallery-note{margin:16px 0 0;color:#697482;font-size:12px;line-height:1.7}
+@media(max-width:900px){.musician-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.music-hero{padding:32px 22px}.musician-gallery{padding:18px}.musician-grid{grid-template-columns:1fr}.musician-grid img{height:auto;max-height:420px;object-fit:contain}}
+</style>
