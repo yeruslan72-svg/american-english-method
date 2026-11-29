@@ -28,19 +28,19 @@ Krasner's work is especially interesting because it changed considerably over ti
 
 This monumental painting is an important example of Krasner's large-scale abstract work. Its sweeping forms and vigorous brushwork create a sense of growth, movement, and natural energy. The work is in the collection of the Whitney Museum of American Art.
 
-[Explore The Seasons at the Whitney Museum](https://whitney.org/collection/works/3631)
+[Explore The Seasons at the Whitney Museum](https://whitney.org/collection/works/6153)
 
 ### Gaea (1966)
 
 In *Gaea*, Krasner brings together layered shapes, rhythmic marks, and earthy colour. The painting's title refers to the Greek personification of Earth, and the work has often been discussed in relation to organic forms and the natural world. MoMA includes the work in its collection.
 
-[Explore Gaea at MoMA](https://www.moma.org/collection/works/79216)
+[Explore Gaea at MoMA](https://www.moma.org/collection/works/79162)
 
 ### The Springs (1964)
 
 *The Springs* demonstrates Krasner's ability to combine the visual language of her earlier "Little Images" with broad, expressive gestures. The National Museum of Women in the Arts describes the work's interlocking circles, ovals, and chevron-like shapes, which create movement across the canvas.
 
-[Explore The Springs at the National Museum of Women in the Arts](https://nmwa.org/art/collection/the-springs/)
+[Explore The Springs at the National Museum of Women in the Arts](https://nmwa.org/art/collection/springs/)
 
 *The paintings remain protected by copyright. This page therefore links to the museums' official collection records rather than reproducing copyrighted images.*
 
