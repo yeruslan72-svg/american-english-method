@@ -1,0 +1,105 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/lee-krasner.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Lee Krasner — American Artists" description="Discover Lee Krasner, pioneering American Abstract Expressionist, through her life, artistic reinvention, selected works, and free museum resources.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">LEE KRASNER · 1908–1984</span>
+      </div>
+      <section class="krasner-portrait" aria-labelledby="krasner-portrait-title">
+        <h2 id="krasner-portrait-title">Who Was Lee Krasner?</h2>
+        <figure>
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lee_Krasner%2C_artist%2C_cropped.jpg/960px-Lee_Krasner%2C_artist%2C_cropped.jpg" alt="Portrait of American painter Lee Krasner in 1983, photographed by Bernard Gotfryd" loading="eager" fetchpriority="high" />
+          <figcaption>Lee Krasner, photographed by Bernard Gotfryd in 1983. Library of Congress, Prints and Photographs Division, LC-DIG-gtfy-01933. Wikimedia Commons records no known copyright restrictions on publication; privacy and publicity rights may apply. <a href="https://commons.wikimedia.org/wiki/File:Lee_Krasner,_artist,_cropped.jpg" target="_blank" rel="noreferrer">Image source and rights information ↗</a></figcaption>
+        </figure>
+      </section>
+      <section class="krasner-visual" aria-labelledby="krasner-visual-title">
+        <h2 id="krasner-visual-title">A visual guide to Abstract Expressionism</h2>
+        <p>This is an original educational illustration, not a painting by Lee Krasner. It demonstrates ideas to look for in abstract art: overlapping forms, energetic marks, rhythm, and a balance between open and crowded space.</p>
+        <svg class="abstract-study" viewBox="0 0 900 390" role="img" aria-label="Original abstract educational illustration with layered shapes, sweeping lines, and repeated marks">
+          <rect x="0" y="0" width="900" height="390" rx="8" fill="#eee8d9"/>
+          <path d="M25 295 C130 65 235 355 360 150 S610 40 865 260" fill="none" stroke="#31594c" stroke-width="26" stroke-linecap="round"/>
+          <path d="M-20 110 C140 240 240 10 400 180 S690 360 930 75" fill="none" stroke="#bd573e" stroke-width="13" stroke-linecap="round"/>
+          <path d="M95 30 L245 80 L205 210 L65 175 Z" fill="#d2a84d" opacity=".92"/>
+          <path d="M330 45 C430 5 520 65 505 150 C490 230 370 230 330 155 C300 100 305 65 330 45Z" fill="#6c7890" opacity=".9"/>
+          <path d="M600 215 C690 125 815 170 830 270 C845 350 700 370 620 315Z" fill="#a8a27b" opacity=".95"/>
+          <g fill="none" stroke="#262c32" stroke-width="7" stroke-linecap="round">
+            <path d="M270 300 l30 -45 m-5 60 l35 -45 m-2 60 l38 -46 m-5 62 l40 -50"/>
+            <path d="M540 35 l38 28 m-48 -2 l40 28 m-52 -1 l39 28"/>
+            <path d="M690 55 q30 40 65 4 m-52 30 q30 40 65 4"/>
+          </g>
+          <g fill="#f7f3e9" opacity=".9">
+            <circle cx="150" cy="265" r="13"/><circle cx="178" cy="244" r="8"/><circle cx="200" cy="275" r="10"/>
+            <circle cx="470" cy="280" r="9"/><circle cx="495" cy="300" r="14"/><circle cx="520" cy="275" r="7"/>
+          </g>
+        </svg>
+        <p class="illustration-note">Study the movement of the lines and the relationships between shapes. Then compare these ideas with the original paintings linked below.</p>
+      </section>
+      <section class="krasner-gallery" aria-labelledby="krasner-gallery-title">
+        <h2 id="krasner-gallery-title">Three works to explore</h2>
+        <p class="gallery-intro">The original paintings are protected by copyright, so we link directly to the museums that care for them. Each record provides an authentic view of the artwork and further interpretation.</p>
+        <div class="work-grid">
+          <article>
+            <span class="work-date">1957 · Whitney Museum</span>
+            <h3><em>The Seasons</em></h3>
+            <p>A monumental canvas with sweeping, brightly coloured plant-like forms. The Whitney's audio guide invites viewers to follow the movement of its lines.</p>
+            <a href="https://whitney.org/collection/works/6153" target="_blank" rel="noreferrer">View the painting at the Whitney ↗</a>
+          </article>
+          <article>
+            <span class="work-date">1966 · MoMA</span>
+            <h3><em>Gaea</em></h3>
+            <p>Broad, energetic strokes and organic shapes reflect Krasner's interest in nature and the ancient Earth goddess named in the title.</p>
+            <a href="https://www.moma.org/collection/works/79162" target="_blank" rel="noreferrer">View the painting at MoMA ↗</a>
+          </article>
+          <article>
+            <span class="work-date">1964 · National Museum of Women in the Arts</span>
+            <h3><em>The Springs</em></h3>
+            <p>Interlocking circles, ovals, and curved forms combine with expressive marks in a painting named after the Long Island community where Krasner lived and worked.</p>
+            <a href="https://nmwa.org/art/collection/springs/" target="_blank" rel="noreferrer">View the painting at NMWA ↗</a>
+          </article>
+        </div>
+        <p class="rights-note">Artwork images are not reproduced here. The linked museum pages display the works and provide their own copyright and reproduction information.</p>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.krasner-portrait,.krasner-visual,.krasner-gallery{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
+.krasner-portrait h2,.krasner-visual h2,.krasner-gallery h2{margin:0 0 16px;color:#172538;font:600 27px "Playfair Display",serif}
+.krasner-portrait figure{margin:18px auto 0;max-width:620px;text-align:center}
+.krasner-portrait img{display:block;width:100%;max-width:500px;max-height:620px;object-fit:contain;margin:0 auto;background:#fff;border:8px solid #fff;box-shadow:0 8px 24px rgba(20,25,30,.1)}
+.krasner-portrait figcaption{margin:12px auto 0;color:#697482;font-size:12px;line-height:1.7;text-align:left}
+.krasner-portrait a,.work-grid a{color:#8b6b32;font-weight:700}
+.krasner-visual p,.gallery-intro{max-width:850px;color:#596574;line-height:1.7}
+.abstract-study{display:block;width:100%;height:auto;margin:20px auto;background:#eee8d9;border:1px solid #ddd5c5}
+.illustration-note,.rights-note{margin:12px 0 0;color:#697482;font-size:12px;line-height:1.7}
+.work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.work-grid article{padding:20px;background:#fffefa;border:1px solid #e5e0d6;display:flex;flex-direction:column;align-items:flex-start}
+.work-date{font-size:11px;color:#7a8490;font-weight:700;letter-spacing:.04em}
+.work-grid h3{margin:10px 0;color:#172538;font:600 22px "Playfair Display",serif}
+.work-grid p{color:#596574;font-size:14px;line-height:1.7;flex:1}
+.work-grid a{font-size:13px;line-height:1.6}
+@media(max-width:760px){.work-grid{grid-template-columns:1fr}.krasner-portrait,.krasner-visual,.krasner-gallery{padding:18px}}
+</style>
