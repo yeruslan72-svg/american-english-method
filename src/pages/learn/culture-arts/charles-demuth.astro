@@ -1,0 +1,72 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/charles-demuth.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Charles Demuth — American Artists" description="Discover Charles Demuth, American Precisionism, modern industrial landscapes, and visual English learning activities.">
+  <article class="section lesson-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
+        <span class="source-path">CHARLES DEMUTH · 1883–1935</span>
+      </div>
+      <section class="demuth-portrait" aria-labelledby="demuth-portrait-title">
+        <h2 id="demuth-portrait-title">Who Was Charles Demuth?</h2>
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Charles_Demuth_by_Alfred_Stieglitz.jpg" alt="Portrait photograph of American artist Charles Demuth by Alfred Stieglitz, published in Shadowland in December 1922" loading="lazy" />
+          <figcaption>Charles Demuth, photographed by Alfred Stieglitz; published in <em>Shadowland</em>, December 1922. The photograph is in the public domain. <a href="https://commons.wikimedia.org/wiki/File:Charles_Demuth_by_Alfred_Stieglitz.jpg" target="_blank" rel="noreferrer">Image source and rights information ↗</a></figcaption>
+        </figure>
+      </section>
+      <section class="demuth-gallery" aria-labelledby="demuth-gallery-title">
+        <h2 id="demuth-gallery-title">Two works to explore</h2>
+        <div class="artwork-grid">
+          <figure>
+            <a href="https://commons.wikimedia.org/wiki/File:Charles_Demuth_-_My_Egypt.jpg" target="_blank" rel="noreferrer">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Charles_Demuth_-_My_Egypt.jpg/500px-Charles_Demuth_-_My_Egypt.jpg" alt="My Egypt, 1927, by Charles Demuth: a geometric painting of grain elevators and industrial structures" loading="lazy" />
+            </a>
+            <figcaption><strong><em>My Egypt</em> (1927)</strong><br/>A monumental grain elevator in Demuth's hometown of Lancaster, Pennsylvania. Public-domain artwork; image via Wikimedia Commons and the Whitney Museum collection. <a href="https://www.whitney.org/collection/works/635" target="_blank" rel="noreferrer">Whitney Museum record ↗</a></figcaption>
+          </figure>
+          <figure>
+            <a href="https://commons.wikimedia.org/wiki/File:Charles_Demuth_-_The_Figure_5_in_Gold_(1928).jpg" target="_blank" rel="noreferrer">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Charles_Demuth_-_The_Figure_5_in_Gold_%281928%29.jpg/500px-Charles_Demuth_-_The_Figure_5_in_Gold_%281928%29.jpg" alt="I Saw the Figure 5 in Gold, 1928, by Charles Demuth: a bold composition of a large golden number five and city imagery" loading="lazy" />
+            </a>
+            <figcaption><strong><em>I Saw the Figure 5 in Gold</em> (1928)</strong><br/>A visual portrait inspired by poet William Carlos Williams and his poem “The Great Figure.” The Met image is released under CC0. <a href="https://www.metmuseum.org/art/collection/search/488315" target="_blank" rel="noreferrer">The Metropolitan Museum of Art record ↗</a></figcaption>
+          </figure>
+        </div>
+        <p class="rights-note">The artist died in 1935. The reproductions used here are identified as public domain or CC0 by their respective source records. Copyright rules can differ by country; the source pages provide the full rights details.</p>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.demuth-portrait,.demuth-gallery{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
+.demuth-portrait h2,.demuth-gallery h2{margin:0 0 16px;color:#172538;font:600 27px "Playfair Display",serif}
+.demuth-portrait figure{margin:18px auto 0;max-width:560px;text-align:center}
+.demuth-portrait img{display:block;width:min(100%,390px);max-height:560px;object-fit:contain;margin:0 auto;background:#fff;border:8px solid #fff;box-shadow:0 8px 24px rgba(20,25,30,.1)}
+.demuth-portrait figcaption,.demuth-gallery figcaption{margin:12px auto 0;color:#697482;font-size:12px;line-height:1.7;text-align:left}
+.demuth-portrait a,.demuth-gallery a{color:#8b6b32;font-weight:700}
+.artwork-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.artwork-grid figure{margin:0;padding:14px;background:#fffefa;border:1px solid #e5e0d6}
+.artwork-grid img{display:block;width:100%;height:360px;object-fit:contain;background:#f1eee8}
+.artwork-grid figcaption{padding:8px 3px 2px}
+.rights-note{margin:20px 0 0;color:#697482;font-size:12px;line-height:1.7}
+@media(max-width:700px){.demuth-portrait,.demuth-gallery{padding:18px}.artwork-grid{grid-template-columns:1fr}.artwork-grid img{height:auto;max-height:440px}}
+</style>
