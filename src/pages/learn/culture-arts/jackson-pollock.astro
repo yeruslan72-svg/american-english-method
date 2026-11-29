@@ -23,6 +23,38 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
         <span class="eyebrow">20TH-CENTURY AMERICAN ARTISTS</span>
         <span class="source-path">JACKSON POLLOCK · 1912–1956</span>
       </div>
+      <section class="pollock-visual-intro" aria-labelledby="pollock-visual-title">
+        <h2 id="pollock-visual-title">Inside Pollock’s world of colour and movement</h2>
+        <p>This original educational illustration explains the visual language of drip painting. It is not a reproduction of a Jackson Pollock painting.</p>
+        <figure class="pollock-original-art">
+          <svg viewBox="0 0 1000 470" role="img" aria-labelledby="pollock-svg-title pollock-svg-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="pollock-svg-title">Original abstract illustration of energetic paint lines</title>
+            <desc id="pollock-svg-desc">A wide canvas filled with intersecting curved lines, loops, dots, and splashes in black, ivory, ochre, muted blue, and rust.</desc>
+            <rect width="1000" height="470" fill="#e9e3d6"/>
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M-20 80 C140 20 110 300 290 180 S520 20 680 180 S850 380 1030 130" stroke="#20252b" stroke-width="12"/>
+              <path d="M-20 310 C140 90 220 450 390 260 S590 80 760 300 S900 420 1030 260" stroke="#9b603d" stroke-width="8"/>
+              <path d="M40 -20 C180 160 60 360 260 430 S500 300 590 -20" stroke="#526d7a" stroke-width="10"/>
+              <path d="M220 -20 C340 110 200 260 430 360 S700 330 790 -20" stroke="#262b31" stroke-width="5"/>
+              <path d="M520 -20 C410 120 650 170 570 330 S760 390 900 490" stroke="#b18b4e" stroke-width="13"/>
+              <path d="M-20 210 Q180 40 310 210 T610 190 T1020 220" stroke="#f8f4eb" stroke-width="7"/>
+              <path d="M100 470 Q210 260 360 160 T620 120 T920 30" stroke="#34383c" stroke-width="4"/>
+              <path d="M40 30 Q260 210 430 80 T770 120 T980 380" stroke="#a34f3c" stroke-width="6"/>
+              <path d="M40 390 Q200 250 320 320 T570 420 T950 300" stroke="#526d7a" stroke-width="5"/>
+            </g>
+            <g fill="#20252b"><circle cx="160" cy="145" r="7"/><circle cx="350" cy="70" r="5"/><circle cx="710" cy="230" r="8"/><circle cx="875" cy="90" r="6"/><circle cx="470" cy="400" r="6"/><circle cx="80" cy="260" r="4"/></g>
+            <g fill="#9b603d"><circle cx="260" cy="340" r="8"/><circle cx="560" cy="70" r="5"/><circle cx="810" cy="380" r="7"/><circle cx="940" cy="190" r="4"/></g>
+            <g fill="#526d7a"><circle cx="420" cy="210" r="7"/><circle cx="680" cy="410" r="5"/><circle cx="120" cy="60" r="4"/></g>
+            <g fill="#b18b4e"><circle cx="570" cy="250" r="6"/><circle cx="740" cy="70" r="4"/><circle cx="300" cy="430" r="5"/></g>
+          </svg>
+          <figcaption>Original learning illustration · An abstract study of gesture, rhythm, overlapping lines, and paint movement.</figcaption>
+        </figure>
+        <div class="pollock-process" aria-label="Simplified explanation of the drip painting process">
+          <div><span>01</span><strong>Lay the canvas flat</strong><small>Work around the surface</small></div>
+          <div><span>02</span><strong>Move and apply paint</strong><small>Pour, drip, flick, and layer</small></div>
+          <div><span>03</span><strong>Build visual rhythm</strong><small>Lines and gestures cross the canvas</small></div>
+        </div>
+      </section>
       <section class="pollock-portrait-note">
         <p><strong>Meet the artist</strong></p>
         <p>View a historical 1928 portrait of Jackson Pollock in the Wikimedia Commons record. The photograph is marked public domain in the United States, but its status may differ in Germany, so this site links to the portrait rather than reproducing it.</p>
@@ -46,6 +78,17 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
   </article>
 </BaseLayout>
 <style>
+.pollock-visual-intro{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
+.pollock-visual-intro h2{margin:0 0 8px;color:#172538;font:600 27px "Playfair Display",serif}
+.pollock-visual-intro>p{color:#596574;line-height:1.7}
+.pollock-original-art{margin:22px 0 0}
+.pollock-original-art svg{display:block;width:100%;height:auto;border:8px solid #fffefa;box-shadow:0 8px 24px rgba(20,25,30,.09)}
+.pollock-original-art figcaption{margin-top:10px;color:#727b86;font-size:12px;line-height:1.6}
+.pollock-process{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.pollock-process>div{padding:16px;background:#fffefa;border-top:2px solid #b89552}
+.pollock-process span{display:block;color:#b18b4e;font-size:12px;font-weight:800;letter-spacing:.12em}
+.pollock-process strong{display:block;margin:7px 0;color:#172538}
+.pollock-process small{color:#697482;line-height:1.5}
 .pollock-portrait-note{max-width:760px;margin:2rem auto 2.5rem;padding:22px 26px;background:#f7f5f0;border-left:3px solid #b89552;color:#465363;line-height:1.75}
 .pollock-portrait-note p{margin:5px 0 10px}
 .pollock-portrait-note strong{color:#172538;font:600 21px "Playfair Display",serif}
