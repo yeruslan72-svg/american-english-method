@@ -1,0 +1,78 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { marked } from "marked";
+import markdown from "../../../content/film-acting.md?raw";
+
+const html = marked.parse(markdown) as string;
+const headings = [...markdown.matchAll(/^#{2,3}\s+(.+)$/gm)].map((match, index) => {
+  const text = match[1].trim();
+  const id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + "-" + (index + 1);
+  return { text, id, level: match[0].startsWith("###") ? 3 : 2 };
+});
+let headingIndex = 0;
+const rendered = html.replace(/<h([23])>/g, (_match, level) => {
+  const heading = headings[headingIndex++];
+  return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
+});
+---
+<BaseLayout title="Film & Acting — American Culture & Arts" description="Explore American cinema, actors, directors, film history, and learn natural English through screen language.">
+  <article class="section lesson-page film-page" id="top">
+    <div class="container">
+      <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
+      <div class="lesson-meta">
+        <span class="eyebrow">AMERICAN CULTURE &amp; ARTS · 05</span>
+        <span class="source-path">FILM &amp; ACTING</span>
+      </div>
+      <section class="film-hero">
+        <p class="eyebrow">STORIES ON THE AMERICAN SCREEN</p>
+        <h1>Film &amp; Acting</h1>
+        <p>Explore American cinema, memorable performances, storytelling, and everyday language on screen.</p>
+        <p class="translation">Знакомимся с американским кино, актёрской игрой и языком живых диалогов на экране.</p>
+      </section>
+      <section class="film-gallery" aria-labelledby="film-gallery-title">
+        <h2 id="film-gallery-title">Four influential figures</h2>
+        <div class="film-grid">
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Busterkeaton.jpg/960px-Busterkeaton.jpg" alt="Portrait of silent-film actor and director Buster Keaton" loading="eager" />
+            <figcaption><strong>Buster Keaton</strong><br/>Actor, comedian, and filmmaker · 1895–1966<br/><a href="https://commons.wikimedia.org/wiki/File:Busterkeaton.jpg" target="_blank" rel="noreferrer">Bain News Service · Library of Congress · no known copyright restrictions ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Katharine_Hepburn_Face.jpg/960px-Katharine_Hepburn_Face.jpg" alt="Studio portrait of actor Katharine Hepburn" loading="lazy" />
+            <figcaption><strong>Katharine Hepburn</strong><br/>Film and stage actor · 1907–2003<br/><a href="https://commons.wikimedia.org/wiki/File:Katharine_Hepburn_Face.jpg" target="_blank" rel="noreferrer">MGM studio portrait, c. 1941 · public domain in the U.S. ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sidney_Poitier_1967_CBS_portrait.jpg/500px-Sidney_Poitier_1967_CBS_portrait.jpg" alt="CBS publicity portrait of actor Sidney Poitier in 1967" loading="lazy" />
+            <figcaption><strong>Sidney Poitier</strong><br/>Actor, director, and diplomat · 1927–2022<br/><a href="https://commons.wikimedia.org/wiki/File:Sidney_Poitier_1967_CBS_portrait.jpg" target="_blank" rel="noreferrer">CBS publicity portrait, 1967 · public domain in the U.S. ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Steven_Spielberg_portrait.jpg/960px-Steven_Spielberg_portrait.jpg" alt="Portrait of film director Steven Spielberg at the Venice Film Festival in 1993" loading="lazy" />
+            <figcaption><strong>Steven Spielberg</strong><br/>Film director and producer · born 1946<br/><a href="https://commons.wikimedia.org/wiki/File:Steven_Spielberg_portrait.jpg" target="_blank" rel="noreferrer">Photo by GianAngelo Pistoia, 1993 · CC BY-SA 3.0 ↗</a></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">Each portrait links to its original file page, where the photographer, source, and reuse conditions are identified. Public-domain statements may apply specifically in the United States; the Spielberg portrait is licensed under Creative Commons Attribution-ShareAlike 3.0.</p>
+      </section>
+      <nav class="lesson-toc" aria-label="Page contents">
+        <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
+      </nav>
+      <div class="markdown-content" set:html={rendered} />
+      <div class="lesson-end"><a href="#top">Back to top ↑</a><a href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a></div>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+.film-hero{margin:28px 0 34px;padding:48px 42px;background:linear-gradient(120deg,#0d1929,#263b51);color:#fffefa}
+.film-hero h1{margin:10px 0 14px;font:600 clamp(38px,5vw,56px)/1.12 "Playfair Display",serif}
+.film-hero>p:not(.eyebrow){max-width:760px;color:#e4e8ec;font-size:18px;line-height:1.75}
+.film-hero .translation{font-size:14px;color:#c5cdd6}
+.film-gallery{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
+.film-gallery h2{margin:0 0 20px;color:#172538;font:600 27px "Playfair Display",serif}
+.film-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.film-grid figure{margin:0;padding:12px;background:#fffefa;border:1px solid #e5e0d6;min-width:0}
+.film-grid img{display:block;width:100%;height:280px;object-fit:contain;background:#efede8}
+.film-grid figcaption{padding:10px 2px 3px;color:#596574;font-size:12px;line-height:1.65}
+.film-grid figcaption strong{color:#172538;font-size:15px}
+.film-grid a{color:#8b6b32;font-weight:700}
+.gallery-note{margin:16px 0 0;color:#697482;font-size:12px;line-height:1.7}
+@media(max-width:900px){.film-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.film-hero{padding:32px 22px}.film-gallery{padding:18px}.film-grid{grid-template-columns:1fr}.film-grid img{height:auto;max-height:420px;object-fit:contain}}
+</style>
