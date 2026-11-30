@@ -57,11 +57,27 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
   <h2>Two oceans and many shorelines</h2>
   <p>The continental United States borders the Atlantic Ocean to the east and the Pacific Ocean to the west. The Gulf of Mexico borders the southeastern states. Alaska has Arctic and Pacific coastlines, while Hawaii is an island chain in the Pacific. Beaches and coastal environments vary widely: sandy shores, rocky headlands, salt marshes, dunes, coral reefs, and tidal wetlands.</p>
   <p class="ru">Континентальная часть США омывается Атлантическим океаном на востоке и Тихим океаном на западе. На юго-востоке находится побережье Мексиканского залива. У Аляски есть арктическое и тихоокеанское побережья, а Гавайи — архипелаг в Тихом океане. Побережья разнообразны: песчаные пляжи, скалистые мысы, солёные болота, дюны, коралловые рифы и приливные водно-болотные угодья.</p>
-  <div class="fact-grid">
-    <article><strong>Florida Keys</strong><span>Florida · islands, reefs, and warm coastal waters</span></article>
-    <article><strong>Outer Banks</strong><span>North Carolina · barrier islands and Atlantic beaches</span></article>
-    <article><strong>Big Sur</strong><span>California · rugged Pacific coastline</span></article>
-    <article><strong>Hawaii</strong><span>Pacific Ocean · volcanic islands and beaches</span></article>
+  <div class="coast-grid">
+    <article>
+      <img src="https://floridakeys.noaa.gov/media/img/20240315-key-largo-clear-day-1000.jpg" alt="Brilliant turquoise and deep-blue coastal water off Key Largo in the Florida Keys" loading="lazy">
+      <strong>Florida Keys</strong><span>Florida · islands, reefs, and warm coastal waters</span>
+      <small>Photo: Jack Fishman / NOAA. <a href="https://floridakeys.noaa.gov/wqpp/welcome.html" target="_blank" rel="noopener">NOAA image and water-quality source ↗</a></small>
+    </article>
+    <article>
+      <img src="https://npgallery.nps.gov/GetAsset/3011f0d3-bb6a-4b82-8fef-ca0b654e8040/original.png" alt="Bodie Island Lighthouse at sunrise on North Carolina's Outer Banks" loading="lazy">
+      <strong>Outer Banks</strong><span>North Carolina · barrier islands and Atlantic beaches</span>
+      <small>Photo: Cape Hatteras National Seashore · Public domain. <a href="https://npgallery.nps.gov/AssetDetail/3011f0d3-bb6a-4b82-8fef-ca0b654e8040" target="_blank" rel="noopener">NPS image record ↗</a></small>
+    </article>
+    <article>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Big_Sur_Coastline.jpg/960px-Big_Sur_Coastline.jpg" alt="Rugged Big Sur coastline with Pacific Ocean, green headlands and Bixby Creek Bridge in the distance" loading="lazy">
+      <strong>Big Sur</strong><span>California · rugged Pacific coastline</span>
+      <small>Photo: NOAA's National Ocean Service · <a href="https://commons.wikimedia.org/wiki/File:Big_Sur_Coastline.jpg" target="_blank" rel="noopener">CC BY 2.0 · Image source ↗</a></small>
+    </article>
+    <article>
+      <img src="https://www.nps.gov/npgallery/GetAsset/9B2BFF0E-7980-45A7-9EB9-8843646735B2/proxy/hires" alt="Palm-lined sandy beach, turquoise ocean and dark volcanic rock on Hawaii's Kahuku-Pohue coast" loading="lazy">
+      <strong>Hawaii</strong><span>Pacific Ocean · volcanic islands and beaches</span>
+      <small>NPS Photo. <a href="https://www.nps.gov/havo/learn/historyculture/kahuku-pohue.htm" target="_blank" rel="noopener">Hawaiʻi Volcanoes National Park image and place information ↗</a></small>
+    </article>
   </div>
   <p class="source-link"><a href="https://oceanservice.noaa.gov/" target="_blank" rel="noopener">NOAA Ocean Service — oceans and coasts ↗</a> · <a href="https://www.nps.gov/subjects/coasts/index.htm" target="_blank" rel="noopener">National Park Service — coastal resources ↗</a></p>
 </section>
@@ -207,8 +223,11 @@ h1{max-width:900px;margin:18px 0;font:600 clamp(40px,6vw,64px)/1.1 "Playfair Dis
 .eagle-figure img{max-height:500px;object-fit:contain;background:#e7edf3}
 figcaption{margin-top:9px;color:#818a86;font-size:11px;line-height:1.6}
 figcaption a,.source-link a,.resources a{color:#66846d;font-size:12px;font-weight:700}
-.fact-grid,.park-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
-.fact-grid article,.park-grid article{display:flex;flex-direction:column;gap:8px;padding:17px 19px;border:1px solid #dfe6dc;background:#fbfcf9}.park-grid article img{display:block;width:100%;height:190px;object-fit:cover;background:#e8ece8}.park-grid article small{color:#78857e;font-size:11px;line-height:1.5}.park-grid article small a{color:#315d50;text-decoration:underline}
+.fact-grid,.coast-grid,.park-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
+.fact-grid article,.coast-grid article,.park-grid article{display:flex;flex-direction:column;gap:8px;padding:17px 19px;border:1px solid #dfe6dc;background:#fbfcf9}
+.coast-grid article img,.park-grid article img{display:block;width:100%;height:190px;object-fit:cover;background:#e8ece8}
+.coast-grid article small,.park-grid article small{color:#78857e;font-size:11px;line-height:1.5}
+.coast-grid article small a,.park-grid article small a{color:#315d50;text-decoration:underline}
 .fact-grid strong,.park-grid strong{color:#243b34;font:600 19px "Playfair Display",serif}
 .fact-grid span,.park-grid span{color:#78857e;font-size:12px;line-height:1.6}
 .vocab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#e1e7df;border:1px solid #e1e7df}
