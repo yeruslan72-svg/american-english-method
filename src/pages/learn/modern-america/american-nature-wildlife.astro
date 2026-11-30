@@ -19,22 +19,30 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 <section class="lesson-section">
   <p class="eyebrow">01 · FORESTS, MOUNTAINS & CANYONS</p>
   <h2>Landscapes on a grand scale</h2>
-  <figure class="wide-figure">
-    <img src="https://npgallery.nps.gov/GetAsset/02675190-155D-4519-3E438EDD5512869C/original.jpg" alt="Sunlight and mist filtering through an ancient coast redwood forest" loading="lazy">
-    <figcaption>Fog in an Ancient Coast Redwood Forest, Redwood National and State Parks. U.S. National Park Service · Public domain. <a href="https://npgallery.nps.gov/AssetDetail/02675190-155D-4519-3E438EDD5512869C" target="_blank" rel="noopener">NPS image record ↗</a></figcaption>
-  </figure>
   <p>California's coast redwoods are among the tallest trees on Earth. Their forests create cool, shaded habitats where fog can provide important moisture. Farther east, the Rocky Mountains form a vast mountain system, while the Appalachian Mountains are older and generally more rounded. In the Southwest, canyons reveal layers of rock and a long geological history.</p>
   <p class="ru">Прибрежные секвойи Калифорнии — одни из самых высоких деревьев на Земле. Их леса создают прохладную тенистую среду, а туманы приносят необходимую влагу. Восточнее протянулись Скалистые горы, а древние Аппалачи отличаются более сглаженными формами. На Юго-Западе каньоны открывают слои горных пород и страницы геологической истории.</p>
-  <div class="fact-grid">
-    <article><strong>Redwood National and State Parks</strong><span>California · giant coast redwoods</span></article>
-    <article><strong>Rocky Mountains</strong><span>Western North America · high peaks and alpine habitats</span></article>
-    <article><strong>Appalachian Mountains</strong><span>Eastern United States · forests and rolling ridges</span></article>
-    <article><strong>Grand Canyon</strong><span>Arizona · immense canyon carved by the Colorado River</span></article>
+  <div class="fact-grid landscape-grid">
+    <article>
+      <img src="https://npgallery.nps.gov/GetAsset/02675190-155D-4519-3E438EDD5512869C/original.jpg" alt="Towering coast redwoods rising above a shaded forest floor in Redwood National and State Parks" loading="lazy">
+      <strong>Redwood National and State Parks</strong><span>California · giant coast redwoods</span>
+      <small>U.S. National Park Service · Public domain. <a href="https://npgallery.nps.gov/AssetDetail/02675190-155D-4519-3E438EDD5512869C" target="_blank" rel="noopener">NPS image record ↗</a></small>
+    </article>
+    <article>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Rocky_Mountain_National_Park_PA162781.jpg/960px-Rocky_Mountain_National_Park_PA162781.jpg" alt="Rugged high granite peaks and alpine slopes in Rocky Mountain National Park, Colorado" loading="lazy">
+      <strong>Rocky Mountains</strong><span>Western North America · high peaks and alpine habitats</span>
+      <small>National Park Service Digital Image Archives · Public domain. <a href="https://commons.wikimedia.org/wiki/File:Rocky_Mountain_National_Park_PA162781.jpg" target="_blank" rel="noopener">Image source ↗</a></small>
+    </article>
+    <article>
+      <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Appalachians_NC_BLRI9242.jpg/960px-Appalachians_NC_BLRI9242.jpg" alt="Layered forested ridges of the Appalachian Mountains near Blue Ridge Parkway in North Carolina" loading="lazy">
+      <strong>Appalachian Mountains</strong><span>Eastern United States · forests and rolling ridges</span>
+      <small>National Park Service Digital Image Archives · Public domain. <a href="https://commons.wikimedia.org/wiki/File:Appalachians_NC_BLRI9242.jpg" target="_blank" rel="noopener">Image source ↗</a></small>
+    </article>
+    <article>
+      <img src="https://npgallery.nps.gov/GetAsset/94CB0C5B-155D-451F-67094782F5C47BE2/original.jpg" alt="Wide panorama across the immense Grand Canyon from Desert View Point on the South Rim" loading="lazy">
+      <strong>Grand Canyon</strong><span>Arizona · immense canyon carved by the Colorado River</span>
+      <small>Photograph by Michael Quinn, U.S. National Park Service · Public domain. <a href="https://npgallery.nps.gov/AssetDetail/94CB0C5B-155D-451F-67094782F5C47BE2" target="_blank" rel="noopener">NPS image record ↗</a></small>
+    </article>
   </div>
-  <figure class="wide-figure">
-    <img src="https://npgallery.nps.gov/GetAsset/94CB0C5B-155D-451F-67094782F5C47BE2/original.jpg" alt="Panoramic view across the Grand Canyon from Desert View Point on the South Rim" loading="lazy">
-    <figcaption>Grand Canyon National Park, view from Desert View Point. Photograph by Michael Quinn, U.S. National Park Service · Public domain. <a href="https://npgallery.nps.gov/AssetDetail/94CB0C5B-155D-451F-67094782F5C47BE2" target="_blank" rel="noopener">NPS image record ↗</a></figcaption>
-  </figure>
 </section>
 
 <section class="lesson-section">
@@ -258,6 +266,9 @@ figcaption{margin-top:9px;color:#818a86;font-size:11px;line-height:1.6}
 figcaption a,.source-link a,.resources a{color:#66846d;font-size:12px;font-weight:700}
 .fact-grid,.coast-grid,.park-grid,.alaska-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
 .fact-grid article,.coast-grid article,.park-grid article,.alaska-grid article{display:flex;flex-direction:column;gap:8px;padding:17px 19px;border:1px solid #dfe6dc;background:#fbfcf9}
+.fact-grid.landscape-grid article img{display:block;width:100%;height:220px;object-fit:cover;background:#e8ece8}
+.fact-grid.landscape-grid article small{color:#78857e;font-size:11px;line-height:1.5}
+.fact-grid.landscape-grid article small a{color:#315d50;text-decoration:underline}
 .coast-grid article img,.park-grid article img,.alaska-grid article img{display:block;width:100%;height:210px;object-fit:cover;background:#e8ece8}.alaska-grid article:nth-child(3) img{object-fit:contain;background:#f0f0eb}
 .coast-grid article small,.park-grid article small,.alaska-grid article small{color:#78857e;font-size:11px;line-height:1.5}
 .coast-grid article small a,.park-grid article small a,.alaska-grid article small a{color:#315d50;text-decoration:underline}
