@@ -15,7 +15,7 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
   return heading ? '<h' + level + ' id="' + heading.id + '">' : "<h" + level + ">";
 });
 ---
-<BaseLayout title="Music & Musicians — American Culture & Arts" description="Explore American music traditions, Louis Armstrong, Bessie Smith, Johnny Cash, Aretha Franklin, and learn English through music.">
+<BaseLayout title="Music & Musicians — American Culture & Arts" description="Explore country, jazz, blues, rock, soul, hip-hop, and famous American singers, songwriters, and composers.">
   <article class="section lesson-page music-page" id="top">
     <div class="container">
       <a class="back-link" href="/american-english-method/learn/culture-arts/">← American Culture &amp; Arts</a>
@@ -51,6 +51,40 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
         </div>
         <p class="gallery-note">The photographs are credited to their archives and photographers. Rights statements are linked with each image; some public-domain determinations apply specifically in the United States.</p>
       </section>
+      <section class="musician-gallery icon-gallery" aria-labelledby="icon-gallery-title">
+        <h2 id="icon-gallery-title">More American music icons</h2>
+        <div class="musician-grid">
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Michael_Jackson_1984.jpg/500px-Michael_Jackson_1984.jpg" alt="Michael Jackson at a White House event in 1984" loading="lazy" />
+            <figcaption><strong>Michael Jackson</strong><br/>Pop singer, songwriter and producer · 1958–2009<br/><a href="https://commons.wikimedia.org/wiki/File:Michael_Jackson_1984.jpg" target="_blank" rel="noreferrer">White House Photo Office, 1984 · U.S. federal public domain ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Whitney_Houston_2000.jpg/500px-Whitney_Houston_2000.jpg" alt="Whitney Houston in Washington, D.C., in 2000" loading="lazy" />
+            <figcaption><strong>Whitney Houston</strong><br/>Singer and actress · 1963–2012<br/><a href="https://commons.wikimedia.org/wiki/File:Whitney_Houston_2000.jpg" target="_blank" rel="noreferrer">Photo: John Mathew Smith, 2000 · CC BY-SA 2.0 ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Stevie_Wonder.jpg/500px-Stevie_Wonder.jpg" alt="Stevie Wonder at a cultural conference in Brazil in 2006" loading="lazy" />
+            <figcaption><strong>Stevie Wonder</strong><br/>Singer, songwriter and composer · born 1950<br/><a href="https://commons.wikimedia.org/wiki/File:Stevie_Wonder.jpg" target="_blank" rel="noreferrer">Photo: Antonio Cruz / Agência Brasil, 2006 · CC BY 3.0 Brazil ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Prince_%281982_promo_photo%29.png/500px-Prince_%281982_promo_photo%29.png" alt="Prince in a promotional photograph for his 1999 album in 1982" loading="lazy" />
+            <figcaption><strong>Prince</strong><br/>Singer, songwriter and multi-instrumentalist · 1958–2016<br/><a href="https://commons.wikimedia.org/wiki/File:Prince_(1982_promo_photo).png" target="_blank" rel="noreferrer">Photo: Al Beaulieu / Warner Bros. Records, 1982 · U.S. public domain status ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Dolly_Parton_in_2022.jpg/500px-Dolly_Parton_in_2022.jpg" alt="Dolly Parton in 2022" loading="lazy" />
+            <figcaption><strong>Dolly Parton</strong><br/>Country singer and songwriter · born 1946<br/><a href="https://commons.wikimedia.org/wiki/File:Dolly_Parton_in_2022.jpg" target="_blank" rel="noreferrer">Photo: Peabody Awards, 2022 · CC BY-SA 3.0 ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Beyonce.jpg/500px-Beyonce.jpg" alt="Beyoncé performing in Munich in 2007" loading="lazy" />
+            <figcaption><strong>Beyoncé</strong><br/>Singer, songwriter and producer · born 1981<br/><a href="https://commons.wikimedia.org/wiki/File:Beyonce.jpg" target="_blank" rel="noreferrer">Photo: Jen Keys, 2007 · released into the public domain ↗</a></figcaption>
+          </figure>
+          <figure>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Bruce_Springsteen.jpg/960px-Bruce_Springsteen.jpg" alt="Bruce Springsteen performing live in Germany in 2013" loading="lazy" />
+            <figcaption><strong>Bruce Springsteen</strong><br/>Rock singer and songwriter · born 1949<br/><a href="https://commons.wikimedia.org/wiki/File:Bruce_Springsteen.jpg" target="_blank" rel="noreferrer">Photo: JolandaBakker, 2013 · CC BY-SA 3.0 ↗</a></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-note">Portraits and performance photographs link to their original Wikimedia Commons file pages. Each page records the source and reuse terms. Note that some U.S. public-domain determinations may not apply in every country.</p>
+      </section>
       <nav class="lesson-toc" aria-label="Page contents">
         <details><summary>In this feature</summary><ol>{headings.map((heading) => (<li class:list={{ "toc-subsection": heading.level === 3 }}><a href={"#" + heading.id}>{heading.text}</a></li>))}</ol></details>
       </nav>
@@ -66,6 +100,7 @@ const rendered = html.replace(/<h([23])>/g, (_match, level) => {
 .music-hero .translation{font-size:14px;color:#c5cdd6}
 .musician-gallery{margin:2rem auto 2.5rem;padding:26px;background:#f7f5f0;border:1px solid #e5e0d6}
 .musician-gallery h2{margin:0 0 20px;color:#172538;font:600 27px "Playfair Display",serif}
+.icon-gallery{background:#fffefa}
 .musician-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .musician-grid figure{margin:0;padding:12px;background:#fffefa;border:1px solid #e5e0d6;min-width:0}
 .musician-grid img{display:block;width:100%;height:280px;object-fit:contain;background:#efede8}

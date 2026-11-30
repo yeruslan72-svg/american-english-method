@@ -12,11 +12,11 @@ The blues developed in African American communities in the American South. Its e
 
 ### Jazz
 
-Jazz grew in New Orleans around the turn of the twentieth century. It is associated with improvisation, swing, syncopation, and conversation between musicians. A performer may create a new musical idea in the moment rather than simply repeat a written melody.
+Jazz grew in New Orleans around the turn of the twentieth century, drawing on African American musical traditions, blues, ragtime, and brass-band music. It is associated with improvisation, swing, syncopation, and conversation between musicians. Important jazz figures include Louis Armstrong, Duke Ellington, Ella Fitzgerald, Billie Holiday, Charlie Parker, Miles Davis, and John Coltrane. Jazz later developed many branches, including bebop, cool jazz, hard bop, modal jazz, and fusion.
 
 ### Country
 
-Country music developed through a meeting of musical traditions in the American South and Appalachia, including ballads, fiddle music, gospel, blues, and other forms of folk music. Storytelling, acoustic instruments, and themes of home, work, love, and belonging are common features, although the genre is much broader than any one sound.
+Country music developed through a meeting of musical traditions in the American South and Appalachia, including ballads, fiddle music, gospel, blues, and other forms of folk music. Storytelling, acoustic guitar, fiddle, banjo, and themes of home, work, love, and belonging are common features. Over time, country grew into many styles: traditional country, bluegrass, honky-tonk, outlaw country, country rock, and contemporary country-pop. Hank Williams, Patsy Cline, Johnny Cash, Dolly Parton, Willie Nelson, and Garth Brooks are among its best-known figures.
 
 ### Gospel
 
@@ -28,7 +28,11 @@ Soul music brought together gospel feeling, rhythm and blues, and popular song. 
 
 ### Rock and roll
 
-Rock and roll emerged in the United States in the 1950s from a mixture of rhythm and blues, gospel, country, and other popular traditions. Its early development cannot be understood without recognising the central influence of Black American musicians.
+Rock and roll emerged in the United States in the 1950s from a mixture of rhythm and blues, gospel, country, and other popular traditions. Its early development cannot be understood without recognising the central influence of Black American musicians, including Chuck Berry, Little Richard, and Fats Domino. Elvis Presley became one of the most famous early performers.
+
+### Rock
+
+Rock grew out of rock and roll and developed into a wide family of styles, from folk rock and psychedelic rock to hard rock, punk, and alternative rock. Electric guitars, strong rhythms, and the energy of live bands are common features, although the sound varies enormously. American artists who helped shape rock include Jimi Hendrix, The Doors, Bruce Springsteen, Prince, and later bands such as Nirvana.
 
 ### Hip-hop
 
@@ -68,7 +72,39 @@ Known as the **Queen of Soul**, Franklin became famous for recordings such as **
 
 **Explore:** [Smithsonian National Museum of African American History and Culture — The Queen of Soul](https://nmaahc.si.edu/explore/stories/queen-soul-appreciation) · [Smithsonian National Portrait Gallery — Aretha Franklin](https://npg.si.edu/blog/aretha-franklin-queen-soul)
 
-## 3. Music and American Identity
+## 3. Popular American Singers, Songwriters, and Composers
+
+The artists below represent different generations and musical traditions. Some are celebrated mainly for their voices; others are also important songwriters, composers, arrangers, and producers. Together, they show how American popular music has continued to change.
+
+### Michael Jackson (1958–2009)
+
+Michael Jackson began performing as a child with the Jackson 5 and later became one of the most influential entertainers in popular music. Known worldwide as the King of Pop, he combined pop, rhythm and blues, funk, rock, and dance. His albums *Off the Wall*, *Thriller*, and *Bad* helped redefine music videos and global pop performance. Jackson was also a songwriter and producer; songs such as “Billie Jean,” “Beat It,” and “Black or White” remain widely recognised.
+
+### Whitney Houston (1963–2012)
+
+Whitney Houston was one of the most celebrated singers of her generation. Her powerful, technically controlled voice connected gospel, soul, pop, and R&B. She became internationally famous with songs such as “Saving All My Love for You,” “How Will I Know,” “I Wanna Dance with Somebody,” and “I Will Always Love You.” Houston was also an actress and producer. She is remembered especially for her vocal influence on later generations of singers.
+
+### Stevie Wonder (born 1950)
+
+Stevie Wonder is a singer, songwriter, composer, and multi-instrumentalist whose music helped shape soul, funk, and pop. Blind since infancy, he became a child recording artist and later created influential albums such as *Talking Book*, *Innervisions*, *Songs in the Key of Life*, and *Hotter than July*. Songs including “Superstition,” “You Are the Sunshine of My Life,” and “Isn't She Lovely” show his gift for melody, rhythm, and musical invention.
+
+### Prince (1958–2016)
+
+Prince was a singer, songwriter, composer, producer, dancer, and multi-instrumentalist from Minneapolis, Minnesota. He blended funk, rock, pop, R&B, and soul, and was known for his distinctive voice, guitar playing, and creative independence. *1999*, *Purple Rain*, and *Sign o' the Times* are among his best-known albums. His songs include “When Doves Cry,” “Kiss,” and “Purple Rain.”
+
+### Dolly Parton (born 1946)
+
+Dolly Parton is a country singer, songwriter, and actress whose career began in Tennessee. She is admired for her distinctive voice, storytelling, humour, and songwriting. Her songs “Jolene,” “Coat of Many Colors,” and “I Will Always Love You” have become country and popular-music classics. Parton has also supported literacy and education through her Imagination Library programme.
+
+### Beyoncé (born 1981)
+
+Beyoncé is a singer, songwriter, and producer who first became widely known as a member of Destiny's Child before building a successful solo career. Her music brings together R&B, pop, hip-hop, dance, and other influences. Albums such as *Lemonade* and *Renaissance* demonstrate her interest in musical history, visual storytelling, and ambitious production. She is one of the defining performers of contemporary popular music.
+
+### Bruce Springsteen (born 1949)
+
+Bruce Springsteen is a singer, songwriter, and guitarist whose work is closely associated with American rock. Often called “The Boss,” he writes about working people, family, hope, disappointment, and the search for a better life. With the E Street Band, he became known for energetic concerts and albums such as *Born to Run*, *The River*, and *Born in the U.S.A.* Songs such as “Dancing in the Dark” and “The River” remain important parts of his catalogue.
+
+## 4. Music and American Identity
 
 Music can preserve memories, express protest, bring communities together, and help people tell stories about their lives. African American musical traditions have had an especially profound influence on the sound of the United States. Blues, jazz, gospel, rhythm and blues, soul, and hip-hop have shaped American popular music and inspired artists around the world.
 
@@ -82,7 +118,7 @@ When you listen to a song, ask yourself:
 - Does the music sound improvised or carefully arranged?
 - What does the song reveal about the time and place in which it was created?
 
-## 4. English Through Music
+## 5. English Through Music
 
 ### Vocabulary
 
@@ -124,7 +160,7 @@ When you listen to a song, ask yourself:
 - **This recording influenced later generations.** — Эта запись повлияла на последующие поколения.
 - **The song reflects the time in which it was written.** — Песня отражает эпоху, в которую она была написана.
 
-## 5. Listening Practice: Hear the Difference
+## 6. Listening Practice: Hear the Difference
 
 The Library of Congress provides free online access to historical recordings through its **National Jukebox**. Start with Bessie Smith's “Down Hearted Blues” (1923). Listen once without reading anything. Then listen again and focus on the singer's voice, the piano accompaniment, the rhythm, and the mood.
 
@@ -140,7 +176,7 @@ The wider [National Jukebox collection](https://www.loc.gov/collections/national
 4. Which words or sounds are easiest to recognise?
 5. What would you like to learn about the period when the recording was made?
 
-## 6. Speaking and Writing Practice
+## 7. Speaking and Writing Practice
 
 ### Speaking
 
@@ -164,7 +200,7 @@ Write 120–150 words on one of these topics:
 
 Try to use linking expressions such as *because, although, however, for example, as a result,* and *in my opinion*.
 
-## 7. Free and Reliable Resources
+## 8. Free and Reliable Resources
 
 - [Library of Congress — National Jukebox](https://www.loc.gov/collections/national-jukebox/about-this-collection/) — historical sound recordings available for free streaming.
 - [Smithsonian Music](https://music.si.edu/) — stories and collection highlights about American music and musicians.
