@@ -112,10 +112,10 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
       <strong>An Inuit family in Alaska, 1903</strong><span>A historical portrait showing traditional winter clothing and family life</span>
       <small>Photograph by Beverly Bennett Dobbs, 1903 · Public domain. <a href="https://commons.wikimedia.org/wiki/File:Inuit_man,_woman_and_child_in_fur_parkas,_Alaska,_1903_(AL%2BCA_2368).jpg" target="_blank" rel="noopener">Image and collection details ↗</a></small>
     </article>
-    <article>
+    <article class="alaska-cultural-card">
       <img src="https://upload.wikimedia.org/wikipedia/commons/6/67/I%C3%B1upiat_woman_named_Nowadluk_Nora_Ootenna_wearing_full_length_fur_parka_with_pieced_checkerwork_hem%2C_Nome%2C_Alaska%2C_probably_between_1903_and_1908_%28WARNER_445%29.jpg" alt="Full-length historical portrait of Iñupiat woman Nowadluk Nora Ootenna wearing a traditional fur parka with a checkerwork hem, Nome, Alaska" loading="lazy">
-      <strong>Iñupiat cultural traditions</strong><span>Nowadluk Nora Ootenna in a full-length fur parka with a distinctive checkerwork hem, Nome, Alaska, c. 1903–1908</span>
-      <small>Photograph by Beverly Bennett Dobbs · Arthur Churchill Warner Photographs Collection, University of Washington · Public domain. <a href="https://commons.wikimedia.org/wiki/File:I%C3%B1upiat_woman_named_Nowadluk_Nora_Ootenna_wearing_full_length_fur_parka_with_pieced_checkerwork_hem,_Nome,_Alaska,_probably_between_1903_and_1908_(WARNER_445).jpg" target="_blank" rel="noopener">Image and collection details ↗</a></small>
+      <div class="alaska-cultural-copy"><strong>Iñupiat cultural traditions</strong><span>Nowadluk Nora Ootenna in a full-length fur parka with a distinctive checkerwork hem, Nome, Alaska, c. 1903–1908</span>
+      <small>Photograph by Beverly Bennett Dobbs · Arthur Churchill Warner Photographs Collection, University of Washington · Public domain. <a href="https://commons.wikimedia.org/wiki/File:I%C3%B1upiat_woman_named_Nowadluk_Nora_Ootenna_wearing_full_length_fur_parka_with_pieced_checkerwork_hem,_Nome,_Alaska,_probably_between_1903_and_1908_(WARNER_445).jpg" target="_blank" rel="noopener">Image and collection details ↗</a></small></div>
     </article>
   </div>
   <p>Two Inuit peoples of Alaska are the Iñupiat, whose traditional homelands include northern Alaska, and the Yup'ik, whose communities are found mainly in western and southwestern Alaska. Alaska is also home to many other Indigenous peoples, including Dena'ina and other Alaska Athabascan peoples, Unangax̂ (Aleut), Tlingit, Haida, and Tsimshian. These communities have distinct languages, histories, and traditions; they should not all be described by one name.</p>
@@ -269,7 +269,11 @@ figcaption a,.source-link a,.resources a{color:#66846d;font-size:12px;font-weigh
 .fact-grid.landscape-grid article img{display:block;width:100%;height:220px;object-fit:cover;background:#e8ece8}
 .fact-grid.landscape-grid article small{color:#78857e;font-size:11px;line-height:1.5}
 .fact-grid.landscape-grid article small a{color:#315d50;text-decoration:underline}
-.coast-grid article img,.park-grid article img,.alaska-grid article img{display:block;width:100%;height:210px;object-fit:cover;background:#e8ece8}.alaska-grid article:nth-child(3) img{object-fit:contain;background:#f0f0eb}
+.coast-grid article img,.park-grid article img,.alaska-grid article img{display:block;width:100%;height:210px;object-fit:cover;background:#e8ece8}
+.alaska-grid article.alaska-cultural-card{grid-column:1/-1;display:grid;grid-template-columns:minmax(220px,360px) minmax(0,1fr);align-items:center;gap:24px}
+.alaska-grid article.alaska-cultural-card img{width:100%;height:auto;max-height:430px;object-fit:contain;object-position:center;background:#f1f1ed}
+.alaska-cultural-copy{display:flex;flex-direction:column;gap:10px;min-width:0}
+@media(max-width:700px){.alaska-grid article.alaska-cultural-card{grid-template-columns:1fr}.alaska-grid article.alaska-cultural-card img{max-height:520px}}.alaska-grid article:nth-child(3) img{object-fit:contain;background:#f0f0eb}
 .coast-grid article small,.park-grid article small,.alaska-grid article small{color:#78857e;font-size:11px;line-height:1.5}
 .coast-grid article small a,.park-grid article small a,.alaska-grid article small a{color:#315d50;text-decoration:underline}
 .fact-grid strong,.park-grid strong,.alaska-grid strong{color:#243b34;font:600 19px "Playfair Display",serif}
