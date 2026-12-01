@@ -25,6 +25,10 @@
 
 ### 2. Живой диалог — Boarding the Plane
 
+![Passengers walking through an airport jet bridge to board a passenger airplane](https://images.pexels.com/photos/31618168/pexels-photo-31618168/free-photo-of-boarding-ryanair-flight-at-airport-with-jet-bridge.jpeg?auto=compress&cs=tinysrgb&w=1600)
+
+*Passengers boarding an aircraft through a jet bridge. Photo: Earth Photart via [Pexels](https://www.pexels.com/photo/boarding-ryanair-flight-at-airport-with-jet-bridge-31618168/) · Free to use under the Pexels License.*
+
 **Flight Attendant:** Good afternoon! Welcome aboard.
 
 <audio controls preload="none"><source src="/american-english-method/audio/boarding/speechma_audio_Emma%20Multilingual_1.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio>
