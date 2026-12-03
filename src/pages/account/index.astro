@@ -1,0 +1,89 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+---
+<BaseLayout
+  title="Learner Account"
+  description="American English Method learner account area — registration and secure sign-in are being prepared."
+>
+  <section class="account-hero">
+    <div class="container">
+      <p class="eyebrow">AEM LEARNING PLATFORM</p>
+      <h1>Your learning, in one place.</h1>
+      <p class="ru-lead">Личный кабинет American English Method</p>
+      <p class="intro">A dedicated space for your learning progress, saved study information, and — when launched — access to the Premium library.</p>
+      <p class="ru-intro">Здесь в будущем будут находиться ваш учебный профиль, информация о подписке и доступ к материалам Premium.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container account-grid">
+      <article class="account-card">
+        <span class="step">01 · ACCOUNT</span>
+        <h2>Create your account</h2>
+        <p class="ru-title">Регистрация и вход</p>
+        <p>Registration, sign-in, and password recovery will be enabled after the secure authentication service is connected.</p>
+        <p class="ru-copy">Регистрация, вход и восстановление пароля появятся после подключения защищённой системы авторизации.</p>
+        <span class="status">Not open yet · Пока недоступно</span>
+      </article>
+      <article class="account-card">
+        <span class="step">02 · FREE ACCESS</span>
+        <h2>Keep learning for free</h2>
+        <p class="ru-title">Бесплатные материалы</p>
+        <p>Your current access to public lessons, articles, and cultural sections remains unchanged.</p>
+        <p class="ru-copy">Все открытые уроки, статьи и культурные разделы продолжают работать как прежде.</p>
+        <a class="text-link" href="/american-english-method/">Explore public lessons ↗</a>
+      </article>
+      <article class="account-card premium-card">
+        <span class="step">03 · PREMIUM</span>
+        <h2>One library. Three terms.</h2>
+        <p class="ru-title">Подписка на 1, 3 или 12 месяцев</p>
+        <p>The planned Premium membership will include extended learning materials, practical dialogues, exercises, and audio practice.</p>
+        <p class="ru-copy">Планируемая подписка Premium будет включать расширенные учебные материалы, практические диалоги, упражнения и аудиотренировки.</p>
+        <ul>
+          <li>1 month · 1 месяц</li>
+          <li>3 months · 3 месяца</li>
+          <li>12 months · 12 месяцев</li>
+        </ul>
+        <span class="status">Planned · В разработке</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="section account-note">
+    <div class="container note-inner">
+      <div>
+        <p class="eyebrow">A careful launch</p>
+        <h2>Secure first. Payments later.</h2>
+        <p class="ru-title">Сначала безопасность, затем оплата</p>
+      </div>
+      <div>
+        <p>We are preparing account security, private content storage, and clear subscription rules before accepting registrations or payments. This page is an introduction, not an active registration form.</p>
+        <p class="ru-copy">Мы сначала подготовим защиту аккаунтов, закрытое хранение платных материалов и понятные правила подписки. Эта страница пока информационная: регистрация и приём оплаты ещё не включены.</p>
+        <a class="text-link" href="/american-english-method/contact/">Contact AEM ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .account-hero{padding:76px 0 70px;background:linear-gradient(115deg,#0d1929,#203653);color:#fffefa}
+    .account-hero h1{max-width:760px;margin:17px 0 12px;font:600 clamp(38px,5vw,62px)/1.1 "Playfair Display",serif}
+    .ru-lead{margin:0;color:#e8dcc1;font-size:18px;font-weight:600}
+    .intro{max-width:680px;margin:24px 0 0;color:#e0e5eb;font-size:17px;line-height:1.75}
+    .ru-intro{max-width:680px;margin:9px 0 0;color:#c5cdd6;line-height:1.75}
+    .account-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .account-card{padding:27px;background:var(--white);border:1px solid var(--line);min-height:320px;display:flex;flex-direction:column;align-items:flex-start}
+    .step{color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.16em}
+    .account-card h2,.note-inner h2{margin:15px 0 5px;color:var(--navy);font:600 25px/1.2 "Playfair Display",serif}
+    .ru-title{margin:0 0 15px;color:#98783e;font-weight:600;font-size:14px}
+    .account-card p:not(.ru-title){color:var(--muted);font-size:14px;line-height:1.7}
+    .account-card .ru-copy{margin-top:-5px;font-size:13px}
+    .status{display:inline-block;margin-top:auto;padding:8px 11px;background:#f0ede6;color:#625b4d;font-size:11px;font-weight:700;letter-spacing:.04em}
+    .premium-card{border-color:#d6c39c;background:#fffdf7}
+    .premium-card ul{padding-left:18px;color:var(--muted);font-size:13px;line-height:1.9}
+    .text-link{display:inline-block;margin-top:18px;color:#8b6b32;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+    .account-note{background:#eeece5}
+    .note-inner{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:start}
+    .note-inner p{color:var(--muted);line-height:1.75}
+    @media(max-width:800px){.account-grid{grid-template-columns:1fr}.account-card{min-height:0}.note-inner{grid-template-columns:1fr;gap:10px}.account-hero{padding:58px 0}}
+  </style>
+</BaseLayout>
