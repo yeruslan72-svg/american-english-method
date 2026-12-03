@@ -58,7 +58,16 @@ Prices are intentionally not set in this architecture document.
 - Do not put private EAGLE files in the public GitHub repository or public website output.
 
 ### Authentication and account data
-Evaluate Supabase Auth and Postgres as the first candidate for account identity and subscription records. Confirm current free-tier limits, service availability from the target audience's locations, and applicable data-processing terms before choosing it.
+
+**Hosting decision is pending; do not connect a foreign hosted identity database to real Russian learners yet.**
+
+The initial production design must use a Russian-hosted primary database for personal data collected from citizens of the Russian Federation, subject to legal review of the exact data flows and applicable exceptions. A foreign provider's EU region is not a substitute for this requirement. Any later transfer or remote access from abroad must be assessed separately under the applicable cross-border transfer rules.
+
+Supabase remains a possible sandbox for synthetic test accounts only. Its currently listed project regions do not include Russia, and its Free plan may pause projects after one week of inactivity. Do not store real learner personal data there unless a qualified legal review confirms a compliant arrangement.
+
+Evaluate a small Russian-hosted VPS with a lightweight application backend and PostgreSQL as the first production candidate. Timeweb Cloud is one candidate to compare; its managed PostgreSQL is a database service, not a complete authentication backend. Compare total monthly cost, backups, security updates, SMTP/email delivery, support, server location, data-processing terms, and ease of administration before choosing. Do not purchase or activate paid infrastructure without the owner's approval.
+
+The account service should expose registration, sign-in, sign-out, email verification, password reset, and account endpoints over HTTPS. Prefer a maintained authentication library; do not invent password storage or cryptography. Store password hashes only through the chosen authentication framework's secure password-hashing implementation.
 
 Minimum data model:
 - `profiles`: internal user ID, display name (optional), created timestamp.
