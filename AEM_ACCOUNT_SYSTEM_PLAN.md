@@ -18,23 +18,23 @@ The first release is a small account MVP, not a full learning management system.
 ### Public visitor
 - Browse all existing public lessons and cultural pages.
 - Read the method, sources, and project information.
-- See a clear explanation of the Premium library.
+- See a clear explanation of the EAGLE library.
 - Register or sign in without paying.
 
 ### Registered free account
 - Maintain a learner account.
 - View account status and subscription information.
 - Continue to use all public materials.
-- See Premium catalogue descriptions, but not protected lesson files.
+- See EAGLE catalogue descriptions, but not protected lesson files.
 
-### Active Premium account
-- Access the protected Premium materials for the paid period.
+### Active EAGLE Membership account
+- Access the protected EAGLE materials for the paid period.
 - See the subscription start and expiry dates.
 - Renew manually by choosing 1, 3, or 12 months.
-- Retain free access after Premium expiry.
+- Retain free access after EAGLE membership expiry.
 
-### Expired Premium account
-- Premium access is denied server-side.
+### Expired EAGLE Membership account
+- EAGLE access is denied server-side.
 - Public pages remain available.
 - Account and past order records are retained only as long as necessary and under a published retention policy.
 
@@ -42,9 +42,9 @@ The first release is a small account MVP, not a full learning management system.
 
 | Plan | Access period | Renewal |
 |---|---:|---|
-| Monthly | 1 calendar month | Manual |
-| Quarterly | 3 calendar months | Manual |
-| Annual | 12 calendar months | Manual |
+| EAGLE — 1 Month | 1 calendar month | Manual |
+| EAGLE — 3 Months | 3 calendar months | Manual |
+| EAGLE — 12 Months | 12 calendar months | Manual |
 
 Do not enable recurring automatic charges in the MVP. A successful renewal extends access from the later of the current expiry date or the confirmed payment date. Define calendar-month arithmetic and time zone explicitly in implementation tests.
 
@@ -55,7 +55,7 @@ Prices are intentionally not set in this architecture document.
 ### Public website
 - Keep the existing public AEM website and its content source unchanged.
 - Add a clearly labelled link to the separate account area when that area is ready.
-- Do not put private Premium files in the public GitHub repository or public website output.
+- Do not put private EAGLE files in the public GitHub repository or public website output.
 
 ### Authentication and account data
 Evaluate Supabase Auth and Postgres as the first candidate for account identity and subscription records. Confirm current free-tier limits, service availability from the target audience's locations, and applicable data-processing terms before choosing it.
@@ -95,7 +95,7 @@ Proposed sequence:
 
 Never activate access solely because the browser redirects to a “success” page. Never trust a client-side flag or screenshot as authoritative payment confirmation.
 
-No public bank-card details, informal “donations” in exchange for Premium access, or automatic recurring charges in the MVP.
+No public bank-card details, informal “donations” in exchange for EAGLE access, or automatic recurring charges in the MVP.
 
 ## 6. Legal and privacy gates
 
@@ -115,7 +115,7 @@ The site must accurately identify the seller and provide contact and purchase te
 
 - HTTPS only.
 - Email verification and secure password reset through the authentication provider.
-- Server-side authorization on every Premium-content request.
+- Server-side authorization on every EAGLE-content request.
 - Database row-level security and least-privilege access.
 - Admin access protected separately; no shared admin password.
 - Secrets stored only in provider secret settings.
@@ -138,7 +138,7 @@ The site must accurately identify the seller and provide contact and purchase te
 - Create a separate account-area prototype.
 - Add registration, sign-in, sign-out, and password reset.
 - Add a simple account page.
-- Use test accounts only; no payments and no real Premium files.
+- Use test accounts only; no payments and no real EAGLE files.
 
 **Exit:** authentication works and security rules are tested.
 
