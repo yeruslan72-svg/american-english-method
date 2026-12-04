@@ -67,6 +67,10 @@
 
 Сегодня большинство пассажиров покупают билеты через сайты авиакомпаний, приложения или туристические сервисы. В аэропорту также могут продаваться билеты, если авиакомпания предоставляет такую услугу.
 
+**Примечание:** разговор с туристическим агентом ниже — один возможный учебный сценарий, а не обязательный или наиболее типичный этап современной поездки. Он помогает потренировать вежливый запрос и уточнение условий бронирования.
+
+**Dialogue note:** The travel-agent conversation is an illustrative option, not a required or typical step for every modern traveller. Many passengers book directly online or through an airline app.
+
 **Диалог — Booking a Flight**
 
 **Travel Agent:** Hi! Where would you like to fly?
@@ -88,6 +92,10 @@
 **Travel Agent:** Great. You're all set.
 
 **You:** Thank you.
+
+**Об аудио:** голоса в диалогах ниже созданы синтетическим синтезатором речи Speechma (TTS). Это учебная озвучка для тренировки понимания и повторения, а не запись реальных носителей языка и не достоверная демонстрация регионального акцента.
+
+*Audio note: Synthetic educational voices (Speechma TTS). These are practice voices, not authentic recordings of native speakers or reliable examples of regional accents.*
 
 <audio controls preload="none"><source src="/american-english-method/audio/airport/speechma_audio_Emma%20Multilingual%20%26%20Brian%20Multilingual%20(dialogue)_at_4_15_44%20PM_on_November_19th_2026.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio>
 
