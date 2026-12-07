@@ -1,6 +1,129 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { sections, lessons } from "../../../data/content";
+
+const cityVisuals: Record<string, { image: string; alt: string; description: string; focus: string; credit: string }> = {
+  airplane: {
+    image: "https://images.pexels.com/photos/1547739/pexels-photo-1547739.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "Passengers seated inside an airplane cabin",
+    description: "Ask for help, understand cabin announcements, and handle common situations during a flight.",
+    focus: "Air travel · On board",
+    credit: "Daniel Frese via Pexels."
+  },
+  airport: {
+    image: "/american-english-method/images/scenarios/airport/airport-terminal.png",
+    alt: "An airport terminal with passengers preparing for departure",
+    description: "Navigate check-in, baggage, security, boarding, connections, and arrivals with confidence.",
+    focus: "Travel · Airport",
+    credit: "AEM course visual"
+  },
+  beach: {
+    image: "/american-english-method/images/scenarios/beach/beach-access.png",
+    alt: "A clearly marked public beach access path",
+    description: "Find beach access, choose a safe place to swim, and communicate naturally by the water.",
+    focus: "Leisure · Outdoors",
+    credit: "AEM course visual"
+  },
+  cinema: {
+    image: "https://images.pexels.com/photos/7234217/pexels-photo-7234217.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "People enjoying a movie in a theater",
+    description: "Buy tickets, choose seats, discuss showtimes, and enjoy a night at the movies.",
+    focus: "Entertainment · Tickets",
+    credit: "Pavel Danilyuk via Pexels."
+  },
+  clothes: {
+    image: "https://images.pexels.com/photos/37595189/free-photo-of-western-store-interior-with-cowboy-boots-display.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    alt: "Cowboy boots, hats, and belts displayed inside a Western store",
+    description: "Find the right outfit, describe the style you want, and talk with a store associate.",
+    focus: "Shopping · Western style",
+    credit: "Daniel Maurício Bertoli via Pexels."
+  },
+  directions: {
+    image: "https://images.pexels.com/photos/6642546/pexels-photo-6642546.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "A traveler studying a city transit map",
+    description: "Ask for directions, understand landmarks, and follow clear instructions around town.",
+    focus: "Getting around · Directions",
+    credit: "Enric Cruz López via Pexels."
+  },
+  ferry: {
+    image: "https://images.pexels.com/photos/18113572/pexels-photo-18113572.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "Passengers on the open deck of a ferry",
+    description: "Talk about tickets, boarding, facilities, and the practical details of a ferry crossing.",
+    focus: "Travel · Ferry",
+    credit: "serkan atay via Pexels."
+  },
+  ferry_journey: {
+    image: "https://images.pexels.com/photos/9288666/pexels-photo-9288666.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "Passengers enjoying a ferry crossing",
+    description: "Handle a ferry journey, ask about the trip, and communicate with staff and fellow passengers.",
+    focus: "Travel · On the water",
+    credit: "Ahmet Polat via Pexels."
+  },
+  haircut: {
+    image: "https://images.pexels.com/photos/14011984/pexels-photo-14011984.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "A barber cutting a customer's hair",
+    description: "Explain the haircut you want, discuss length and style, and communicate with your barber or stylist.",
+    focus: "Personal services · Grooming",
+    credit: "Sohail Bakhshi via Pexels."
+  },
+  hospital: {
+    image: "https://images.pexels.com/photos/5214997/pexels-photo-5214997.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "A doctor checking a patient's blood pressure during a consultation",
+    description: "Describe a problem, understand basic questions, and communicate during a hospital visit.",
+    focus: "Health services · Hospital",
+    credit: "Antoni Shkraba via Pexels."
+  },
+  park: {
+    image: "https://images.pexels.com/photos/34861850/pexels-photo-34861850.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "A quiet city park walkway with a bench",
+    description: "Talk about walking routes, park facilities, directions, and what you see along the way.",
+    focus: "City life · Outdoors",
+    credit: "Anderson Wei via Pexels."
+  },
+  restaurant: {
+    image: "https://images.pexels.com/photos/19595138/pexels-photo-19595138.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "A waiter serving customers in a restaurant",
+    description: "Make a reservation, order food, ask questions, and pay the bill politely.",
+    focus: "Dining · Restaurant",
+    credit: "Marcus Queiroga Silva via Pexels."
+  },
+  taxi: {
+    image: "https://images.pexels.com/photos/6064993/pexels-photo-6064993.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "Yellow taxis on a New York street",
+    description: "Tell a driver where you are going, clarify the route, and handle payment.",
+    focus: "Transport · Taxi",
+    credit: "Volker Meyer via Pexels."
+  },
+  train: {
+    image: "https://images.pexels.com/photos/16112871/pexels-photo-16112871.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "Passengers walking along a railway platform",
+    description: "Ask about platforms, boarding, tickets, and common situations at an American train station.",
+    focus: "Transport · Amtrak",
+    credit: "Pew Nguyen via Pexels."
+  },
+  train_journey: {
+    image: "https://images.pexels.com/photos/32993883/pexels-photo-32993883.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "A passenger train waiting at a station platform",
+    description: "Talk about a train trip, schedules, seats, stations, and travel arrangements.",
+    focus: "Travel · Rail journey",
+    credit: "Martijn Stoof via Pexels."
+  },
+  transit: {
+    image: "https://images.pexels.com/photos/17994718/pexels-photo-17994718.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "A city bus stopping for passengers",
+    description: "Use everyday English for buses, subways, routes, stops, and fares.",
+    focus: "Public transport · City",
+    credit: "Guillermo Quiñones via Pexels."
+  },
+  zoo: {
+    image: "https://images.pexels.com/photos/29619938/pexels-photo-29619938.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    alt: "A family observing a giraffe at a zoo",
+    description: "Talk about animals, exhibits, directions, and a day out at the zoo.",
+    focus: "Leisure · At the zoo",
+    credit: "Roderick Salatan via Pexels."
+  }
+};
+
 const scenarioVisuals: Record<string, { image: string; alt: string; description: string; focus: string; credit: string }> = {
   clothes: {
     image: "https://images.pexels.com/photos/2250519/pexels-photo-2250519.jpeg?auto=compress&dpr=1&h=750&w=1260",
@@ -90,10 +213,10 @@ const sectionLessons = lessons.filter((lesson) => lesson.section === section.id)
         </figure>
       )}
       <p class="catalogue-count">{sectionLessons.length} {sectionLessons.length === 1 ? "learning resource" : "learning resources"} in this direction.</p>
-      {section.id === "everyday-scenarios" ? (
+      {(section.id === "everyday-scenarios" || section.id === "city-daily-life") ? (
         <div class="scenario-grid">
           {sectionLessons.map((lesson) => {
-            const visual = scenarioVisuals[lesson.slug];
+            const visual = section.id === "city-daily-life" ? cityVisuals[lesson.slug] : scenarioVisuals[lesson.slug];
             return (
               <a class="scenario-card" href={`/american-english-method/learn/${lesson.section}/${lesson.slug}/`}>
                 <div class="scenario-image-wrap">
