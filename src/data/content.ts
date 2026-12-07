@@ -103,21 +103,21 @@ function displayTitleFromHeading(title: string) {
 }
 
 function extractLessonVisual(markdown: string) {
-  const match = markdown.match(/!\\[([^\\]]*)\\]\\(([^)\\s]+)(?:\\s+[^)]*)?\\)/);
+  const match = markdown.match(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+[^)]*)?\)/);
   if (!match) return { image: "", imageAlt: "", imageCredit: "" };
 
   let image = match[2].trim();
-  if (!/^https?:\\/\\//i.test(image) && !image.startsWith("/")) {
-    image = "/american-english-method/" + image.replace(/^\\.\\//, "").replace(/^public\\//, "");
+  if (!/^https?:\/\//i.test(image) && !image.startsWith("/")) {
+    image = "/american-english-method/" + image.replace(/^\.\//, "").replace(/^public\//, "");
   }
 
   const afterImage = markdown.slice((match.index ?? 0) + match[0].length);
-  const creditMatch = afterImage.match(/^\\s*\\n\\s*\\*Photo:\\s*([^*]+)\\*/m);
+  const creditMatch = afterImage.match(/^\s*\n\s*\*Photo:\s*([^*]+)\*/m);
 
   return {
     image,
     imageAlt: match[1].trim(),
-    imageCredit: creditMatch?.[1]?.replace(/\\[([^\\]]+)\\]\\([^)]+\\)/g, "$1").trim() ?? ""
+    imageCredit: creditMatch?.[1]?.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").trim() ?? ""
   };
 }
 
