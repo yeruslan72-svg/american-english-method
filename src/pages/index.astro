@@ -2,13 +2,13 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const directions = [
-  { number: "01", title: "Everyday Scenarios", ruTitle: "Повседневные ситуации", description: "Refusals, requests, phone calls, and communication when it matters.", ruDescription: "Отказы, просьбы, телефонные разговоры и общение в важных ситуациях.", href: "/american-english-method/learn/everyday-scenarios/" },
-  { number: "02", title: "City & Daily Life", ruTitle: "Город и повседневная жизнь", description: "Practical English for travel, public places, services, and everyday situations.", ruDescription: "Практический английский для поездок, общественных мест, услуг и обычных дел.", href: "/american-english-method/learn/city-daily-life/" },
-  { number: "03", title: "Descriptive Lessons", ruTitle: "Учимся описывать", description: "Learn to notice and describe objects, rooms, places, sounds, and feelings.", ruDescription: "Учимся замечать детали и описывать предметы, помещения, места, звуки и ощущения.", href: "/american-english-method/learn/descriptive-lessons/" },
-  { number: "04", title: "Dialects of American English", ruTitle: "Диалекты американского английского", description: "Explore major regional and community varieties, including Southern English and African American English.", ruDescription: "Знакомьтесь с основными региональными и общественными разновидностями, включая южный и афроамериканский английский.", href: "/american-english-method/learn/american-dialects/" },
-  { number: "05", title: "Connected Speech", ruTitle: "Связная разговорная речь", description: "Understand how natural American speech flows, links, and reduces sounds.", ruDescription: "Понимаем, как в живой американской речи слова соединяются, а звуки сокращаются.", href: "/american-english-method/learn/connected-speech/" },
-  { number: "06", title: "Idioms", ruTitle: "Идиомы и устойчивые выражения", description: "Useful expressions selected for real conversational value and reach.", ruDescription: "Выражения, которые действительно часто встречаются в повседневном общении.", href: "/american-english-method/learn/idioms/" },
-  { number: "07", title: "Everyday Expressions", ruTitle: "Разговорные выражения", description: "High-frequency conversational patterns for ordinary interaction.", ruDescription: "Частотные речевые модели для естественного общения каждый день.", href: "/american-english-method/learn/everyday-expressions/" },
+  { number: "01", title: "Everyday Scenarios", ruTitle: "Повседневные ситуации", description: "Refusals, requests, phone calls, and communication when it matters.", ruDescription: "Отказы, просьбы, телефонные разговоры и общение в важных ситуациях.", href: "/american-english-method/learn/everyday-scenarios/", image: "https://images.pexels.com/photos/6205453/pexels-photo-6205453.jpeg?auto=compress&cs=tinysrgb&w=1100", imageAlt: "Two colleagues talking over coffee outside a cafe", credit: "Tim Douglas" },
+  { number: "02", title: "City & Daily Life", ruTitle: "Город и повседневная жизнь", description: "Practical English for travel, public places, services, and everyday situations.", ruDescription: "Практический английский для поездок, общественных мест, услуг и обычных дел.", href: "/american-english-method/learn/city-daily-life/", image: "https://images.pexels.com/photos/4576953/pexels-photo-4576953.jpeg?auto=compress&cs=tinysrgb&w=1100", imageAlt: "Pedestrians crossing a busy New York city street", credit: "Whicdhemein One" },
+  { number: "03", title: "Descriptive Lessons", ruTitle: "Учимся описывать", description: "Learn to notice and describe objects, rooms, places, sounds, and feelings.", ruDescription: "Учимся замечать детали и описывать предметы, помещения, места, звуки и ощущения.", href: "/american-english-method/learn/descriptive-lessons/", image: "https://images.pexels.com/photos/5849392/pexels-photo-5849392.jpeg?auto=compress&cs=tinysrgb&w=1100", imageAlt: "Sunlit room interior with a radio, vases, and a table", credit: "Ann poan" },
+  { number: "04", title: "Dialects of American English", ruTitle: "Диалекты американского английского", description: "Explore major regional and community varieties, including Southern English and African American English.", ruDescription: "Знакомьтесь с основными региональными и общественными разновидностями, включая южный и афроамериканский английский.", href: "/american-english-method/learn/american-dialects/", image: "https://images.pexels.com/photos/8806090/pexels-photo-8806090.jpeg?auto=compress&cs=tinysrgb&w=1100", imageAlt: "An older American couple talking on the porch of their home", credit: "Mike Jones" },
+  { number: "05", title: "Connected Speech", ruTitle: "Связная разговорная речь", description: "Understand how natural American speech flows, links, and reduces sounds.", ruDescription: "Понимаем, как в живой американской речи слова соединяются, а звуки сокращаются.", href: "/american-english-method/learn/connected-speech/", image: "https://images.pexels.com/photos/6457584/pexels-photo-6457584.jpeg?auto=compress&cs=tinysrgb&w=1100", imageAlt: "A woman speaking naturally with a colleague in a cafe", credit: "Alexander Suhorucov" },
+  { number: "06", title: "Idioms", ruTitle: "Идиомы и устойчивые выражения", description: "Useful expressions selected for real conversational value and reach.", ruDescription: "Выражения, которые действительно часто встречаются в повседневном общении.", href: "/american-english-method/learn/idioms/", image: "https://images.pexels.com/photos/3675620/pexels-photo-3675620.jpeg?auto=compress&cs=tinysrgb&w=1100", imageAlt: "Two ice cubes with melting edges, a visual hint at the idiom break the ice", credit: "Enrique Zafra" },
+  { number: "07", title: "Everyday Expressions", ruTitle: "Разговорные выражения", description: "High-frequency conversational patterns for ordinary interaction.", ruDescription: "Частотные речевые модели для естественного общения каждый день.", href: "/american-english-method/learn/everyday-expressions/", image: "https://images.pexels.com/photos/7972658/pexels-photo-7972658.jpeg?auto=compress&cs=tinysrgb&w=1100", imageAlt: "A group of friends walking and talking together in the city", credit: "George Pak" },
 
 ];
 ---
@@ -62,6 +62,8 @@ const directions = [
       <div class="direction-grid">
         {directions.map((item) => (
           <a class="direction-card" href={item.href}>
+            <img class="direction-image" src={item.image} alt={item.imageAlt} loading="lazy" />
+            <span class="direction-photo-credit">Photo: {item.credit} / Pexels</span>
             <span class="direction-number">{item.number} / LEARNING DIRECTION</span>
             <span class="direction-number-ru">НАПРАВЛЕНИЕ ОБУЧЕНИЯ</span>
             <h3>{item.title}</h3>
@@ -155,6 +157,20 @@ const directions = [
     </div>
   </section>
   <style>
+    .direction-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;background:transparent;border:0}
+    .direction-card{display:flex;flex-direction:column;padding:0 0 24px;min-height:100%;overflow:hidden;border:1px solid var(--line);background:var(--white);transition:transform .2s ease,box-shadow .2s ease}
+    .direction-card:hover{transform:translateY(-3px);background:var(--white);box-shadow:0 12px 28px rgba(13,25,41,.10)}
+    .direction-image{width:100%;height:178px;object-fit:cover;display:block}
+    .direction-photo-credit{padding:7px 20px 0;color:#8b9299;font-size:9px;letter-spacing:.02em}
+    .direction-number,.direction-number-ru,.direction-card h3,.direction-card p,.direction-card .arrow{margin-left:20px;margin-right:20px}
+    .direction-number{margin-top:17px}
+    .direction-card h3{margin-top:12px}
+    .direction-card .direction-title-ru{margin-left:20px!important;margin-right:20px!important}
+    .direction-card .arrow{margin-top:auto;padding-top:18px}
+    .direction-card .arrow-ru{margin-left:20px;margin-right:20px}
+    .direction-card .ru-copy{margin-left:20px;margin-right:20px}
+    @media(max-width:1000px){.direction-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){.direction-grid{grid-template-columns:1fr}.direction-image{height:205px}}
     .discovery-section{background:#f4f1eb}
     .discovery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
     .discovery-card{display:block;padding:30px;border:1px solid var(--line);background:var(--white);transition:background .2s,border-color .2s}
