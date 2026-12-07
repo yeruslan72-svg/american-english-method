@@ -1,6 +1,44 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import { sections, lessons } from "../../../data/content";
+const scenarioVisuals: Record<string, { image: string; alt: string; description: string; focus: string; credit: string }> = {
+  clothes: {
+    image: "https://images.pexels.com/photos/2250519/pexels-photo-2250519.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    alt: "A man wearing a classic cowboy hat in a rustic Western setting",
+    description: "Shop for a complete outfit, describe the look you want, and speak naturally with a sales associate.",
+    focus: "Shopping · Texas",
+    credit: "Photo: Brett Sayles / Pexels"
+  },
+  emergency: {
+    image: "https://images.pexels.com/photos/34330566/pexels-photo-34330566.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    alt: "An ambulance responding on an American city street",
+    description: "Learn the essential words for calling 911, explaining what happened, and giving your location clearly.",
+    focus: "Emergency · 911",
+    credit: "Photo: Arian Fernandez / Pexels"
+  },
+  phone: {
+    image: "https://images.pexels.com/photos/7581130/pexels-photo-7581130.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    alt: "A man speaking on a phone",
+    description: "Answer a call confidently, identify yourself, and use natural expressions in personal and business calls.",
+    focus: "Phone · Conversation",
+    credit: "Photo: RDNE Stock project / Pexels"
+  },
+  refusal: {
+    image: "https://images.pexels.com/photos/8275697/pexels-photo-8275697.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    alt: "Friends gathered together in a living room",
+    description: "Turn down an invitation politely, explain when appropriate, and preserve a friendly relationship.",
+    focus: "Social life · Politeness",
+    credit: "Photo: Ron Lach / Pexels"
+  },
+  request: {
+    image: "https://images.pexels.com/photos/7792868/pexels-photo-7792868.jpeg?auto=compress&dpr=1&h=750&w=1260",
+    alt: "Colleagues discussing a task in an office",
+    description: "Make clear, respectful requests at work and in everyday life without sounding demanding.",
+    focus: "Work · Communication",
+    credit: "Photo: Yan Krukau / Pexels"
+  }
+};
+
 
 export function getStaticPaths() {
   return sections.map((section) => ({ params: { section: section.id }, props: { section } }));
@@ -52,7 +90,28 @@ const sectionLessons = lessons.filter((lesson) => lesson.section === section.id)
         </figure>
       )}
       <p class="catalogue-count">{sectionLessons.length} {sectionLessons.length === 1 ? "learning resource" : "learning resources"} in this direction.</p>
-      {sectionLessons.length > 0 ? (
+      {section.id === "everyday-scenarios" ? (
+        <div class="scenario-grid">
+          {sectionLessons.map((lesson) => {
+            const visual = scenarioVisuals[lesson.slug];
+            return (
+              <a class="scenario-card" href={`/american-english-method/learn/${lesson.section}/${lesson.slug}/`}>
+                <div class="scenario-image-wrap">
+                  <img src={visual?.image} alt={visual?.alt ?? lesson.displayTitle} loading="lazy" decoding="async" />
+                  <span class="scenario-category">REAL-LIFE ENGLISH</span>
+                </div>
+                <div class="scenario-card-body">
+                  <div class="scenario-meta"><span>{visual?.focus ?? "Everyday communication"}</span><span>Speaking · Listening</span></div>
+                  <h2>{lesson.displayTitle}</h2>
+                  <p class="scenario-description">{visual?.description ?? lesson.description}</p>
+                  <span class="scenario-cta">Explore this scenario <span aria-hidden="true">↗</span></span>
+                  <span class="scenario-credit">{visual?.credit ?? "Photo credit in lesson"}</span>
+                </div>
+              </a>
+            );
+          })}
+        </div>
+      ) : sectionLessons.length > 0 ? (
         <div class="lesson-list">
           {sectionLessons.map((lesson) => (
             <a class="lesson-row" href={`/american-english-method/learn/${lesson.section}/${lesson.slug}/`}>
@@ -157,6 +216,107 @@ const sectionLessons = lessons.filter((lesson) => lesson.section === section.id)
     color: #e1e8f0;
     text-decoration: underline;
     text-underline-offset: 2px;
+  }
+
+
+  .scenario-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.35rem;
+    margin-top: 1.6rem;
+  }
+  .scenario-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-radius: 16px;
+    background: var(--surface, #fff);
+    transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  }
+  .scenario-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(190, 160, 105, 0.65);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.09);
+  }
+  .scenario-image-wrap {
+    position: relative;
+    overflow: hidden;
+    background: #d9e0e6;
+  }
+  .scenario-image-wrap img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform 350ms ease;
+  }
+  .scenario-card:hover .scenario-image-wrap img { transform: scale(1.025); }
+  .scenario-category {
+    position: absolute;
+    left: 0.9rem;
+    bottom: 0.85rem;
+    padding: 0.36rem 0.58rem;
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 4px;
+    color: #fff;
+    background: rgba(12, 25, 41, 0.78);
+    font-size: 0.62rem;
+    font-weight: 750;
+    letter-spacing: 0.12em;
+  }
+  .scenario-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.1rem 1.2rem 1rem;
+  }
+  .scenario-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0.35rem 0.75rem;
+    color: var(--muted, #687586);
+    font-size: 0.7rem;
+    font-weight: 650;
+    letter-spacing: 0.035em;
+    text-transform: uppercase;
+  }
+  .scenario-card h2 {
+    margin: 0.7rem 0 0.45rem;
+    font-size: clamp(1.12rem, 2vw, 1.35rem);
+    line-height: 1.3;
+  }
+  .scenario-description {
+    margin: 0;
+    color: var(--muted, #687586);
+    font-size: 0.9rem;
+    line-height: 1.65;
+  }
+  .scenario-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-top: 1rem;
+    color: var(--accent, #9a7138);
+    font-size: 0.83rem;
+    font-weight: 750;
+  }
+  .scenario-credit {
+    margin-top: 0.8rem;
+    color: var(--muted, #84909e);
+    font-size: 0.68rem;
+  }
+  @media (max-width: 700px) {
+    .scenario-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .scenario-card { border-radius: 12px; }
+    .scenario-card-body { padding: 1rem; }
+    .scenario-image-wrap img { aspect-ratio: 16 / 9; }
   }
 
 </style>
