@@ -7,28 +7,36 @@ const dialects = [
     short: "Southern English",
     description: "Explore everyday expressions, regional patterns, and listening examples from the American South.",
     href: "/american-english-method/learn/southern-english/",
-    focus: "Regional variety"
+    focus: "Regional variety",
+    image: "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85",
+    alt: "A green, tree-lined landscape in the American South"
   },
   {
     name: "Appalachian English",
     short: "Voices of the Appalachian region",
     description: "Explore the speech, grammar, pronunciation, and oral-history traditions of Appalachian communities across the eastern United States.",
     href: "/american-english-method/learn/appalachian-english/",
-    focus: "Mountain regional variety"
+    focus: "Mountain regional variety",
+    image: "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85",
+    alt: "Mountain landscape with a lake"
   },
   {
     name: "Texas English",
     short: "Regional voices of Texas",
     description: "Hear how speech varies across East, South, West, and urban Texas through authentic listening and practical guidance.",
     href: "/american-english-method/learn/texas-english/",
-    focus: "Regional umbrella variety"
+    focus: "Regional umbrella variety",
+    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85",
+    alt: "Open American landscape beneath a wide sky"
   },
   {
     name: "African American English (AAE)",
     short: "African American English",
     description: "Understand an influential and diverse variety through grammar, meaning, context, and respectful listening.",
     href: "/american-english-method/learn/african-american-english/",
-    focus: "Community variety"
+    focus: "Community variety",
+    image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85",
+    alt: "A group of friends talking together outdoors"
   }
 ];
 ---
@@ -39,36 +47,123 @@ const dialects = [
       <div class="eyebrow">Language varieties</div>
       <h1 class="page-title">Dialects of American English</h1>
       <p class="page-lead">American English is not spoken in exactly the same way everywhere. Explore important regional and community varieties, understand how they work, and learn to recognize them in real communication.</p>
-      <p class="catalogue-count">Choose a variety to explore its lessons and listening materials.</p>
+
+      <section class="map-panel" aria-labelledby="map-heading">
+        <div class="map-copy">
+          <span class="section-kicker">A changing language landscape</span>
+          <h2 id="map-heading">Where voices meet</h2>
+          <p>Regional speech patterns often blend across state lines. Community varieties, including African American English, are not confined to one place on the map.</p>
+          <p class="map-caption">A simplified learning guide — not a boundary map. The shaded areas suggest broad regions, not fixed dialect borders.</p>
+        </div>
+        <div class="map-art" role="img" aria-label="Simplified schematic map of the contiguous United States highlighting broad Southern, Appalachian and Texas areas, with African American English shown as a nationwide community variety">
+          <svg viewBox="0 0 620 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <clipPath id="us-shape">
+                <path d="M52 73 L104 62 148 70 190 62 230 72 274 68 310 83 348 76 386 87 424 78 458 92 492 86 525 111 552 124 570 151 552 177 558 205 539 221 524 251 492 254 472 280 435 277 412 298 376 292 347 309 310 296 276 306 248 286 211 294 183 273 153 278 130 250 103 244 91 216 70 198 78 169 58 145 67 116 Z"/>
+              </clipPath>
+            </defs>
+            <path d="M52 73 L104 62 148 70 190 62 230 72 274 68 310 83 348 76 386 87 424 78 458 92 492 86 525 111 552 124 570 151 552 177 558 205 539 221 524 251 492 254 472 280 435 277 412 298 376 292 347 309 310 296 276 306 248 286 211 294 183 273 153 278 130 250 103 244 91 216 70 198 78 169 58 145 67 116 Z" fill="#e9e5dc" stroke="#aeb5bd" stroke-width="3"/>
+            <g clip-path="url(#us-shape)">
+              <path d="M170 190 Q270 170 390 188 L460 340 130 340Z" fill="#d9c49a" opacity=".9"/>
+              <path d="M340 95 Q405 80 475 110 L500 250 390 250Z" fill="#b9c9d2" opacity=".95"/>
+              <path d="M390 175 Q485 160 590 210 L580 340 360 340Z" fill="#c5d4c3" opacity=".95"/>
+              <path d="M-20 150 Q260 80 640 220" fill="none" stroke="#8b6b32" stroke-width="3" stroke-dasharray="8 8" opacity=".8"/>
+              <path d="M-20 200 Q260 130 640 270" fill="none" stroke="#8b6b32" stroke-width="3" stroke-dasharray="8 8" opacity=".8"/>
+            </g>
+            <g fill="#26364a" font-family="Arial,sans-serif" font-size="15" font-weight="700">
+              <text x="242" y="240">SOUTH</text>
+              <text x="405" y="145">APPALACHIAN</text>
+              <text x="105" y="265">TEXAS</text>
+            </g>
+            <g fill="#8b6b32" font-family="Arial,sans-serif" font-size="12" font-weight="700">
+              <text x="245" y="332">COMMUNITY VARIETIES CROSS REGIONAL LINES</text>
+            </g>
+          </svg>
+          <div class="map-legend">
+            <span><i class="legend-south"></i> Broad regional areas</span>
+            <span><i class="legend-community"></i> Overlapping speech communities</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="catalogue-heading">
+        <div>
+          <span class="section-kicker">Explore the varieties</span>
+          <h2>Four ways into America's many voices</h2>
+        </div>
+        <p>Start with a region or a community. Each lesson looks at language in context.</p>
+      </div>
+
       <div class="dialect-grid">
         {dialects.map((dialect) => (
           <a class="dialect-card" href={dialect.href}>
-            <span class="dialect-focus">{dialect.focus}</span>
-            <h2>{dialect.name}</h2>
-            <p class="dialect-short">{dialect.short}</p>
-            <p>{dialect.description}</p>
-            <span class="dialect-link">Explore this variety ↗</span>
+            <div class="dialect-image-wrap">
+              <img src={dialect.image} alt={dialect.alt} loading="lazy" />
+              <span class="dialect-focus">{dialect.focus}</span>
+            </div>
+            <div class="dialect-body">
+              <h3>{dialect.name}</h3>
+              <p class="dialect-short">{dialect.short}</p>
+              <p>{dialect.description}</p>
+              <span class="dialect-link">Explore this variety ↗</span>
+            </div>
           </a>
         ))}
       </div>
+
+      <section class="listening-panel" aria-labelledby="listening-heading">
+        <div class="listening-mark" aria-hidden="true">♫</div>
+        <div>
+          <span class="section-kicker">Listen with attention</span>
+          <h2 id="listening-heading">Listen to America's many voices</h2>
+          <p>Notice rhythm, vowel sounds, word choice, and grammar. The goal is to understand real speakers in context — not to imitate or judge the way someone talks.</p>
+        </div>
+        <a class="listening-link" href="/american-english-method/search/">Explore listening materials ↗</a>
+      </section>
+
       <div class="dialect-note">
         <h2>One language, many voices.</h2>
-        <p>These lessons focus on understanding real speakers, not copying accents or turning dialects into stereotypes. Regional and community varieties overlap in complex ways. Appalachian English, for example, shares features with Southern English while retaining its own regional history and patterns. More varieties will be added as the learning materials are developed and reviewed.</p>
+        <p>These lessons focus on understanding real speakers, not copying accents or turning dialects into stereotypes. Regional and community varieties overlap in complex ways. Appalachian English, for example, shares features with Southern English while retaining its own regional history and patterns. African American English is a systematic, diverse community variety spoken across the United States, not a single regional accent. More varieties will be added as the learning materials are developed and reviewed.</p>
       </div>
     </div>
   </section>
   <style>
-    .dialect-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
-    .dialect-card{display:flex;flex-direction:column;min-height:250px;padding:30px;border:1px solid var(--line);background:var(--white);transition:background .2s,border-color .2s}
-    .dialect-card:hover{background:#fbf8f0;border-color:var(--gold)}
-    .dialect-focus{color:#8b6b32;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-    .dialect-card h2{margin:16px 0 6px;color:var(--navy);font:600 26px "Playfair Display",serif}
-    .dialect-short{margin:0 0 12px;color:var(--muted);font-size:12px;font-weight:600}
-    .dialect-card p{font-size:14px;line-height:1.7}
-    .dialect-link{margin-top:auto;padding-top:22px;color:#8b6b32;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-    .dialect-note{margin-top:32px;padding:26px 30px;background:#f4f1eb;border-left:3px solid var(--gold)}
+    .map-panel{display:grid;grid-template-columns:minmax(230px,.8fr) minmax(0,1.4fr);gap:28px;align-items:center;margin:34px 0 54px;padding:28px;background:#f4f1eb;border:1px solid var(--line)}
+    .section-kicker{display:block;color:#8b6b32;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .map-copy h2,.catalogue-heading h2,.listening-panel h2{margin:10px 0;color:var(--navy);font:600 27px "Playfair Display",serif}
+    .map-copy p,.listening-panel p{color:var(--muted);font-size:14px;line-height:1.75}
+    .map-caption{font-size:12px!important;font-style:italic}
+    .map-art{min-width:0}
+    .map-art svg{display:block;width:100%;height:auto;max-height:330px}
+    .map-legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px;color:var(--muted);font-size:11px}
+    .map-legend span{display:flex;align-items:center;gap:7px}
+    .map-legend i{display:inline-block;width:12px;height:12px;border-radius:2px;background:#d9c49a}
+    .map-legend .legend-community{background:transparent;border:2px dashed #8b6b32;border-radius:50%}
+    .catalogue-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:22px}
+    .catalogue-heading h2{margin-bottom:0}
+    .catalogue-heading>p{max-width:340px;margin:0;color:var(--muted);font-size:13px;line-height:1.65}
+    .dialect-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .dialect-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);background:var(--white);text-decoration:none;transition:transform .2s,border-color .2s,box-shadow .2s}
+    .dialect-card:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 12px 28px rgba(13,25,41,.09)}
+    .dialect-image-wrap{position:relative;height:210px;overflow:hidden;background:#e9e5dc}
+    .dialect-image-wrap:after{position:absolute;inset:35% 0 0;content:"";background:linear-gradient(transparent,rgba(13,25,41,.48))}
+    .dialect-image-wrap img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+    .dialect-card:hover img{transform:scale(1.035)}
+    .dialect-focus{position:absolute;z-index:1;left:18px;bottom:16px;padding:7px 10px;background:rgba(13,25,41,.88);color:#fff;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .dialect-body{display:flex;flex:1;flex-direction:column;padding:24px}
+    .dialect-body h3{margin:0 0 7px;color:var(--navy);font:600 24px "Playfair Display",serif}
+    .dialect-short{margin:0 0 12px!important;color:var(--muted);font-size:12px!important;font-weight:700}
+    .dialect-body p{font-size:14px;line-height:1.7}
+    .dialect-link{margin-top:auto;padding-top:18px;color:#8b6b32;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    .listening-panel{display:grid;grid-template-columns:56px 1fr auto;gap:20px;align-items:center;margin-top:42px;padding:25px 28px;border:1px solid var(--line);background:#fff}
+    .listening-mark{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#f4f1eb;color:#8b6b32;font-size:30px}
+    .listening-panel h2{font-size:23px}
+    .listening-panel p{max-width:660px;margin:0}
+    .listening-link{color:#8b6b32;font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;text-decoration:none}
+    .listening-link:hover{text-decoration:underline}
+    .dialect-note{margin-top:30px;padding:26px 30px;background:#f4f1eb;border-left:3px solid var(--gold)}
     .dialect-note h2{margin:0 0 8px;color:var(--navy);font:600 22px "Playfair Display",serif}
-    .dialect-note p{max-width:760px;margin:0;color:var(--muted);line-height:1.75}
-    @media(max-width:700px){.dialect-grid{grid-template-columns:1fr}.dialect-card{min-height:220px;padding:24px}}
+    .dialect-note p{max-width:850px;margin:0;color:var(--muted);line-height:1.75}
+    @media(max-width:760px){.map-panel{grid-template-columns:1fr;padding:22px;margin:26px 0 40px}.map-copy h2,.catalogue-heading h2{font-size:24px}.catalogue-heading{display:block}.catalogue-heading>p{margin-top:8px}.dialect-grid{grid-template-columns:1fr}.dialect-image-wrap{height:190px}.listening-panel{grid-template-columns:46px 1fr;gap:14px;padding:20px}.listening-mark{width:44px;height:44px}.listening-link{grid-column:2}.dialect-body{padding:21px}}
   </style>
 </BaseLayout>
