@@ -27,7 +27,43 @@ const curated: Record<string, { displayTitle: string; description: string }> = {
   },
   "01_scenarios/city/airport.md": {
     displayTitle: "At the Airport",
-    description: "Practical English for check-in, baggage, security, boarding, and common airport situations."
+    description: "Practice check-in, baggage drop, security, boarding, airport directions, and common travel questions."
+  },
+  "01_scenarios/city/ferry.md": {
+    displayTitle: "At the Ferry Terminal",
+    description: "Buy a ticket, find the right pier, ask about departure times, board the ferry, and locate passenger facilities."
+  },
+  "01_scenarios/city/ferry_journey.md": {
+    displayTitle: "The Ferry Journey",
+    description: "Practice conversations during a crossing: boarding, finding a seat, using onboard services, enjoying the deck, and arriving at port."
+  },
+  "01_scenarios/city/train.md": {
+    displayTitle: "On the Train (Amtrak)",
+    description: "Handle the practical stages of an Amtrak trip: tickets, departure boards, platforms, seating, and asking train staff for help."
+  },
+  "01_scenarios/city/train_journey.md": {
+    displayTitle: "The Train Journey",
+    description: "Make natural conversation during a train ride, describe passing scenery, talk about comfort and travel plans, and interact with fellow passengers."
+  },
+  "01_scenarios/city/clothes.md": {
+    displayTitle: "Shopping for Clothes",
+    description: "Ask for sizes, colors, fitting rooms, recommendations, and help while shopping for everyday clothing in an American store."
+  },
+  "01_scenarios/clothes.md": {
+    displayTitle: "Shopping for Clothes: Texas Style",
+    description: "Explore a Western-inspired outfit, discuss shirts, jeans, boots and accessories, and communicate naturally with a sales associate."
+  },
+  "01_scenarios/city/restaurant.md": {
+    displayTitle: "Ordering, Booking & Paying",
+    description: "Practice making a reservation, ordering food, asking about menu items, requesting the check, and paying politely."
+  },
+  "04_lessons/lesson_16_feelings.md": {
+    displayTitle: "Naming Emotions & Expressing Feelings",
+    description: "Build vocabulary for emotions such as joy, fear, pride, guilt, hope, and relief, and explain what you feel and why."
+  },
+  "04_lessons/lesson_17_feelings_and_inner_feelings.md": {
+    displayTitle: "Subtle Feelings & Inner States",
+    description: "Describe nuanced inner experiences, uncertainty, gratitude, anxiety, trust, disappointment, and feelings that are difficult to name."
   }
 };
 
@@ -66,6 +102,25 @@ function displayTitleFromHeading(title: string) {
     .trim();
 }
 
+function extractLessonVisual(markdown: string) {
+  const match = markdown.match(/!\\[([^\\]]*)\\]\\(([^)\\s]+)(?:\\s+[^)]*)?\\)/);
+  if (!match) return { image: "", imageAlt: "", imageCredit: "" };
+
+  let image = match[2].trim();
+  if (!/^https?:\\/\\//i.test(image) && !image.startsWith("/")) {
+    image = "/american-english-method/" + image.replace(/^\\.\\//, "").replace(/^public\\//, "");
+  }
+
+  const afterImage = markdown.slice((match.index ?? 0) + match[0].length);
+  const creditMatch = afterImage.match(/^\\s*\\n\\s*\\*Photo:\\s*([^*]+)\\*/m);
+
+  return {
+    image,
+    imageAlt: match[1].trim(),
+    imageCredit: creditMatch?.[1]?.replace(/\\[([^\\]]+)\\]\\([^)]+\\)/g, "$1").trim() ?? ""
+  };
+}
+
 export const lessons = Object.entries(markdownFiles)
   .filter(([path]) => !path.endsWith("/IDIOMS_FILTER.md"))
   .map(([modulePath, markdown]) => {
@@ -74,13 +129,17 @@ export const lessons = Object.entries(markdownFiles)
     const title = titleFromMarkdown(markdown, source);
     const custom = curated[source];
     const slug = slugFromPath(modulePath);
+    const visual = extractLessonVisual(markdown);
     return {
       id: source.replace(/\.md$/i, "").replace(/[^a-z0-9]+/gi, "-").toLowerCase(),
       section,
       type,
       title,
       displayTitle: custom?.displayTitle ?? displayTitleFromHeading(title),
-      description: custom?.description ?? `Explore practical American English through this lesson: ${displayTitleFromHeading(title)}.`,
+      description: custom?.description ?? `Build practical American English skills through ${displayTitleFromHeading(title).toLowerCase()}, with examples and context from the lesson.`,
+      image: visual.image,
+      imageAlt: visual.imageAlt,
+      imageCredit: visual.imageCredit,
       slug,
       source,
       markdown
