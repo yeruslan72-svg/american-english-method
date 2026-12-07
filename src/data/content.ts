@@ -123,7 +123,7 @@ function extractLessonVisual(markdown: string) {
 
   let image = match[2].trim();
   if (!/^https?:\/\//i.test(image) && !image.startsWith("/")) {
-    image = "/american-english-method/" + image.replace(/^\.\//, "").replace(/^public\//, "");
+    image = "/american-english-method/" + image.replace(/^(?:\.\.\/)+/, "").replace(/^\.\//, "").replace(/^public\//, "");
   }
 
   const afterImage = markdown.slice((match.index ?? 0) + match[0].length);
