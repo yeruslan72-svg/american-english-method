@@ -3,17 +3,17 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 ---
 
 <BaseLayout
-  title="English Together — Learn English Together"
+  title="English First Steps — Learn English Together"
   description="A family-friendly English learning space where mothers and children explore English together through illustrated stories, comic adventures, listening, and play."
 >
   <section class="together-hero">
     <div class="container together-hero-grid">
       <div class="together-hero-copy">
-        <p class="together-eyebrow">A family English adventure</p>
-        <h1>Let's Learn English Together!</h1>
-        <p class="together-lead">A first step into English for children and the grown-ups who learn beside them.</p>
+        <p class="together-eyebrow">A bright new beginning for little learners</p>
+        <h1 class="first-steps-title">English First Steps</h1>
+        <p class="together-lead">A colorful English adventure for children and parents.</p>
         <p class="together-ru">Изучайте английский вместе: мама и ребёнок, шаг за шагом, через истории, яркие комиксы, игры и живые диалоги.</p>
-        <a class="together-button" href="#first-lesson">Meet your first lesson <span aria-hidden="true">↓</span></a>
+        <a class="together-button" href="#watch-captain-milo">Watch our first adventure <span aria-hidden="true">↓</span></a>
         <p class="together-motto">LEARN · PLAY · DREAM</p>
       </div>
       <figure class="together-hero-art">
@@ -22,8 +22,27 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
           alt="Rose, Pip the parrot, and Captain Milo welcome families to English Together aboard their yacht."
           fetchpriority="high"
         />
-        <figcaption>Rose · Pip · Captain Milo</figcaption>
+        <figcaption class="poster-caption">LET'S LEARN ENGLISH TOGETHER!<small>Rose · Pip · Captain Milo</small></figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="together-video section" id="watch-captain-milo">
+    <div class="container together-video-inner">
+      <p class="together-eyebrow">Meet our heroes</p>
+      <h2>Captain Milo &amp; Pip — Welcome Aboard!</h2>
+      <p class="together-video-lead">Meet our friends and join their adventures. Start your adventure with Captain Milo and Pip. Watch here or open the film on YouTube.</p>
+      <div class="together-video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/8VKPWhVDmQo"
+          title="Captain Milo & Pip — Welcome Aboard!"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <a class="together-youtube-link" href="https://youtu.be/8VKPWhVDmQo" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
     </div>
   </section>
 
@@ -82,25 +101,6 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     </div>
   </section>
 
-  <section class="together-video section" id="watch-captain-milo">
-    <div class="container together-video-inner">
-      <p class="together-eyebrow">Our first adventure on YouTube</p>
-      <h2>Captain Milo &amp; Pip — Welcome Aboard!</h2>
-      <p class="together-video-lead">Meet our friends and join their adventures. Watch the film here, or open it on YouTube.</p>
-      <div class="together-video-frame">
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/8VKPWhVDmQo"
-          title="Captain Milo & Pip — Welcome Aboard!"
-          loading="lazy"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen
-        ></iframe>
-      </div>
-      <a class="together-youtube-link" href="https://youtu.be/8VKPWhVDmQo" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
-    </div>
-  </section>
-
   <section class="together-first section" id="first-lesson">
     <div class="container together-first-grid">
       <div class="first-lesson-mark" aria-hidden="true">
@@ -140,6 +140,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     .together-hero-copy{position:relative;z-index:1}
     .together-eyebrow{margin:0 0 13px;color:#e8c77d;font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
     .together-hero h1{max-width:560px;margin:0 0 17px;font:700 clamp(38px,5.2vw,66px)/1.02 "Playfair Display",serif;letter-spacing:-.03em}
+    .together-hero h1.first-steps-title{background:linear-gradient(95deg,#ffe28a 0%,#fff 28%,#8fe0ef 58%,#ffd18a 82%,#fff1c8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 5px 22px rgba(0,0,0,.12)}
     .together-lead{max-width:510px;margin:0;color:#fff;font-size:19px;line-height:1.55}
     .together-ru{margin:11px 0 0;color:inherit;font-size:14px;line-height:1.75;opacity:.88}
     .together-button{display:inline-flex;align-items:center;gap:15px;margin-top:27px;padding:13px 19px;background:#fff;color:#12304d;font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
@@ -148,6 +149,9 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     .together-hero-art{margin:0;position:relative}
     .together-hero-art img{width:100%;height:auto;max-height:520px;object-fit:cover;border:5px solid rgba(255,255,255,.82);border-radius:8px;box-shadow:0 24px 60px rgba(4,20,36,.28)}
     .together-hero-art figcaption{margin-top:9px;color:#fff;text-align:right;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+    .together-hero-art{position:relative}
+    .together-hero-art .poster-caption{position:absolute;left:5px;right:5px;bottom:5px;margin:0;padding:24px 12px 17px;background:linear-gradient(transparent,rgba(5,24,43,.88));color:#ffe29a;text-align:center;font:700 clamp(17px,2.4vw,27px)/1.2 "Playfair Display",serif;letter-spacing:.04em}
+    .together-hero-art .poster-caption small{display:block;margin-top:8px;color:#fff;font:700 9px/1.4 Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
     .together-intro{background:#fffefa}
     .together-intro-grid{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:50px}
     .together-intro h2,.together-section-heading h2,.first-lesson-copy h2,.together-outro h2{margin:0;color:#14243a;font:600 clamp(30px,4vw,44px)/1.15 "Playfair Display",serif}
