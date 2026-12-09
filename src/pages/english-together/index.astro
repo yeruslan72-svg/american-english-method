@@ -82,6 +82,25 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     </div>
   </section>
 
+  <section class="together-video section" id="watch-captain-milo">
+    <div class="container together-video-inner">
+      <p class="together-eyebrow">Our first adventure on YouTube</p>
+      <h2>Captain Milo &amp; Pip — Welcome Aboard!</h2>
+      <p class="together-video-lead">Meet our friends and join their adventures. Watch the film here, or open it on YouTube.</p>
+      <div class="together-video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/8VKPWhVDmQo"
+          title="Captain Milo & Pip — Welcome Aboard!"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <a class="together-youtube-link" href="https://youtu.be/8VKPWhVDmQo" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+    </div>
+  </section>
+
   <section class="together-first section" id="first-lesson">
     <div class="container together-first-grid">
       <div class="first-lesson-mark" aria-hidden="true">
@@ -146,7 +165,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     .together-feature h3{margin:0 0 9px;color:#14243a;font:600 21px "Playfair Display",serif}
     .together-feature p{margin:0;color:#68727d;font-size:13px;line-height:1.6}
     .together-feature .together-ru{margin-top:9px;font-size:12px}
-    .together-first{background:#fffefa}
+    .together-video{background:#f2f5f7;text-align:center}\n    .together-video-inner{max-width:900px}\n    .together-video h2{margin:0;color:#14243a;font:600 clamp(29px,4vw,42px)/1.15 "Playfair Display",serif}\n    .together-video-lead{margin:12px auto 25px;color:#68727d;font-size:14px;line-height:1.7}\n    .together-video-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#0d2745;border:5px solid #fff;box-shadow:0 18px 45px rgba(13,39,69,.15)}\n    .together-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}\n    .together-youtube-link{display:inline-block;margin-top:19px;padding:12px 19px;background:#c83232;color:#fff;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}\n    .together-youtube-link:hover{background:#a92323;color:#fff}\n    .together-first{background:#fffefa}
     .together-first-grid{display:grid;grid-template-columns:220px 1fr;gap:44px;align-items:start}
     .first-lesson-mark{display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#155a80,#0d2745);color:#fff}
     .first-lesson-mark span{font:600 76px "Playfair Display",serif}
