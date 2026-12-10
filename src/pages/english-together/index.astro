@@ -102,24 +102,62 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
   </section>
 
   <section class="together-first section" id="first-lesson">
-    <div class="container together-first-grid">
-      <div class="first-lesson-mark" aria-hidden="true">
-        <span>01</span>
-        <small>FIRST ADVENTURE</small>
-      </div>
-      <div class="first-lesson-copy">
-        <p class="together-eyebrow">Your first family lesson</p>
-        <h2>Hello, Pip!</h2>
-        <p class="together-ru">Первое знакомство с Пипом и первые английские приветствия.</p>
-        <div class="hello-phrases">
-          <span>Hello!</span>
-          <span>Good morning!</span>
-          <span>What's your name?</span>
-          <span>My name is…</span>
-          <span>Nice to meet you!</span>
+    <div class="container">
+      <div class="together-first-grid">
+        <div class="first-lesson-mark" aria-hidden="true">
+          <span>01</span>
+          <small>FIRST ADVENTURE</small>
         </div>
-        <p class="lesson-note">The first lesson is being prepared. The page will grow as we add the comic, pronunciation audio, Russian explanations, and activities for a parent and child.</p>
-        <p class="together-ru">Первый урок готовится. Здесь появятся комикс, аудио с произношением, перевод и задания для совместной практики.</p>
+        <div class="first-lesson-copy">
+          <p class="together-eyebrow">Your first family lesson</p>
+          <h2>Hello, Pip!</h2>
+          <p class="together-ru">Первое знакомство с Пипом. Сегодня учимся здороваться, представляться и говорить «приятно познакомиться».</p>
+        </div>
+      </div>
+
+      <figure class="hello-pip-comic">
+        <img
+          src="/american-english-method/images/lessons/english-first-steps/hello-pip-page-01.png"
+          alt="Первая страница комикса Captain Milo and Pip — Hello, Pip!"
+          loading="lazy"
+        />
+        <figcaption>CAPTAIN MILO &amp; PIP · HELLO, PIP! · PAGE 01</figcaption>
+      </figure>
+
+      <div class="hello-pip-learning-grid">
+        <article class="hello-pip-card">
+          <p class="together-eyebrow">01 · Say hello</p>
+          <h3>Let's greet each other!</h3>
+          <dl class="hello-vocabulary">
+            <div><dt>Hello!</dt><dd>Привет! / Здравствуйте!</dd></div>
+            <div><dt>Good morning!</dt><dd>Доброе утро!</dd></div>
+            <div><dt>What's your name?</dt><dd>Как тебя зовут?</dd></div>
+            <div><dt>My name is…</dt><dd>Меня зовут…</dd></div>
+            <div><dt>Nice to meet you!</dt><dd>Приятно познакомиться!</dd></div>
+          </dl>
+        </article>
+        <article class="hello-pip-card hello-pip-dialogue">
+          <p class="together-eyebrow">02 · Try the dialogue</p>
+          <h3>A little conversation</h3>
+          <p><strong>Pip:</strong> Hello!</p>
+          <p><strong>Milo:</strong> Hello, Pip!</p>
+          <p><strong>Pip:</strong> What's your name?</p>
+          <p><strong>Milo:</strong> My name is Milo.</p>
+          <p><strong>Pip:</strong> Nice to meet you!</p>
+          <p class="together-ru">Прочитайте диалог по ролям. Пип говорит по-английски, а взрослый помогает ребёнку понять смысл и ответить.</p>
+        </article>
+      </div>
+
+      <div class="hello-pip-practice">
+        <p class="together-eyebrow">03 · Learn together</p>
+        <h3>Practice with your child</h3>
+        <ol>
+          <li><strong>Look:</strong> вместе рассмотрите комикс и найдите Пипа.</li>
+          <li><strong>Listen &amp; repeat:</strong> произнесите каждую фразу медленно, затем ещё раз естественно.</li>
+          <li><strong>Take turns:</strong> взрослый — Майло, ребёнок — Пип. Потом поменяйтесь ролями.</li>
+          <li><strong>Make it personal:</strong> назовите свои имена: “My name is …”</li>
+        </ol>
+        <p class="lesson-note">A little every day is enough. Не нужно торопиться: повторите приветствия несколько раз в игре и возвращайтесь к ним завтра.</p>
       </div>
     </div>
   </section>
@@ -186,11 +224,28 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     .hello-phrases{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}
     .hello-phrases span{padding:9px 13px;border:1px solid #dce5eb;border-radius:3px;background:#f3f8fa;color:#15516d;font-size:13px;font-weight:700}
     .lesson-note{margin:18px 0 0;padding:16px 18px;border-left:3px solid #c39b53;background:#f6f2e9;color:#465363;font-size:13px;line-height:1.7}
+    .hello-pip-comic{max-width:920px;margin:34px auto 42px;padding:12px;background:#fff;border:1px solid #e4e9ed;box-shadow:0 16px 42px rgba(13,39,69,.10)}
+    .hello-pip-comic img{display:block;width:100%;height:auto}
+    .hello-pip-comic figcaption{padding:12px 4px 2px;color:#7a8792;text-align:center;font-size:10px;font-weight:800;letter-spacing:.16em}
+    .hello-pip-learning-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .hello-pip-card{padding:25px;background:#f3f8fa;border:1px solid #e0e9ee}
+    .hello-pip-card h3,.hello-pip-practice h3{margin:0 0 17px;color:#14243a;font:600 25px/1.2 "Playfair Display",serif}
+    .hello-vocabulary{margin:0}
+    .hello-vocabulary div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid #dce5eb}
+    .hello-vocabulary div:last-child{border-bottom:0}
+    .hello-vocabulary dt{color:#15516d;font-weight:800}
+    .hello-vocabulary dd{margin:0;color:#68727d;text-align:right;font-size:13px}
+    .hello-pip-dialogue p:not(.together-ru){margin:0;padding:8px 0;border-bottom:1px solid #dce5eb;color:#344154}
+    .hello-pip-dialogue strong{display:inline-block;min-width:65px;color:#15516d}
+    .hello-pip-practice{max-width:850px;margin:34px auto 0;padding:28px 30px;background:#fffefa;border:1px solid #e8e2d6}
+    .hello-pip-practice ol{padding-left:22px;color:#526170;line-height:1.8}
+    .hello-pip-practice li{padding:4px 0}
+    .hello-pip-practice strong{color:#15516d}
     .together-outro{padding:68px 0;background:#102942;color:#fff;text-align:center}
     .together-outro h2{color:#fff}
     .together-outro>div>p:not(.together-eyebrow){max-width:620px;margin:13px auto 0;color:#d9e3eb;line-height:1.7}
     .back-to-method{display:inline-block;margin-top:25px;color:#f2d18a;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
     @media(max-width:900px){.together-hero-grid{grid-template-columns:1fr;gap:28px}.together-hero-copy{max-width:700px}.together-hero-art img{max-height:none}.together-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(max-width:650px){.together-hero{padding:42px 0}.together-intro-grid,.together-first-grid{grid-template-columns:1fr;gap:25px}.together-feature-grid{grid-template-columns:1fr}.together-feature{min-height:0}.first-lesson-mark{width:145px}.first-lesson-mark span{font-size:58px}.together-outro{padding:52px 0}}
+    @media(max-width:650px){.together-hero{padding:42px 0}.together-intro-grid,.together-first-grid,.hello-pip-learning-grid{grid-template-columns:1fr;gap:25px}.hello-vocabulary div{align-items:flex-start}.hello-vocabulary dd{max-width:55%}.together-feature-grid{grid-template-columns:1fr}.together-feature{min-height:0}.first-lesson-mark{width:145px}.first-lesson-mark span{font-size:58px}.together-outro{padding:52px 0}}
   </style>
 </BaseLayout>
