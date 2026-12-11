@@ -141,6 +141,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         />
         <figcaption>CAPTAIN MILO &amp; PIP · HELLO, PIP! · PAGE 01</figcaption>
       </figure>
+      <p class="comic-audio-status" role="status" aria-live="polite">Нажмите на английскую реплику ниже, чтобы услышать её произношение.</p>
 
       <div class="hello-pip-learning-grid">
         <article class="hello-pip-card">
@@ -507,8 +508,23 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
   </section>
 
   <script>
+    // Turn every English expression in the comic dialogue cards into a tap-to-listen line.
+    document.querySelectorAll<HTMLElement>(".hello-pip-dialogue p:not(.together-ru) strong").forEach((phrase) => {
+      const text = phrase.textContent?.trim();
+      if (!text || phrase.querySelector("button")) return;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "comic-line-play";
+      button.dataset.lessonSpeech = text;
+      button.dataset.lessonLang = "en-US";
+      button.setAttribute("aria-label", "Listen to: " + text);
+      button.setAttribute("aria-pressed", "false");
+      button.textContent = text;
+      phrase.replaceWith(button);
+    });
+
     const speechButtons = document.querySelectorAll<HTMLButtonElement>("[data-lesson-speech]");
-    const speechStatus = document.querySelector<HTMLElement>(".lesson-speech-status");
+    const speechStatus = document.querySelector<HTMLElement>(".comic-audio-status, .lesson-speech-status");
     let activeSpeechButton: HTMLButtonElement | null = null;
 
     function setSpeechStatus(message: string) {
@@ -517,7 +533,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 
     function resetSpeechButton() {
       if (!activeSpeechButton) return;
-      activeSpeechButton.textContent = "▶ Listen";
+      activeSpeechButton.classList.remove("is-speaking");
       activeSpeechButton.setAttribute("aria-pressed", "false");
       activeSpeechButton = null;
     }
@@ -537,18 +553,18 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         resetSpeechButton();
 
         const utterance = new SpeechSynthesisUtterance(phrase);
-        utterance.lang = "en-US";
+        utterance.lang = button.dataset.lessonLang || "en-US";
         utterance.rate = 0.88;
         utterance.pitch = 1;
 
         activeSpeechButton = button;
-        button.textContent = "Ⅱ Playing";
+        button.classList.add("is-speaking");
         button.setAttribute("aria-pressed", "true");
         setSpeechStatus("Слушайте внимательно, затем повторите фразу.");
 
         utterance.onend = () => {
           resetSpeechButton();
-          setSpeechStatus("Отлично! Повторите фразу самостоятельно.");
+          setSpeechStatus("Готово! Нажмите на фразу ещё раз, чтобы повторить.");
         };
         utterance.onerror = () => {
           resetSpeechButton();
@@ -774,6 +790,14 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     .hello-vocabulary dd{margin:0;color:#68727d;text-align:right;font-size:13px}
     .hello-pip-dialogue p:not(.together-ru){margin:0;padding:8px 0;border-bottom:1px solid #dce5eb;color:#344154}
     .hello-pip-dialogue strong{display:inline-block;min-width:65px;color:#15516d}
+    .comic-audio-status{max-width:920px;margin:12px auto 22px;padding:10px 14px;border:1px solid #dce8ed;border-radius:5px;background:#f3f8fa;color:#426174;text-align:center;font-size:12px;line-height:1.5}
+    .comic-line-play{display:inline-flex;align-items:center;gap:8px;padding:3px 7px;margin:-3px -7px;border:0;border-radius:4px;background:transparent;color:#15516d;font:inherit;font-weight:800;text-align:left;cursor:pointer;transition:background .18s ease,color .18s ease}
+    .comic-line-play::after{content:"♫";font-size:13px;color:#bd9146}
+    .comic-line-play:hover,.comic-line-play:focus-visible{outline:2px solid #d8bd83;outline-offset:2px;background:#fff8e9}
+    .comic-line-play.is-speaking{background:#fff0c8;color:#8a5c14}
+    .comic-line-play.is-speaking::after{content:"▶";color:#8a5c14}
+    .lesson-speech-button.is-speaking{background:#fff;color:#8a5c14;outline:2px solid #ffe19a}
+    @media(prefers-reduced-motion:reduce){.comic-line-play{transition:none}}
     .hello-pip-practice{max-width:850px;margin:34px auto 0;padding:28px 30px;background:#fffefa;border:1px solid #e8e2d6}
     .hello-pip-practice ol{padding-left:22px;color:#526170;line-height:1.8}
     .hello-pip-practice li{padding:4px 0}
