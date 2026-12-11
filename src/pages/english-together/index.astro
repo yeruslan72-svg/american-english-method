@@ -481,7 +481,9 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
           <div class="world-reveal" aria-live="polite">
             <span class="world-reveal-kicker">YOUR DISCOVERY</span>
             <p data-world-reveal>Нажмите на первую подсказку, чтобы начать исследование.</p>
+            <p class="world-english-line" data-world-english-line>English with Pip: “Let's explore!”</p>
           </div>
+          <button type="button" class="world-next-step" data-world-next disabled>🔒 Откройте все три подсказки</button>
           <div class="world-progress">
             <div class="world-progress-top"><span>Открытия команды</span><strong data-world-count>0 / 3</strong></div>
             <div class="world-progress-track"><span data-world-progress></span></div>
@@ -586,9 +588,18 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         tracks: { title: "Тайна пещеры", text: "В глубине виден старинный знак. Команда ещё не знает, что находится за ним, но теперь у неё есть направление.", phrase: "What's inside?" }
       };
       let activeView: "island" | "cave" = "island";
+      let currentPipPhrase = "Let's explore!";
+      const englishLine = worldRoot.querySelector<HTMLElement>("[data-world-english-line]");
+      const nextStep = worldRoot.querySelector<HTMLButtonElement>("[data-world-next]");
       const updateProgress = () => {
         if (count) count.textContent = found.size + " / 3";
         if (progress) progress.style.width = (found.size / 3 * 100) + "%";
+        if (nextStep) {
+          nextStep.disabled = found.size !== 3;
+          nextStep.textContent = found.size === 3
+            ? (activeView === "island" ? "🗝️ Все подсказки найдены — открыть пещеру" : "✨ Все подсказки найдены — продолжить приключение")
+            : "🔒 Откройте все три подсказки";
+        }
       };
       worldRoot.querySelectorAll<HTMLButtonElement>("[data-world-view]").forEach((button) => {
         button.addEventListener("click", () => {
@@ -609,8 +620,14 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
             tab.classList.toggle("is-active", selected);
             tab.setAttribute("aria-pressed", String(selected));
           });
-          worldRoot.querySelectorAll<HTMLButtonElement>("[data-world-action]").forEach((item) => item.classList.remove("is-found"));
+          worldRoot.querySelectorAll<HTMLButtonElement>("[data-world-action]").forEach((item) => {
+            item.classList.remove("is-found");
+            const mark = item.querySelector("b");
+            if (mark) mark.textContent = "＋";
+          });
           found.clear();
+          currentPipPhrase = activeView === "cave" ? "Look at this map!" : "Let's explore!";
+          if (englishLine) englishLine.textContent = 'English with Pip: “' + currentPipPhrase + '”';
           updateProgress();
           if (reveal) reveal.textContent = activeView === "cave" ? "Карта открыта. Найдите первую подсказку." : "Нажмите на первую подсказку, чтобы начать исследование.";
         });
@@ -621,15 +638,31 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
           const clue = (activeView === "cave" ? caveClues : discoveries)[key];
           if (!clue) return;
           if (reveal) reveal.textContent = clue.title + " — " + clue.text;
+          currentPipPhrase = clue.phrase;
+          if (englishLine) englishLine.textContent = 'English with Pip: “' + clue.phrase + '”';
           button.classList.add("is-found");
           found.add(key);
           updateProgress();
-          button.querySelector("b")!.textContent = "✓";
+          const mark = button.querySelector("b");
+          if (mark) mark.textContent = "✓";
         });
+      });
+      nextStep?.addEventListener("click", () => {
+        if (found.size !== 3) return;
+        if (activeView === "island") {
+          worldRoot.querySelector<HTMLButtonElement>('[data-world-view="cave"]')?.click();
+          if (reveal) reveal.textContent = "Все три подсказки собраны! Команда нашла вход в таинственную пещеру. Теперь исследуйте карту.";
+        } else {
+          if (reveal) reveal.textContent = "Карта изучена. Следующая глава приключения — древняя дверь и тайна сокровища. Скоро здесь появится новая игровая сцена.";
+          if (nextStep) {
+            nextStep.textContent = "✓ Глава пройдена";
+            nextStep.disabled = true;
+          }
+        }
       });
       const pipButton = worldRoot.querySelector<HTMLButtonElement>("[data-world-pip]");
       pipButton?.addEventListener("click", () => {
-        const phrase = activeView === "cave" ? "Look at this map!" : "Let's explore!";
+        const phrase = currentPipPhrase;
         if (!("speechSynthesis" in window)) {
           if (speechStatus) speechStatus.textContent = "Озвучивание не поддерживается этим браузером.";
           return;
@@ -784,6 +817,9 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     .world-progress-top strong{color:#173c58}
     .world-progress-track{height:6px;margin-top:7px;overflow:hidden;background:#e6edf0;border-radius:20px}
     .world-progress-track span{display:block;width:0;height:100%;background:#c49a50;transition:width .25s ease}
+    .world-english-line{margin-top:8px!important;color:#1b5874!important;font-weight:700}
+    .world-next-step{width:100%;margin-top:10px;padding:12px;border:1px solid #d5bd8c;background:#fff8e9;color:#6b5126;font-size:11px;font-weight:800;cursor:pointer}
+    .world-next-step:disabled{border-color:#e4e9eb;background:#f4f6f6;color:#98a3aa;cursor:not-allowed}
     .world-pip-button{margin-top:15px;padding:12px;border:0;background:#173c58;color:#fff;font-size:11px;font-weight:800;cursor:pointer}
     .world-pip-button:hover{background:#245d7a}
     .world-speech-note{margin:8px 0 0;color:#788994;text-align:center;font-size:10px;line-height:1.5}
