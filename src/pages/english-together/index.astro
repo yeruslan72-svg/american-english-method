@@ -141,8 +141,6 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         />
         <figcaption>CAPTAIN MILO &amp; PIP · HELLO, PIP! · PAGE 01</figcaption>
       </figure>
-      <p class="comic-audio-status" role="status" aria-live="polite">Нажмите на английскую реплику ниже, чтобы услышать её произношение.</p>
-
       <div class="hello-pip-learning-grid">
         <article class="hello-pip-card">
           <p class="together-eyebrow">01 · Say hello</p>
@@ -523,12 +521,24 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
       phrase.replaceWith(button);
     });
 
+    // Give every dialogue card its own live audio status.
+    document.querySelectorAll<HTMLElement>(".hello-pip-dialogue").forEach((card) => {
+      const status = document.createElement("p");
+      status.className = "comic-audio-status";
+      status.setAttribute("role", "status");
+      status.setAttribute("aria-live", "polite");
+      status.textContent = "Нажмите на английскую фразу, чтобы услышать произношение.";
+      card.append(status);
+    });
+
     const speechButtons = document.querySelectorAll<HTMLButtonElement>("[data-lesson-speech]");
-    const speechStatus = document.querySelector<HTMLElement>(".comic-audio-status, .lesson-speech-status");
     let activeSpeechButton: HTMLButtonElement | null = null;
 
-    function setSpeechStatus(message: string) {
-      if (speechStatus) speechStatus.textContent = message;
+    function setSpeechStatus(message: string, button: HTMLButtonElement) {
+      const dialogueStatus = button.closest(".hello-pip-dialogue")?.querySelector<HTMLElement>(".comic-audio-status");
+      const listeningStatus = button.closest(".lesson-listening")?.querySelector<HTMLElement>(".lesson-speech-status");
+      const status = dialogueStatus || listeningStatus;
+      if (status) status.textContent = message;
     }
 
     function resetSpeechButton() {
@@ -542,7 +552,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
       button.setAttribute("aria-pressed", "false");
       button.addEventListener("click", () => {
         if (!( "speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
-          setSpeechStatus("В этом браузере озвучивание не поддерживается. Попробуйте открыть страницу в другом современном браузере.");
+          setSpeechStatus("В этом браузере озвучивание не поддерживается. Попробуйте открыть страницу в другом современном браузере.", button);
           return;
         }
 
@@ -567,17 +577,17 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         activeSpeechButton = button;
         button.classList.add("is-speaking");
         button.setAttribute("aria-pressed", "true");
-        setSpeechStatus("Слушайте внимательно, затем повторите фразу.");
+        setSpeechStatus("Слушайте внимательно, затем повторите фразу.", button);
 
         utterance.onend = () => {
           if (activeSpeechButton !== button) return;
           resetSpeechButton();
-          setSpeechStatus("Готово! Нажмите на фразу ещё раз, чтобы повторить.");
+          setSpeechStatus("Готово! Нажмите на фразу ещё раз, чтобы повторить.", button);
         };
         utterance.onerror = () => {
           if (activeSpeechButton !== button) return;
           resetSpeechButton();
-          setSpeechStatus("Не удалось воспроизвести фразу. Попробуйте ещё раз.");
+          setSpeechStatus("Не удалось воспроизвести фразу. Попробуйте ещё раз.", button);
         };
 
         window.speechSynthesis.speak(utterance);
