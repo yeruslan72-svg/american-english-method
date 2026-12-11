@@ -508,7 +508,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
   </section>
 
   <script>
-    // Turn every English expression in the comic dialogue cards into a tap-to-listen line.
+    // Make each English dialogue line a keyboard-accessible tap-to-listen control.
     document.querySelectorAll<HTMLElement>(".hello-pip-dialogue p:not(.together-ru) strong").forEach((phrase) => {
       const text = phrase.textContent?.trim();
       if (!text || phrase.querySelector("button")) return;
@@ -541,14 +541,15 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     speechButtons.forEach((button) => {
       button.setAttribute("aria-pressed", "false");
       button.addEventListener("click", () => {
-        if (!("speechSynthesis" in window)) {
+        if (!( "speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") {
           setSpeechStatus("В этом браузере озвучивание не поддерживается. Попробуйте открыть страницу в другом современном браузере.");
           return;
         }
 
-        const phrase = button.dataset.lessonSpeech;
+        const phrase = button.dataset.lessonSpeech?.trim();
         if (!phrase) return;
 
+        // A new tap stops the previous line before starting the selected one.
         window.speechSynthesis.cancel();
         resetSpeechButton();
 
@@ -557,16 +558,24 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         utterance.rate = 0.88;
         utterance.pitch = 1;
 
+        // Prefer a natural US English voice when the browser provides one.
+        const voices = window.speechSynthesis.getVoices();
+        const usVoice = voices.find((voice) => /^en-US$/i.test(voice.lang))
+          || voices.find((voice) => /^en[-_]/i.test(voice.lang));
+        if (usVoice) utterance.voice = usVoice;
+
         activeSpeechButton = button;
         button.classList.add("is-speaking");
         button.setAttribute("aria-pressed", "true");
         setSpeechStatus("Слушайте внимательно, затем повторите фразу.");
 
         utterance.onend = () => {
+          if (activeSpeechButton !== button) return;
           resetSpeechButton();
           setSpeechStatus("Готово! Нажмите на фразу ещё раз, чтобы повторить.");
         };
         utterance.onerror = () => {
+          if (activeSpeechButton !== button) return;
           resetSpeechButton();
           setSpeechStatus("Не удалось воспроизвести фразу. Попробуйте ещё раз.");
         };
@@ -575,6 +584,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
       });
     });
 
+    // Stop playback when the visitor leaves this page.
     window.addEventListener("pagehide", () => {
       if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     });
