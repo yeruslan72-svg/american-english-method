@@ -375,6 +375,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
           </ol>
           <p class="lesson-note">A new word, a new adventure. Повторите слова вслух и попробуйте составить с каждым из них короткую фразу.</p>
         </div>
+      </div>
       <div class="sixth-lesson-page">
         <div class="together-first-grid">
           <div class="first-lesson-mark" aria-hidden="true"><span>06</span><small>PAGE SIX</small></div>
@@ -427,7 +428,6 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
           <p class="lesson-note">Say it naturally: в вопросе “Where does it lead?” слово does помогает задать вопрос в настоящем времени. Повторите фразу целиком, не торопясь.</p>
         </div>
       </div>
-      </div>
     </div>
   </section>
 
@@ -442,29 +442,36 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
   </section>
 
   <script>
-    const speechButtons = document.querySelectorAll("[data-lesson-speech]");
-    const speechStatus = document.querySelector(".lesson-speech-status");
-    let activeSpeechButton = null;
+    const speechButtons = document.querySelectorAll<HTMLButtonElement>("[data-lesson-speech]");
+    const speechStatus = document.querySelector<HTMLElement>(".lesson-speech-status");
+    let activeSpeechButton: HTMLButtonElement | null = null;
+
+    function setSpeechStatus(message: string) {
+      if (speechStatus) speechStatus.textContent = message;
+    }
 
     function resetSpeechButton() {
-      if (activeSpeechButton) {
-        activeSpeechButton.textContent = "▶ Listen";
-        activeSpeechButton.setAttribute("aria-pressed", "false");
-        activeSpeechButton = null;
-      }
+      if (!activeSpeechButton) return;
+      activeSpeechButton.textContent = "▶ Listen";
+      activeSpeechButton.setAttribute("aria-pressed", "false");
+      activeSpeechButton = null;
     }
 
     speechButtons.forEach((button) => {
+      button.setAttribute("aria-pressed", "false");
       button.addEventListener("click", () => {
         if (!("speechSynthesis" in window)) {
-          speechStatus.textContent = "В этом браузере озвучивание не поддерживается. Попробуйте открыть страницу в другом современном браузере.";
+          setSpeechStatus("В этом браузере озвучивание не поддерживается. Попробуйте открыть страницу в другом современном браузере.");
           return;
         }
+
+        const phrase = button.dataset.lessonSpeech;
+        if (!phrase) return;
 
         window.speechSynthesis.cancel();
         resetSpeechButton();
 
-        const utterance = new SpeechSynthesisUtterance(button.dataset.lessonSpeech);
+        const utterance = new SpeechSynthesisUtterance(phrase);
         utterance.lang = "en-US";
         utterance.rate = 0.88;
         utterance.pitch = 1;
@@ -472,15 +479,15 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         activeSpeechButton = button;
         button.textContent = "Ⅱ Playing";
         button.setAttribute("aria-pressed", "true");
-        speechStatus.textContent = "Слушайте внимательно, затем повторите фразу.";
+        setSpeechStatus("Слушайте внимательно, затем повторите фразу.");
 
         utterance.onend = () => {
           resetSpeechButton();
-          speechStatus.textContent = "Отлично! Повторите фразу самостоятельно.";
+          setSpeechStatus("Отлично! Повторите фразу самостоятельно.");
         };
         utterance.onerror = () => {
           resetSpeechButton();
-          speechStatus.textContent = "Не удалось воспроизвести фразу. Попробуйте ещё раз.";
+          setSpeechStatus("Не удалось воспроизвести фразу. Попробуйте ещё раз.");
         };
 
         window.speechSynthesis.speak(utterance);
@@ -493,6 +500,10 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
   </script>
 
   <style>
+    .fourth-lesson-page .hello-pip-comic{overflow:hidden}
+    .fourth-lesson-page .hello-pip-comic img{transform-origin:center;animation:island-camera-drift 22s ease-in-out infinite alternate}
+    @keyframes island-camera-drift{from{transform:scale(1)}to{transform:scale(1.035)}}
+    @media(prefers-reduced-motion:reduce){.fourth-lesson-page .hello-pip-comic img{animation:none}}
     .lesson-listening{max-width:920px;margin:0 auto 38px;padding:27px 30px;background:linear-gradient(135deg,#102f4c,#174f70);border-radius:8px;color:#fff;box-shadow:0 14px 34px rgba(13,39,69,.13)}
     .lesson-listening-heading{text-align:center}
     .lesson-listening-heading h3{margin:0;color:#fff;font:600 clamp(25px,3vw,32px)/1.2 "Playfair Display",serif}
