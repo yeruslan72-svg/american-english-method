@@ -101,6 +101,24 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     </div>
   </section>
 
+  <section class="voyage-map section" aria-labelledby="voyage-map-title">
+    <div class="container">
+      <div class="voyage-map-heading">
+        <p class="together-eyebrow">Captain Milo's logbook</p>
+        <h2 id="voyage-map-title">Choose your next discovery</h2>
+        <p class="together-ru">Наш маршрут уже открыт. Выберите главу и отправляйтесь дальше вместе с Майло и Пипом.</p>
+      </div>
+      <nav class="voyage-route" aria-label="Adventure chapters">
+        <a class="voyage-stop" href="#first-lesson"><span class="voyage-stop-number">01</span><span class="voyage-stop-icon" aria-hidden="true">⚓</span><strong>Hello, Pip!</strong><small>Meet the crew</small></a>
+        <a class="voyage-stop" href="#chapter-02"><span class="voyage-stop-number">02</span><span class="voyage-stop-icon" aria-hidden="true">🦜</span><strong>A Smart Parrot</strong><small>Meet Pip</small></a>
+        <a class="voyage-stop" href="#chapter-03"><span class="voyage-stop-number">03</span><span class="voyage-stop-icon" aria-hidden="true">🌊</span><strong>The Beautiful Sea</strong><small>Look around</small></a>
+        <a class="voyage-stop voyage-stop-highlight" href="#chapter-04"><span class="voyage-stop-number">04</span><span class="voyage-stop-icon" aria-hidden="true">🏝️</span><strong>Look! An Island!</strong><small>Spot the island</small></a>
+        <a class="voyage-stop" href="#chapter-05"><span class="voyage-stop-number">05</span><span class="voyage-stop-icon" aria-hidden="true">🧭</span><strong>Island Adventure</strong><small>Explore ashore</small></a>
+        <a class="voyage-stop" href="#chapter-06"><span class="voyage-stop-number">06</span><span class="voyage-stop-icon" aria-hidden="true">🗺️</span><strong>Mysterious Cave</strong><small>Follow the map</small></a>
+      </nav>
+    </div>
+  </section>
+
   <section class="together-first section" id="first-lesson">
     <div class="container">
       <div class="together-first-grid">
@@ -162,7 +180,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         </ol>
         <p class="lesson-note">A little every day is enough. Не нужно торопиться: повторите приветствия несколько раз в игре и возвращайтесь к ним завтра.</p>
       </div>
-      <div class="second-lesson-page">
+      <div class="second-lesson-page" id="chapter-02">
         <div class="together-first-grid">
           <div class="first-lesson-mark" aria-hidden="true"><span>02</span><small>PAGE TWO</small></div>
           <div class="first-lesson-copy">
@@ -207,7 +225,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         </div>
       </div>
 
-      <div class="third-lesson-page">
+      <div class="third-lesson-page" id="chapter-03">
         <div class="together-first-grid">
           <div class="first-lesson-mark" aria-hidden="true"><span>03</span><small>PAGE THREE</small></div>
           <div class="first-lesson-copy">
@@ -253,7 +271,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
         </div>
       </div>
 
-      <div class="fourth-lesson-page">
+      <div class="fourth-lesson-page" id="chapter-04">
         <div class="together-first-grid">
           <div class="first-lesson-mark" aria-hidden="true"><span>04</span><small>PAGE FOUR</small></div>
           <div class="first-lesson-copy">
@@ -324,7 +342,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
       </div>
 
 
-      <div class="fifth-lesson-page">
+      <div class="fifth-lesson-page" id="chapter-05">
         <div class="together-first-grid">
           <div class="first-lesson-mark" aria-hidden="true"><span>05</span><small>PAGE FIVE</small></div>
           <div class="first-lesson-copy">
@@ -376,7 +394,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
           <p class="lesson-note">A new word, a new adventure. Повторите слова вслух и попробуйте составить с каждым из них короткую фразу.</p>
         </div>
       </div>
-      <div class="sixth-lesson-page">
+      <div class="sixth-lesson-page" id="chapter-06">
         <div class="together-first-grid">
           <div class="first-lesson-mark" aria-hidden="true"><span>06</span><small>PAGE SIX</small></div>
           <div class="first-lesson-copy">
@@ -500,6 +518,20 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
   </script>
 
   <style>
+    .voyage-map{padding-top:46px;padding-bottom:48px;background:linear-gradient(180deg,#f3f8fa,#fff)}
+    .voyage-map-heading{text-align:center;max-width:680px;margin:0 auto 25px}
+    .voyage-map-heading h2{margin:0;color:#153653;font:600 clamp(27px,3.5vw,38px)/1.2 "Playfair Display",serif}
+    .voyage-route{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;position:relative}
+    .voyage-stop{position:relative;display:flex;min-height:150px;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:17px 9px;border:1px solid #d8e4e9;border-radius:9px;background:#fff;color:#183b55;text-align:center;text-decoration:none;box-shadow:0 6px 18px rgba(20,54,78,.05);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+    .voyage-stop:hover,.voyage-stop:focus-visible{transform:translateY(-4px);border-color:#d6a64f;box-shadow:0 12px 24px rgba(20,54,78,.12)}
+    .voyage-stop-number{position:absolute;top:9px;left:11px;color:#8aa0ad;font-size:10px;font-weight:800;letter-spacing:.1em}
+    .voyage-stop-icon{font-size:27px;line-height:1.2}
+    .voyage-stop strong{font-size:12px;line-height:1.3}
+    .voyage-stop small{color:#718593;font-size:10px}
+    .voyage-stop-highlight{border-color:#d9b96f;background:linear-gradient(145deg,#fffaf0,#fff)}
+    @media(max-width:760px){.voyage-route{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:420px){.voyage-route{grid-template-columns:repeat(2,minmax(0,1fr))}.voyage-stop{min-height:135px}}
+    @media(prefers-reduced-motion:reduce){.voyage-stop{transition:none}}
     .fourth-lesson-page .hello-pip-comic{overflow:hidden}
     .fourth-lesson-page .hello-pip-comic img{transform-origin:center;animation:island-camera-drift 22s ease-in-out infinite alternate}
     @keyframes island-camera-drift{from{transform:scale(1)}to{transform:scale(1.035)}}
