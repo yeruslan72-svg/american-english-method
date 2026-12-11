@@ -449,6 +449,51 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     </div>
   </section>
 
+
+  <section class="island-world section" id="living-world" aria-labelledby="island-world-title">
+    <div class="container">
+      <div class="island-world-heading">
+        <p class="together-eyebrow">A living adventure</p>
+        <h2 id="island-world-title">Explore the island with Captain Milo &amp; Pip</h2>
+        <p class="together-ru">Теперь это не просто страницы комикса. Исследуйте знакомые места, открывайте подсказки и шаг за шагом продвигайтесь к тайне острова.</p>
+      </div>
+      <div class="world-console">
+        <div class="world-scene-wrap">
+          <div class="world-scene" data-world-scene-wrap>
+            <img data-world-scene src="/american-english-method/images/lessons/english-first-steps/the-island-adventure.png" alt="Страница комикса The Island Adventure — островное приключение капитана Майло и Пипа." loading="lazy" />
+            <span class="world-scene-glow" aria-hidden="true"></span>
+            <span class="world-scene-label" data-world-scene-label>LOCATION 01 · THE ISLAND</span>
+          </div>
+          <div class="world-scene-tabs" role="group" aria-label="Выбрать место приключения">
+            <button type="button" class="world-tab is-active" data-world-view="island" aria-pressed="true">🏝️ Остров</button>
+            <button type="button" class="world-tab" data-world-view="cave" aria-pressed="false">🗺️ Карта и пещера</button>
+          </div>
+        </div>
+        <aside class="world-discovery-panel">
+          <p class="together-eyebrow">Captain Milo's logbook</p>
+          <h3 data-world-title>Остров ждёт исследователей</h3>
+          <p class="world-intro" data-world-copy>Выберите подсказку. Каждое открытие приближает команду к разгадке.</p>
+          <div class="world-clue-list" data-world-clues>
+            <button type="button" class="world-clue" data-world-action="shore"><span>01</span><span><strong>Берег острова</strong><small>Что скрывает берег?</small></span><b>＋</b></button>
+            <button type="button" class="world-clue" data-world-action="trail"><span>02</span><span><strong>Таинственная тропа</strong><small>Куда она ведёт?</small></span><b>＋</b></button>
+            <button type="button" class="world-clue" data-world-action="tracks"><span>03</span><span><strong>Необычные следы</strong><small>Кто прошёл здесь?</small></span><b>＋</b></button>
+          </div>
+          <div class="world-reveal" aria-live="polite">
+            <span class="world-reveal-kicker">YOUR DISCOVERY</span>
+            <p data-world-reveal>Нажмите на первую подсказку, чтобы начать исследование.</p>
+          </div>
+          <div class="world-progress">
+            <div class="world-progress-top"><span>Открытия команды</span><strong data-world-count>0 / 3</strong></div>
+            <div class="world-progress-track"><span data-world-progress></span></div>
+          </div>
+          <button type="button" class="world-pip-button" data-world-pip>🦜 Pip says: “Let's explore!”</button>
+          <p class="world-speech-note" data-world-speech-status>Пип говорит по-английски. Нажмите, чтобы услышать его реплику.</p>
+        </aside>
+      </div>
+      <p class="world-footnote">Использованы уже опубликованные страницы комикса. Иллюстрации и внешний вид героев остаются без изменений; интерактивность добавлена поверх существующих материалов.</p>
+    </div>
+  </section>
+
   <section class="together-outro">
     <div class="container">
       <p class="together-eyebrow">Every new word opens a new world</p>
@@ -515,6 +560,89 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     window.addEventListener("pagehide", () => {
       if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     });
+  </script>
+
+
+  <script>
+    const worldRoot = document.querySelector<HTMLElement>(".island-world");
+    if (worldRoot) {
+      const scene = worldRoot.querySelector<HTMLImageElement>("[data-world-scene]");
+      const sceneLabel = worldRoot.querySelector<HTMLElement>("[data-world-scene-label]");
+      const worldTitle = worldRoot.querySelector<HTMLElement>("[data-world-title]");
+      const worldCopy = worldRoot.querySelector<HTMLElement>("[data-world-copy]");
+      const reveal = worldRoot.querySelector<HTMLElement>("[data-world-reveal]");
+      const count = worldRoot.querySelector<HTMLElement>("[data-world-count]");
+      const progress = worldRoot.querySelector<HTMLElement>("[data-world-progress]");
+      const speechStatus = worldRoot.querySelector<HTMLElement>("[data-world-speech-status]");
+      const found = new Set<string>();
+      const discoveries: Record<string, { title: string; text: string; phrase: string }> = {
+        shore: { title: "Берег острова", text: "Волны принесли к берегу маленькую деревянную отметку. На ней нарисована стрелка — похоже, она указывает начало тропы.", phrase: "Look at the shore!" },
+        trail: { title: "Таинственная тропа", text: "Тропа уходит между деревьями. На старой карте есть такой же знак. Команда понимает: нужно двигаться дальше вместе.", phrase: "Let's follow the path!" },
+        tracks: { title: "Необычные следы", text: "На влажном песке видны маленькие следы. Тедди настороженно принюхивается, а Пип замечает впереди вход в скалу.", phrase: "Look! Some footprints!" }
+      };
+      const caveClues: Record<string, { title: string; text: string; phrase: string }> = {
+        shore: { title: "Символ на карте", text: "На карте повторяется знак, который команда заметила у берега. Это первая подсказка к месту сокровища.", phrase: "Look at this map!" },
+        trail: { title: "Путь к пещере", text: "Линия на карте ведёт к тёмному проходу в скале. Похоже, карта была создана именно для этого путешествия.", phrase: "Follow the path!" },
+        tracks: { title: "Тайна пещеры", text: "В глубине виден старинный знак. Команда ещё не знает, что находится за ним, но теперь у неё есть направление.", phrase: "What's inside?" }
+      };
+      let activeView: "island" | "cave" = "island";
+      const updateProgress = () => {
+        if (count) count.textContent = found.size + " / 3";
+        if (progress) progress.style.width = (found.size / 3 * 100) + "%";
+      };
+      worldRoot.querySelectorAll<HTMLButtonElement>("[data-world-view]").forEach((button) => {
+        button.addEventListener("click", () => {
+          activeView = button.dataset.worldView === "cave" ? "cave" : "island";
+          if (scene) {
+            scene.src = activeView === "cave"
+              ? "/american-english-method/images/lessons/english-first-steps/the-mysterious-cave-treasure-map.png.png"
+              : "/american-english-method/images/lessons/english-first-steps/the-island-adventure.png";
+            scene.alt = activeView === "cave"
+              ? "Страница комикса The Mysterious Cave and Treasure Map."
+              : "Страница комикса The Island Adventure.";
+          }
+          if (sceneLabel) sceneLabel.textContent = activeView === "cave" ? "LOCATION 02 · THE MYSTERIOUS CAVE" : "LOCATION 01 · THE ISLAND";
+          if (worldTitle) worldTitle.textContent = activeView === "cave" ? "Карта ведёт к пещере" : "Остров ждёт исследователей";
+          if (worldCopy) worldCopy.textContent = activeView === "cave" ? "Изучите карту и найдите три подсказки, которые помогут команде продолжить путь." : "Выберите подсказку. Каждое открытие приближает команду к разгадке.";
+          worldRoot.querySelectorAll<HTMLButtonElement>("[data-world-view]").forEach((tab) => {
+            const selected = tab === button;
+            tab.classList.toggle("is-active", selected);
+            tab.setAttribute("aria-pressed", String(selected));
+          });
+          worldRoot.querySelectorAll<HTMLButtonElement>("[data-world-action]").forEach((item) => item.classList.remove("is-found"));
+          found.clear();
+          updateProgress();
+          if (reveal) reveal.textContent = activeView === "cave" ? "Карта открыта. Найдите первую подсказку." : "Нажмите на первую подсказку, чтобы начать исследование.";
+        });
+      });
+      worldRoot.querySelectorAll<HTMLButtonElement>("[data-world-action]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const key = button.dataset.worldAction || "";
+          const clue = (activeView === "cave" ? caveClues : discoveries)[key];
+          if (!clue) return;
+          if (reveal) reveal.textContent = clue.title + " — " + clue.text;
+          button.classList.add("is-found");
+          found.add(key);
+          updateProgress();
+          button.querySelector("b")!.textContent = "✓";
+        });
+      });
+      const pipButton = worldRoot.querySelector<HTMLButtonElement>("[data-world-pip]");
+      pipButton?.addEventListener("click", () => {
+        const phrase = activeView === "cave" ? "Look at this map!" : "Let's explore!";
+        if (!("speechSynthesis" in window)) {
+          if (speechStatus) speechStatus.textContent = "Озвучивание не поддерживается этим браузером.";
+          return;
+        }
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(phrase);
+        utterance.lang = "en-US";
+        utterance.rate = 0.88;
+        utterance.onstart = () => { if (speechStatus) speechStatus.textContent = "Pip: " + phrase; };
+        utterance.onerror = () => { if (speechStatus) speechStatus.textContent = "Не удалось воспроизвести реплику. Попробуйте ещё раз."; };
+        window.speechSynthesis.speak(utterance);
+      });
+    }
   </script>
 
   <style>
@@ -623,5 +751,48 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
     .back-to-method{display:inline-block;margin-top:25px;color:#f2d18a;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
     @media(max-width:900px){.together-hero-grid{grid-template-columns:1fr;gap:28px}.together-hero-copy{max-width:700px}.together-hero-art img{max-height:none}.together-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:650px){.together-hero{padding:42px 0}.together-intro-grid,.together-first-grid,.hello-pip-learning-grid{grid-template-columns:1fr;gap:25px}.hello-vocabulary div{align-items:flex-start}.hello-vocabulary dd{max-width:55%}.together-feature-grid{grid-template-columns:1fr}.together-feature{min-height:0}.first-lesson-mark{width:145px}.first-lesson-mark span{font-size:58px}.together-outro{padding:52px 0}}
+
+    .island-world{background:linear-gradient(180deg,#edf5f7,#fffefa);padding-top:64px;padding-bottom:66px}
+    .island-world-heading{max-width:760px;margin:0 auto 30px;text-align:center}
+    .island-world-heading h2{margin:0;color:#14243a;font:600 clamp(29px,4vw,43px)/1.15 "Playfair Display",serif}
+    .island-world-heading .together-ru{color:#68727d}
+    .world-console{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(290px,.65fr);gap:18px;align-items:stretch;max-width:1120px;margin:0 auto;padding:15px;background:#fff;border:1px solid #dfe8eb;box-shadow:0 18px 48px rgba(13,39,69,.10)}
+    .world-scene-wrap{min-width:0}
+    .world-scene{position:relative;overflow:hidden;background:#d9e8ed;min-height:250px}
+    .world-scene img{display:block;width:100%;height:auto;animation:world-scene-breathe 18s ease-in-out infinite alternate}
+    .world-scene-glow{position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.16) 50%,transparent 65%);background-size:220% 100%;animation:world-light-drift 12s linear infinite}
+    .world-scene-label{position:absolute;left:13px;top:13px;padding:8px 10px;background:rgba(13,39,69,.82);color:#ffe3a0;font-size:9px;font-weight:800;letter-spacing:.14em}
+    .world-scene-tabs{display:flex;gap:8px;padding-top:10px}
+    .world-tab{flex:1;padding:12px 10px;border:1px solid #dce5eb;background:#f6f8f8;color:#28465c;font-size:12px;font-weight:800;cursor:pointer}
+    .world-tab.is-active{border-color:#c49a50;background:#173c58;color:#fff}
+    .world-discovery-panel{display:flex;flex-direction:column;padding:17px 13px 10px}
+    .world-discovery-panel h3{margin:0;color:#17334d;font:600 25px/1.2 "Playfair Display",serif}
+    .world-intro{margin:10px 0 16px;color:#68727d;font-size:12px;line-height:1.6}
+    .world-clue-list{display:grid;gap:7px}
+    .world-clue{display:grid;grid-template-columns:26px 1fr 18px;align-items:center;gap:9px;width:100%;padding:11px 9px;border:1px solid #e1e9ed;background:#f8faf9;color:#24445b;text-align:left;cursor:pointer}
+    .world-clue>span:first-child{color:#b58a43;font-size:10px;font-weight:800}
+    .world-clue strong,.world-clue small{display:block}
+    .world-clue strong{font-size:12px}
+    .world-clue small{margin-top:3px;color:#788994;font-size:10px}
+    .world-clue>b{color:#b58a43;font-size:18px}
+    .world-clue:hover,.world-clue.is-found{border-color:#c49a50;background:#fff8e9}
+    .world-reveal{min-height:104px;margin-top:12px;padding:13px;background:#f2f6f7;border-left:3px solid #c49a50}
+    .world-reveal-kicker{color:#9a783d;font-size:9px;font-weight:800;letter-spacing:.15em}
+    .world-reveal p{margin:7px 0 0;color:#435565;font-size:12px;line-height:1.65}
+    .world-progress{margin-top:14px}
+    .world-progress-top{display:flex;justify-content:space-between;color:#61717d;font-size:10px}
+    .world-progress-top strong{color:#173c58}
+    .world-progress-track{height:6px;margin-top:7px;overflow:hidden;background:#e6edf0;border-radius:20px}
+    .world-progress-track span{display:block;width:0;height:100%;background:#c49a50;transition:width .25s ease}
+    .world-pip-button{margin-top:15px;padding:12px;border:0;background:#173c58;color:#fff;font-size:11px;font-weight:800;cursor:pointer}
+    .world-pip-button:hover{background:#245d7a}
+    .world-speech-note{margin:8px 0 0;color:#788994;text-align:center;font-size:10px;line-height:1.5}
+    .world-footnote{max-width:1120px;margin:13px auto 0;color:#7a8792;font-size:10px;line-height:1.6;text-align:center}
+    @keyframes world-scene-breathe{from{transform:scale(1)}to{transform:scale(1.018)}}
+    @keyframes world-light-drift{from{background-position:180% 0}to{background-position:-80% 0}}
+    @media(max-width:850px){.world-console{grid-template-columns:1fr}.world-discovery-panel{padding:17px 8px 8px}}
+    @media(max-width:520px){.island-world{padding-top:46px;padding-bottom:48px}.world-console{padding:8px;gap:12px}.world-scene{min-height:0}.world-tab{font-size:10px;padding:11px 5px}.world-discovery-panel h3{font-size:22px}}
+    @media(prefers-reduced-motion:reduce){.world-scene img,.world-scene-glow{animation:none}.world-progress-track span{transition:none}}
+
   </style>
 </BaseLayout>
