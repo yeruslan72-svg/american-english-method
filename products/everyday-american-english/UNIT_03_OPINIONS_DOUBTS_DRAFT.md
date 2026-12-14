@@ -310,7 +310,7 @@ Use: **I guess · I'm not sure · As far as I know · I could be wrong, but · I
 1. ______ the office closes at five, but let's check the website.
 2. ______ we should call before we go.
 3. ______ whether we can finish today. We need to check the workload.
-4. ______ the delivery was sent to the wrong address.
+4. ______ I think the delivery was sent to the wrong address.
 5. Are you coming with us? — ______. What time are you leaving?
 
 #### C. Translate naturally
@@ -330,53 +330,16 @@ More than one answer may be possible.
 11. Всё зависит от обстоятельств.
 12. Судя по тому, что я слышал, компания надёжная.
 
-#### D. Make it personal
+#### D. Your turn — Make it personal
 
-Answer in English using complete sentences.
+Answer in English using complete sentences. Use your own experience rather than translating a model sentence.
 
 1. What is something you feel strongly about?
 2. When do you usually say “I'm not sure”?
 3. What information do you need before making an important decision?
 4. Describe a situation in which you understood another person's point but did not fully agree.
 
-### 8. AEM practice cycle
-
-**Practice → Response → Correction → Natural Reformulation → Recall**
-
-Example:
-
-Your first attempt:  
-“Maybe the company is good, I know this.”
-
-A clearer, more natural version might be:  
-**“As far as I know, the company is reliable.”**  
-«Насколько я знаю, компания надёжная».
-
-Why? “As far as I know” tells the listener that you're relying on the information available to you. It avoids presenting an incomplete impression as a confirmed fact.
-
-Now:
-1. Say the natural version aloud.
-2. Replace “the company” with another subject you know something about.
-3. Make a second sentence beginning “I could be wrong, but…”
-4. Try to recall both expressions tomorrow without looking.
-
-### 9. Quick recall
-
-Cover the English column and say the expression in English.
-
-| Russian prompt | English expression |
-|---|---|
-| Я думаю… | I think… |
-| Наверное… / Полагаю… | I guess… |
-| Я не уверен. | I'm not sure. |
-| Я так не думаю. | I don't think so. |
-| Насколько я знаю… | As far as I know… |
-| Насколько я могу судить… | As far as I can tell… |
-| Возможно, я ошибаюсь, но… | I could be wrong, but… |
-| Я понимаю, что ты имеешь в виду. | I see what you mean. |
-| В этом есть смысл. | That makes sense. |
-
-### 10. Answer key
+### 7. Self-correction — Answer key
 
 #### A. Choose the best expression
 
@@ -406,10 +369,53 @@ Cover the English column and say the expression in English.
 8. **I see what you mean.**
 9. **That makes sense.**
 10. **I wouldn't say that.**
-11. **It depends.**
+11. **It depends on the circumstances.**
 12. **From what I've heard, the company is reliable.**
 
 Other natural answers may also be correct if they preserve the meaning and fit the situation.
+
+### 8. Natural reformulation
+
+Your first attempt:
+
+“I think the company is good, but I'm not completely sure.”
+
+A more precise version might be:
+
+**“As far as I know, the company is reliable.”**  
+«Насколько я знаю, компания надёжная».
+
+Why? **“As far as I know”** tells the listener that you're relying on the information available to you. It avoids presenting an incomplete impression as a confirmed fact.
+
+The aim is not to sound more certain than you are. Choose wording that accurately reflects what you know.
+
+### 9. Quick recall
+
+Cover the English column and say the expression in English.
+
+| Russian prompt | English expression |
+|---|---|
+| Я думаю… | I think… |
+| Наверное… / Полагаю… | I guess… |
+| Я не уверен. | I'm not sure. |
+| Я так не думаю. | I don't think so. |
+| Насколько я знаю… | As far as I know… |
+| Насколько я могу судить… | As far as I can tell… |
+| Возможно, я ошибаюсь, но… | I could be wrong, but… |
+| Я понимаю, что ты имеешь в виду. | I see what you mean. |
+| В этом есть смысл. | That makes sense. |
+
+### 10. AEM learning cycle
+
+**Practice → Response → Correction → Natural Reformulation → Recall**
+
+Use the cycle with the expressions in this unit:
+
+1. **Practice:** choose a phrase that matches how certain you are.
+2. **Response:** give your opinion or assessment aloud.
+3. **Correction:** compare your wording with the answer key or model.
+4. **Natural Reformulation:** make the limits of your knowledge clear.
+5. **Recall:** repeat the improved response later without looking.
 
 ### 11. Lesson takeaway
 
