@@ -50,7 +50,7 @@ A useful daily session takes about 15–20 minutes. Do not try to memorize every
 
 ### B. Complete the mini-dialogues
 
-Use each expression once: **I'll give it a try · I think I can manage · I can't promise · I think I can pull it off**
+Use each expression once: **I'll give it a try · I think I can manage · I can't promise anything, but I'll try · I think I can pull it off**
 
 1. “Can you finish the presentation by Thursday?”  
    “It'll be a challenge, but ____________________.”
@@ -62,7 +62,7 @@ Use each expression once: **I'll give it a try · I think I can manage · I can'
    “Thanks, but ____________________.”
 
 4. “Can you definitely get the parts today?”  
-   “____________________, but I'll do my best.”
+   “____________________.”
 
 ### C. Build a realistic response
 
@@ -522,7 +522,7 @@ A low score is not a failure. It shows what to practise next. Repeat the relevan
 1. I think I can pull it off.
 2. I'll give it a try.
 3. I think I can manage.
-4. I can't promise.
+4. I can't promise anything, but I'll try.
 
 **C — Sample responses:**
 1. “I'd be happy to help, but I can't promise I'll have enough time today.”
