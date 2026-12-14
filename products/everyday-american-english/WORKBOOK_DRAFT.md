@@ -378,8 +378,8 @@ Write a response that declines each request but remains friendly.
    b) “Thanks for inviting me, but I can't make it.”  
    c) “I've got this.”
 
-3. You want to suggest another day.  
-   a) “Could we do another day?”  
+3. You want to suggest rescheduling.  
+   a) “Could we reschedule?”  
    b) “I don't think so, whatever.”  
    c) “I'm lost.”
 
@@ -417,8 +417,8 @@ Write a short message to a friend. You need to move a planned lunch from Wednesd
    a) “I'm running a little late.”  
    b) “I've got this.”
 
-4. You have arrived after the agreed time and want to apologize.  
-   a) “Sorry to keep you waiting.”  
+4. You are delayed and want to warn someone before the agreed time.  
+   a) “Sorry, I'm running late.”  
    b) “I'm up for it.”
 
 ### B. Complete the updates
