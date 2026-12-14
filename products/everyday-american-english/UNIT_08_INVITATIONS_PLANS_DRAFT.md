@@ -34,7 +34,7 @@
 Более мягкое и вежливое приглашение. Подходит, когда вы хотите звучать немного сдержаннее.
 
 - Would you like to join us for dinner? — Не хотели бы вы присоединиться к нам за ужином?
-- Would you like to see a movie this weekend? — Не хочешь сходить в кино на этих выходных?
+- Would you like to see a movie this weekend? — Не хотели бы вы сходить в кино на этих выходных?
 
 **3. Do you feel like + verb-ing…? — Не хочется ли тебе…?**
 
@@ -206,7 +206,9 @@
 
 - Are we still on for dinner tonight? — Наша встреча за ужином сегодня в силе?
 
-## 3. Meaning and tone — Значение и оттенки
+## 3. Meaning, tone, and natural examples — Значение, оттенки и примеры
+
+### Meaning and tone — Значение и оттенки
 
 | Выражение | Как звучит | Когда выбрать |
 |---|---|---|
@@ -220,7 +222,61 @@
 
 Не всякое приглашение требует длинной формулы. “Want to grab lunch?” — вполне естественный разговорный вариант между знакомыми.
 
-## 4. Don't mix these up — Не путайте
+### Natural examples — Естественные примеры
+
+1. What are you up to this weekend? — Какие у тебя планы на выходные?
+2. Do you feel like getting something to eat? — Не хочешь что-нибудь перекусить?
+3. Would you like to join us for dinner? — Не хотели бы вы присоединиться к нам за ужином?
+4. I'd love to, but I can't make it on Saturday. — С удовольствием, но в субботу у меня не получится.
+5. Does Friday evening work for you? — Тебе подходит вечер пятницы?
+6. We're still on for tomorrow, right? — Наша завтрашняя встреча в силе, верно?
+7. Something came up, so I'll have to reschedule. — Возникли обстоятельства, поэтому мне придётся перенести встречу.
+
+## 4. Conversation — Диалоги
+
+### Dialogue 1 — Weekend plans
+
+**Situation: Two friends are making weekend plans.**
+
+**Mike:** Hey, what are you up to this weekend?  
+**John:** Nothing special. I haven't made any plans yet.  
+**Mike:** A few of us are going to the lake on Saturday. Do you want to come along?  
+**John:** That sounds like fun! What time are you leaving?  
+**Mike:** Around nine. Does that work for you?  
+**John:** Sure. Count me in!  
+**Mike:** Great. I'll text you the details.
+
+**Перевод**
+
+**Майк:** Слушай, какие у тебя планы на выходные?  
+**Джон:** Ничего особенного. Я пока ничего не планировал.  
+**Майк:** Несколько человек собираются в субботу на озеро. Хочешь с нами?  
+**Джон:** Звучит здорово! Во сколько вы выезжаете?  
+**Майк:** Примерно в девять. Тебе подходит?  
+**Джон:** Конечно. На меня тоже рассчитывайте!  
+**Майк:** Отлично. Я напишу тебе подробности.
+
+### Dialogue 2 — Rescheduling dinner
+
+**Situation: One friend needs to change dinner plans.**
+
+**Sarah:** Hey, are we still on for dinner tonight?  
+**Lisa:** I'm sorry, something came up at work. I don't think I can make it.  
+**Sarah:** No worries. Do you want to reschedule?  
+**Lisa:** Definitely. Does Friday work for you?  
+**Sarah:** Friday works for me.  
+**Lisa:** Great. I'll text you later.
+
+**Перевод**
+
+**Сара:** Привет! Наша встреча за ужином сегодня в силе?  
+**Лиза:** Извини, на работе возникли непредвиденные обстоятельства. Думаю, сегодня у меня не получится.  
+**Сара:** Ничего страшного. Давай перенесём?  
+**Лиза:** Конечно. Тебе подходит пятница?  
+**Сара:** Пятница мне подходит.  
+**Лиза:** Отлично. Позже напишу тебе.
+
+## 5. Don't mix these up — Не путайте
 
 ### A. Do you want to…? vs. Would you like to…?
 
@@ -249,59 +305,7 @@
 - **Reschedule** — перенести на другое время или дату.
 - **Cancel** — отменить, не обязательно назначая новую дату.
 
-## 5. Natural examples — Естественные примеры
-
-1. What are you up to this weekend? — Какие у тебя планы на выходные?
-2. Do you feel like getting something to eat? — Не хочешь что-нибудь перекусить?
-3. Would you like to join us for dinner? — Не хотели бы вы присоединиться к нам за ужином?
-4. I'd love to, but I can't make it on Saturday. — С удовольствием, но в субботу у меня не получится.
-5. Does Friday evening work for you? — Тебе подходит вечер пятницы?
-6. We're still on for tomorrow, right? — Наша завтрашняя встреча в силе, верно?
-7. Something came up, so I'll have to reschedule. — Возникли обстоятельства, поэтому мне придётся перенести встречу.
-
-## 6. Mini-dialogue — Диалог
-
-**Situation: Two friends are making weekend plans.**
-
-**Mike:** Hey, what are you up to this weekend?  
-**John:** Nothing special. I haven't made any plans yet.  
-**Mike:** A few of us are going to the lake on Saturday. Do you want to come along?  
-**John:** That sounds like fun! What time are you leaving?  
-**Mike:** Around nine. Does that work for you?  
-**John:** Sure. Count me in!  
-**Mike:** Great. I'll text you the details.
-
-**Перевод**
-
-**Майк:** Слушай, какие у тебя планы на выходные?  
-**Джон:** Ничего особенного. Я пока ничего не планировал.  
-**Майк:** Несколько человек собираются в субботу на озеро. Хочешь с нами?  
-**Джон:** Звучит здорово! Во сколько вы выезжаете?  
-**Майк:** Примерно в девять. Тебе подходит?  
-**Джон:** Конечно. На меня тоже рассчитывайте!  
-**Майк:** Отлично. Я напишу тебе подробности.
-
-## 7. Another dialogue — Перенос встречи
-
-**Situation: One friend needs to change dinner plans.**
-
-**Sarah:** Hey, are we still on for dinner tonight?  
-**Lisa:** I'm sorry, something came up at work. I don't think I can make it.  
-**Sarah:** No worries. Do you want to reschedule?  
-**Lisa:** Definitely. Does Friday work for you?  
-**Sarah:** Friday works for me.  
-**Lisa:** Great. I'll text you later.
-
-**Перевод**
-
-**Сара:** Привет! Наша встреча за ужином сегодня в силе?  
-**Лиза:** Извини, на работе возникли непредвиденные обстоятельства. Думаю, сегодня у меня не получится.  
-**Сара:** Ничего страшного. Давай перенесём?  
-**Лиза:** Конечно. Тебе подходит пятница?  
-**Сара:** Пятница мне подходит.  
-**Лиза:** Отлично. Позже напишу тебе.
-
-## 8. Guided practice — Практика с опорой
+## 6. Guided practice — Практика с опорой
 
 ### Exercise 1. Choose the best expression
 
@@ -352,20 +356,7 @@
 
 Для каждого ответа выберите подходящую ситуацию: согласие, отказ, неопределённость или подтверждение времени.
 
-## 9. Your turn — Ответьте самостоятельно
-
-Представьте, что вы общаетесь с друзьями или коллегами в США.
-
-1. Пригласите знакомого выпить кофе после работы.
-2. Спросите друга, какие у него планы на выходные.
-3. Примите приглашение на ужин.
-4. Вежливо откажитесь от приглашения, потому что у вас уже есть планы.
-5. Предложите перенести встречу на пятницу.
-6. Уточните, остаётся ли завтрашняя договорённость в силе.
-
-Скажите каждую реплику вслух. Затем попробуйте передать тот же смысл другой конструкцией.
-
-## 10. Self-correction — Проверьте себя
+## 7. Self-correction — Answer key
 
 ### Answer key
 
@@ -401,7 +392,7 @@
 5. “Something came up. Can we reschedule for Friday?”
 6. “Are we still on for tomorrow?”
 
-## 11. Natural reformulation — Скажите естественнее
+## 8. Natural reformulation — Скажите естественнее
 
 Попробуйте заменить слишком прямую или неуклюжую реплику подходящей разговорной конструкцией.
 
@@ -413,7 +404,7 @@
 
 Это примеры возможных вариантов, а не единственные правильные ответы.
 
-## 12. Recall — Вспомните без подсказки
+## 9. Quick recall — Вспомните без подсказки
 
 Закройте урок и попробуйте вспомнить:
 
@@ -427,7 +418,7 @@
 
 Вернитесь к материалу после самостоятельной попытки.
 
-## 13. AEM learning cycle — Цикл обучения
+## 10. AEM learning cycle — Цикл обучения
 
 1. **Practice:** выполните упражнения и произнесите приглашения и ответы.
 2. **Response:** отвечайте без подсказки, представляя реальную ситуацию.
