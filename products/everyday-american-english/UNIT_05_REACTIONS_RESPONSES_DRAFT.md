@@ -414,7 +414,9 @@ Cover the English column and say the expression in English.
 
 Other natural answers may also be correct if they fit the situation and preserve the intended feeling.
 
-### 11. Final recall
+### 11. Lesson takeaway
+
+**Final recall**
 
 Without looking back, respond to these situations in English:
 
