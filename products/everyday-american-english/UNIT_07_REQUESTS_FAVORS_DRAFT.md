@@ -238,23 +238,23 @@
 
 1. Вы просите коллегу проверить документ:  
    a) Could you check this document?  
-   b) I don't care this document.  
-   c) Would you mind to check this document?
+   b) Could you send me this document?  
+   c) Do you mind if I check this document?
 
 2. Вы спрашиваете разрешение сесть:  
    a) Would you mind sitting here?  
    b) Do you mind if I sit here?  
-   c) Can you sit here?
+   c) Could you save this seat for me?
 
 3. Вы хотите особенно мягко попросить руководителя посмотреть отчёт:  
    a) I was wondering if you could take a look at this report.  
-   b) Give me this report.  
-   c) I don't care if you read this.
+   b) I was wondering if I could take a look at your report.  
+   c) Would you mind sending me the report?
 
 4. Человек спрашивает “Would you mind waiting?” Вы согласны:  
-   a) Yes, I mind.  
+   a) I'd rather not.  
    b) No, not at all.  
-   c) I don't care.
+   c) I'm not sure what you mean.
 
 ### Exercise 2. Complete the sentences
 
