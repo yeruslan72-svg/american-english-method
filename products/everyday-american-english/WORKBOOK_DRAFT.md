@@ -185,18 +185,18 @@ A new colleague explains a task, but the instructions are unclear. You want to a
    c) “Whatever.”
 
 2. You agree with the main point but have one reservation.  
-   a) “I see your point, but there's one thing I'm not sure about.”  
+   a) “That's a good point, but there's one thing I'm not sure about.”  
    b) “You're completely wrong.”  
    c) “No way.”
 
 3. You disagree and want to explain calmly.  
-   a) “I get what you're saying, but I look at it differently.”  
+   a) “I see it a little differently.”  
    b) “That's ridiculous.”  
    c) “I don't care.”
 
 ### B. Complete the responses
 
-Use: **I agree · I see your point · not necessarily · I'm not sure about that**
+Use: **Absolutely · I agree up to a point · not necessarily · I'm not sure about that**
 
 1. “We should always choose the cheapest option.”  
    “____________________. Sometimes a more reliable option saves money later.”
