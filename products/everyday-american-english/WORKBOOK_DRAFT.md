@@ -583,7 +583,7 @@ A: “Thanks. I'm up for learning the system, but I can't promise I'll finish ev
 
 **C — Sample responses:**
 1. “I agree that working from home can be productive, but it depends on the person and the task.”
-2. “I see your point, but I think we should check the details first.”
+2. “I see what you mean, but I think we should check the details first.”
 3. “Absolutely. It's better to deal with it before it gets bigger.”
 
 ## Unit 5
