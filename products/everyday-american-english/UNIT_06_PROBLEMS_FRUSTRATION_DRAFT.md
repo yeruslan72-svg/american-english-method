@@ -298,7 +298,7 @@ These alternatives communicate a problem without sounding like an outburst.
    - **Give me a break!** — Да брось ты! / Ну сколько можно!
    - **I need a break.** — Мне нужен перерыв.
 
-### 7. Guided practice
+### 6. Guided practice
 
 Try the tasks before checking the answer key.
 
