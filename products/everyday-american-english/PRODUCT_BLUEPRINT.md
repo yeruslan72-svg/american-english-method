@@ -58,18 +58,30 @@ The sequence is retained because it moves from expressing one's own thoughts, to
 
 ## Standard lesson template
 
-Every unit should use the same learner-friendly sequence:
+The nine source lessons were written in two slightly different editorial formats. Units 1–6 use a compact format with examples embedded in the expression notes; Units 7–9 make the examples, dialogue, self-correction, and natural reformulation more visible as separate sections. Both formats contain useful teaching material. Standardization must make the learner's journey consistent without deleting useful explanations or forcing artificial repetition.
 
-1. **Real-life situation** — a short, recognizable context.
-2. **Core expressions** — a curated set, not an unfiltered phrase dump.
-3. **Meaning and tone** — what it means, when it fits, and how formal or informal it sounds.
-4. **Natural examples** — short, plausible American English examples with accurate Russian translations.
-5. **Don't mix these up** — contrasts between expressions that learners commonly confuse.
-6. **Mini-dialogue** — one coherent conversation, with speakers and context consistent throughout.
-7. **Guided practice** — matching, choosing, completing, and translating.
-8. **Personal response** — prompts requiring the learner to create their own answer.
-9. **Self-correction** — model answers and explanations, not just an answer list.
-10. **Recall** — a short review task that brings back expressions from earlier units.
+Use this shared sequence as the editorial target:
+
+1. **Real-life situation** — a short, recognizable context and a clear communication goal.
+2. **Core expressions** — a curated set, not an unfiltered phrase dump; each active expression includes meaning, usage, tone, and a natural example.
+3. **Useful expressions to recognize** — optional recognition-only language, clearly distinguished from phrases learners are expected to use.
+4. **Meaning, tone, and common contrasts** — explain register and pragmatic nuance; include a **Don't mix these up** subsection where relevant.
+5. **Mini-dialogue(s)** — coherent conversations with consistent speakers, context, and accurate Russian translations.
+6. **Guided practice** — a balanced set of choice, completion, and translation tasks that test the unit's actual target expressions.
+7. **Your turn / Personal response** — prompts requiring the learner to create a realistic spoken or written answer.
+8. **Self-correction / Answer key** — defensible answers plus brief explanations or model responses where multiple answers are possible.
+9. **Natural reformulation** — show how to improve a learner's understandable but unnatural response; do not imply that only one wording is acceptable.
+10. **Recall** — retrieve key expressions without looking and, where appropriate, bring back language from earlier units.
+11. **AEM learning cycle and takeaway** — a concise reminder of Practice → Response → Correction → Natural Reformulation → Recall and the unit's practical outcome.
+
+### Standardization rules
+
+- Keep the lesson numbering and the three-part course structure consistent across all units.
+- Use sentence-case headings and the same English/Russian heading style throughout; do not mix all-caps unit titles with title case.
+- A section may be integrated into another when its content is already present. For example, Units 1–6 can retain natural examples inside each core-expression entry rather than repeating them in a separate examples section.
+- Do not add a section merely to satisfy a template. Add or rename a section only when it improves navigation or makes an existing learning step easier to follow.
+- Preserve the stronger self-correction and natural-reformulation work in Units 7–9, and bring the same learning function into Units 1–6 where it is currently missing or unclear.
+- Do not change the meaning, register, or target vocabulary simply to make headings look identical.
 
 ## Practice workbook
 
