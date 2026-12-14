@@ -310,7 +310,7 @@ Use the cycle with the expressions in this unit:
 4. **Natural Reformulation:** try a more natural version that keeps your meaning.
 5. **Recall:** repeat it later without looking.
 
-### 10. Lesson takeaway
+### 11. Lesson takeaway
 
 **Confidence doesn't mean knowing everything. It means being honest about what you can do, what you're willing to try, and what you can't promise.**
 
