@@ -306,28 +306,28 @@
 ### Exercise 1. Choose the best expression
 
 1. Вы хотите пригласить знакомого выпить кофе в непринуждённой обстановке:  
-   a) I can't make coffee.  
+   a) I can't make it for coffee.  
    b) Do you want to grab a coffee?  
-   c) I don't care about coffee.
+   c) I'd rather get something to eat.
 
 2. Вы спрашиваете, свободен ли человек на выходных:  
-   a) What did you do last year?  
-   b) How do you make a weekend?  
+   a) What did you do last weekend?  
+   b) Are you doing anything right now?  
    c) What are you up to this weekend? 
 
 3. Вы принимаете приглашение с энтузиазмом:  
-   a) I can't make it.  
+   a) I'm afraid I can't make it.  
    b) I'm in!  
-   c) Something came up.
+   c) Something came up, so I'll have to pass.
 
 4. Вы хотите узнать, подходит ли собеседнику пятница:  
-   a) Friday is working you?  
+   a) Do you work on Fridays?  
    b) Does Friday work for you?  
-   c) Are you work Friday?
+   c) What time does Friday start?
 
 5. Вы хотите перенести встречу на другой день:  
-   a) Count me in.  
-   b) Let's keep in touch.  
+   a) Can we confirm the meeting?  
+   b) Can we cancel the meeting?  
    c) Can we reschedule?
 
 ### Exercise 2. Complete the sentences
