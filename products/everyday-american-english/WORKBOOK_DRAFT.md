@@ -50,7 +50,7 @@ A useful daily session takes about 15–20 minutes. Do not try to memorize every
 
 ### B. Complete the mini-dialogues
 
-Use each expression once: **I'll give it a try · I can manage · I can't promise · I think I can pull it off**
+Use each expression once: **I'll give it a try · I think I can manage · I can't promise · I think I can pull it off**
 
 1. “Can you finish the presentation by Thursday?”  
    “It'll be a challenge, but ____________________.”
@@ -181,7 +181,7 @@ A new colleague explains a task, but the instructions are unclear. You want to a
 
 1. Your coworker suggests a practical idea. You agree.  
    a) “I couldn't disagree more.”  
-   b) “That makes sense to me.”  
+   b) “You're absolutely right.”  
    c) “Whatever.”
 
 2. You agree with the main point but have one reservation.  
@@ -229,15 +229,15 @@ Write a polite response to each statement. Include agreement, partial agreement,
 3. A coworker unexpectedly solves a difficult problem.  
 4. A friend tells you some surprising news.
 
-a) “That's impressive!”  
+a) “That's awesome!”  
 b) “No way! What happened?”  
 c) “I'm sorry to hear that.”  
-d) “That's great news!”
+d) “That's great!”
 
 ### B. Choose a response that fits the tone
 
 1. Your friend has had a difficult day and tells you about it.  
-   a) “That must have been frustrating.”  
+   a) “That's rough.”  
    b) “Good for you!”  
    c) “I'm up for it.”
 
@@ -255,7 +255,7 @@ d) “That's great news!”
 
 Write a suitable follow-up question or sentence after each reaction.
 
-1. “That's great news!”  
+1. “That's great!”  
 2. “I'm sorry to hear that.”  
 3. “Really? I didn't expect that.”  
 
@@ -521,7 +521,7 @@ A low score is not a failure. It shows what to practise next. Repeat the relevan
 **B:**
 1. I think I can pull it off.
 2. I'll give it a try.
-3. I can manage.
+3. I think I can manage.
 4. I can't promise.
 
 **C — Sample responses:**
@@ -588,7 +588,7 @@ A: “Thanks. I'm up for learning the system, but I can't promise I'll finish ev
 
 ## Unit 5
 
-**A:** 1 — d; 2 — c; 3 — a; 4 — b.
+**A:** 1 — a; 2 — c; 3 — d; 4 — b.
 
 **B:** 1 — a; 2 — b; 3 — a.
 
@@ -601,10 +601,10 @@ A: “Thanks. I'm up for learning the system, but I can't promise I'll finish ev
 
 **A — Suggested labels:**
 1. Mild / neutral.
-2. Mild to moderate, depending on tone.
-3. Strongly informal; context-sensitive.
+2. Mild to moderate.
+3. Strong.
 4. Potentially blunt or confrontational.
-5. Mild / neutral and suitable for many professional situations.
+5. Mild to moderate; informal.
 
 **B:** 1 — b; 2 — a; 3 — a.
 
