@@ -267,26 +267,26 @@ Write a suitable follow-up question or sentence after each reaction.
 
 Label each expression as **mild / neutral**, **strong**, or **potentially blunt / context-sensitive**.
 
-1. “That's frustrating.”
-2. “This is getting annoying.”
-3. “That sucks.”
+1. “It's a bit annoying.”
+2. “I'm getting tired of this.”
+3. “I'm fed up with this.”
 4. “Give me a break!”
-5. “I'm having trouble with this.”
+5. “It's such a pain.”
 
 ### B. Choose a suitable workplace response
 
 1. A software tool has stopped working again. You want to describe the issue professionally.  
    a) “This stupid thing is useless.”  
-   b) “I'm having trouble with the software again.”  
+   b) “The system is down again, and we're losing time.”  
    c) “Give me a break!”
 
 2. Someone has changed the plan at the last minute. You are annoyed but want to remain calm.  
-   a) “It's frustrating to have the plan change at the last minute.”  
+   a) “Last-minute changes make it difficult to plan the work.”  
    b) “That sucks, whatever.”  
    c) “I've got this.”
 
 3. A close friend tells you about a minor inconvenience. You are speaking casually.  
-   a) “That sounds frustrating.”  
+   a) “That's rough.”  
    b) “I hereby register a complaint.”  
    c) “As far as I know.”
 
