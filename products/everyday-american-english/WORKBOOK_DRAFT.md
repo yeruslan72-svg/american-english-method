@@ -389,8 +389,8 @@ Use: **Sounds good · What time works for you? · Let's play it by ear · I'm af
 
 **Alex:** “Do you want to grab coffee this weekend?”  
 **Jordan:** “____________________.”  
-**Alex:** “Saturday afternoon?”  
-**Jordan:** “____________________?”  
+**Alex:** “What time works for you?”  
+**Jordan:** “Saturday afternoon?”  
 **Alex:** “How about three?”  
 **Jordan:** “____________________. The weather might change, so we can confirm on Saturday.”  
 **Alex:** “Sure. We'll check in that morning.”
