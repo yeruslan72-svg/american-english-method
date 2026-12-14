@@ -328,7 +328,9 @@ Cover the English column and say the expression in English.
 
 Other natural answers may also be correct if they preserve the meaning and fit the situation.
 
-### 10. Final recall
+### 10. Lesson takeaway
+
+**Final recall**
 
 Without looking back, try to:
 - ask someone to repeat an explanation;
@@ -341,4 +343,4 @@ Then use at least four expressions in a short story about a time you had to unde
 
 **The key idea:** Don't use “I don't understand” for every situation. Say whether you've lost the thread, need step-by-step help, can't find a solution, or have finally understood.
 
-*Learn the language. Understand the context. Express yourself naturally.*
+**Learn the language. Understand the context. Express yourself naturally.**
