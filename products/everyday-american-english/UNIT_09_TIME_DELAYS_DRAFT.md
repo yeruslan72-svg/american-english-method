@@ -280,29 +280,29 @@
 ### Exercise 1. Choose the best expression
 
 1. Вы хотите предупредить друга, что задерживаетесь:  
-   a) I'm running late.  
-   b) I'm ahead of schedule.  
+   a) I'm ahead of schedule.  
+   b) I'm running late.  
    c) I'm right on time.
 
 2. Вы уже едете к месту встречи:  
-   a) I'm on my way.  
-   b) I'm calling it off.  
-   c) I'm behind schedule.
+   a) I'm calling it off.  
+   b) I'm behind schedule.  
+   c) I'm on my way.
 
 3. Вы хотите перенести встречу на более позднее время:  
-   a) Can we push it back?  
-   b) Can we move it up?  
-   c) Let's call it off.
+   a) Can we move it up?  
+   b) Let's call it off.  
+   c) Can we push it back?
 
 4. Вы успели на поезд буквально в последний момент:  
-   a) We made it just in time.  
-   b) We made it ahead of schedule.  
-   c) We are running late.
+   a) We made it ahead of schedule.  
+   b) We are running late.  
+   c) We made it just in time.
 
 5. Вы хотите сказать человеку, что ему не нужно спешить:  
-   a) No rush.  
-   b) How much longer?  
-   c) I'm stuck in traffic.
+   a) How much longer?  
+   b) I'm stuck in traffic.  
+   c) No rush.
 
 ### Exercise 2. Complete the sentences
 
@@ -351,11 +351,11 @@
 ### Answer key
 
 **Exercise 1**
-1. a  
-2. a  
-3. a  
-4. a  
-5. a
+1. b  
+2. c  
+3. c  
+4. c  
+5. c
 
 **Exercise 2**
 1. late  
