@@ -56,7 +56,9 @@ Use this when you feel confident and want to reassure someone that you don't nee
 
 #### 3) I'm up for it.
 
-**Meaning:** Я готов. Я не против. Я с удовольствием попробую.
+**Meaning:** Я за! Я с удовольствием! Я готов.
+
+This expresses willingness or enthusiasm. It does not mean that you have already started trying.
 
 Use this to show willingness or enthusiasm. It does **not** necessarily mean that you already have the skills to do something.
 
@@ -242,49 +244,16 @@ Translate into American English. More than one answer may be possible.
 5. Я не уверен, что смогу это сделать.
 6. Посмотрю, что смогу сделать.
 
-#### D. Make it personal
+#### D. Your turn — Make it personal
 
-Answer in English using complete sentences.
+Answer in English using complete sentences. Use your own experience rather than translating a model sentence.
 
 1. What is something new you'd be willing to try?
 2. When was the last time you had to handle a difficult task?
 3. What do you usually say when someone offers help and you don't need it?
 4. What is one thing you can't promise, but could try to do?
 
-### 7. AEM practice cycle
-
-**Practice → Response → Correction → Natural Reformulation → Recall**
-
-Example:
-
-Your first attempt:  
-“I think I can do this job.”
-
-This sentence is grammatically correct. In a conversation about taking responsibility for a task, a more natural option may be:
-
-**“Yeah, I think I can handle it.”**  
-«Да, думаю, я с этим справлюсь».
-
-Now:
-1. Say the natural version aloud.
-2. Replace “it” with a real task.
-3. Use the expression again tomorrow without looking.
-4. Compare “I can handle it” with “I've got this.”
-
-### 8. Quick recall
-
-Cover the English column and say the expression in English.
-
-| Russian prompt | English expression |
-|---|---|
-| Думаю, я с этим справлюсь. | I think I can handle it. |
-| Я справлюсь. Всё под контролем. | I've got this. |
-| Я готов / я за. | I'm up for it. |
-| Думаю, я смогу это осуществить. | I think I can pull it off. |
-| Я попробую. | I'll give it a try. |
-| Посмотрю, что смогу сделать. | I'll see what I can do. |
-
-### 9. Answer key
+### 7. Self-correction — Answer key
 
 **A. Choose the best expression:** 1 — b; 2 — a; 3 — b; 4 — a; 5 — a.
 
@@ -302,6 +271,44 @@ Cover the English column and say the expression in English.
 4. It won't be easy, but I think I can pull it off.
 5. I'm not sure I can do it.
 6. I'll see what I can do.
+
+### 8. Natural reformulation
+
+Your first attempt:
+
+“I think I can do this job.”
+
+This sentence is grammatically correct. In a conversation about taking responsibility for a task, a more natural option may be:
+
+**“Yeah, I think I can handle it.”**  
+«Да, думаю, я с этим справлюсь».
+
+The goal is not to replace every correct sentence with one fixed phrase. It is to choose wording that fits the situation, your level of confidence, and the tone you want.
+
+### 9. Quick recall
+
+Cover the English column and say the expression in English.
+
+| Russian prompt | English expression |
+|---|---|
+| Думаю, я с этим справлюсь. | I think I can handle it. |
+| Я справлюсь. Всё под контролем. | I've got this. |
+| Я готов / я за. | I'm up for it. |
+| Думаю, я смогу это осуществить. | I think I can pull it off. |
+| Я попробую. | I'll give it a try. |
+| Посмотрю, что смогу сделать. | I'll see what I can do. |
+
+### 10. AEM learning cycle
+
+**Practice → Response → Correction → Natural Reformulation → Recall**
+
+Use the cycle with the expressions in this unit:
+
+1. **Practice:** choose an expression for a real situation.
+2. **Response:** say your own sentence aloud.
+3. **Correction:** compare it with the answer key or model response.
+4. **Natural Reformulation:** try a more natural version that keeps your meaning.
+5. **Recall:** repeat it later without looking.
 
 ### 10. Lesson takeaway
 
