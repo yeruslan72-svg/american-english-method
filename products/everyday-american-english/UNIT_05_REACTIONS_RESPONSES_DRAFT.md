@@ -267,7 +267,7 @@ Use it when someone's reaction or decision seems understandable to you.
    - **Good for you!** can be warm, but can also sound sarcastic with the wrong tone.
    - **I'm happy for you!** makes your positive feeling clearer.
 
-### 7. Guided practice
+### 6. Guided practice
 
 Try the tasks before checking the answer key.
 
