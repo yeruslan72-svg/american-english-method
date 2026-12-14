@@ -333,7 +333,7 @@ Your first attempt:
 “I understand you, but no.”
 
 A more natural response could be:  
-**“I see what you mean, but I see it a little differently.”**  
+**“I see what you mean, but I look at it a little differently.”**  
 «Я понимаю, что ты имеешь в виду, но смотрю на это немного иначе».
 
 Why? “I understand you” can mean that you understand the person or their words. “I see what you mean” is a natural conversational way to acknowledge their point before presenting a different view.
