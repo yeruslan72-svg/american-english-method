@@ -576,10 +576,10 @@ A: “Thanks. I'm up for learning the system, but I can't promise I'll finish ev
 **A:** 1 — b; 2 — a; 3 — a.
 
 **B:**
-1. I see your point.
+1. I agree up to a point.
 2. I'm not sure about that.
 3. Not necessarily.
-4. I agree.
+4. Absolutely.
 
 **C — Sample responses:**
 1. “I agree that working from home can be productive, but it depends on the person and the task.”
@@ -593,7 +593,7 @@ A: “Thanks. I'm up for learning the system, but I can't promise I'll finish ev
 **B:** 1 — a; 2 — b; 3 — a.
 
 **C — Sample follow-ups:**
-1. “That's great news! When do you start?”
+1. “That's great! When do you start?”
 2. “I'm sorry to hear that. Is there anything I can do?”
 3. “Really? What happened?”
 
@@ -616,9 +616,9 @@ A: “Thanks. I'm up for learning the system, but I can't promise I'll finish ev
 ## Checkpoint 2
 
 **A — Sample completion:**
-- “That's frustrating.”
-- “I see your point.”
-- “That makes sense.”
+- “That's rough.”
+- “I see what you mean.”
+- “Absolutely.”
 
 Other natural answers may fit. The conversation should acknowledge the problem, respond to the explanation, and suggest a practical next step.
 
