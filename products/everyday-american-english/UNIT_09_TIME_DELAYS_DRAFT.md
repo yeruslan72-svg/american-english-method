@@ -285,14 +285,14 @@
    c) I'm right on time.
 
 2. Вы уже едете к месту встречи:  
-   a) I'm calling it off.  
+   a) I'm on my way.  
    b) I'm behind schedule.  
-   c) I'm on my way.
+   c) I'm calling it off.
 
 3. Вы хотите перенести встречу на более позднее время:  
-   a) Can we move it up?  
-   b) Let's call it off.  
-   c) Can we push it back?
+   a) Let's call it off.  
+   b) Can we push it back?  
+   c) Can we move it up?
 
 4. Вы успели на поезд буквально в последний момент:  
    a) We made it ahead of schedule.  
@@ -300,9 +300,9 @@
    c) We made it just in time.
 
 5. Вы хотите сказать человеку, что ему не нужно спешить:  
-   a) How much longer?  
-   b) I'm stuck in traffic.  
-   c) No rush.
+   a) No rush.  
+   b) How much longer?  
+   c) I'm stuck in traffic.
 
 ### Exercise 2. Complete the sentences
 
@@ -352,10 +352,10 @@
 
 **Exercise 1**
 1. b  
-2. c  
-3. c  
+2. a  
+3. b  
 4. c  
-5. c
+5. a
 
 **Exercise 2**
 1. late  
