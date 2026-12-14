@@ -314,54 +314,16 @@ More than one answer may be possible.
 11. Не обязательно. Всё зависит от обстоятельств.
 12. Я смотрю на это немного иначе.
 
-#### D. Make it personal
+#### D. Your turn — Make it personal
 
-Answer in English using complete sentences.
+Answer in English using complete sentences. Use your own experience rather than translating a model sentence.
 
 1. What is one opinion you feel strongly about?
 2. When is it important to acknowledge someone else's good point?
 3. How do you usually disagree with a friend or coworker?
 4. Describe a situation in which you agreed with part of an idea but not all of it.
 
-### 8. AEM practice cycle
-
-**Practice → Response → Correction → Natural Reformulation → Recall**
-
-Example:
-
-Your first attempt:  
-“I understand you, but no.”
-
-A more natural response could be:  
-**“I see what you mean, but I look at it a little differently.”**  
-«Я понимаю, что ты имеешь в виду, но смотрю на это немного иначе».
-
-Why? “I understand you” can mean that you understand the person or their words. “I see what you mean” is a natural conversational way to acknowledge their point before presenting a different view.
-
-Now:
-1. Say the natural version aloud.
-2. Add one reason for your different opinion.
-3. Try the same response with “I agree up to a point, but…”
-4. Recall both versions tomorrow without looking.
-
-### 9. Quick recall
-
-Cover the English column and say the expression in English.
-
-| Russian prompt | English expression |
-|---|---|
-| Абсолютно! | Absolutely! |
-| Именно! | Exactly! |
-| Ты совершенно прав. | You're absolutely right. |
-| Полностью согласен. | I couldn't agree more. |
-| Хорошее замечание. | That's a good point. |
-| Я понимаю, что ты имеешь в виду. | I see what you mean. |
-| Справедливо. | Fair enough. |
-| Не совсем. | Not really. |
-| Я не уверен насчёт этого. | I'm not so sure about that. |
-| Я бы не стал так далеко заходить. | I wouldn't go that far. |
-
-### 10. Answer key
+### 7. Self-correction — Answer key
 
 #### A. Choose the best expression
 
@@ -395,6 +357,50 @@ Cover the English column and say the expression in English.
 12. **I see it a little differently.**
 
 Other natural answers may also be correct if they preserve the meaning and fit the situation.
+
+### 8. Natural reformulation
+
+Your first attempt:
+
+“I understand you, but no.”
+
+A more natural response could be:
+
+**“I see what you mean, but I have a different take on it.”**  
+«Я понимаю, что ты имеешь в виду, но у меня немного другой взгляд на это».
+
+Why? **“I see what you mean”** acknowledges the other person's point. **“I have a different take on it”** introduces your own view without rejecting the person or sounding unnecessarily blunt.
+
+The aim is to disagree with the idea respectfully, not to dismiss the person.
+
+### 9. Quick recall
+
+Cover the English column and say the expression in English.
+
+| Russian prompt | English expression |
+|---|---|
+| Абсолютно! | Absolutely! |
+| Именно! | Exactly! |
+| Ты совершенно прав. | You're absolutely right. |
+| Полностью согласен. | I couldn't agree more. |
+| Хорошее замечание. | That's a good point. |
+| Я понимаю, что ты имеешь в виду. | I see what you mean. |
+| Справедливо. | Fair enough. |
+| Не совсем. | Not really. |
+| Я не уверен насчёт этого. | I'm not so sure about that. |
+| Я бы не стал так далеко заходить. | I wouldn't go that far. |
+
+### 10. AEM learning cycle
+
+**Practice → Response → Correction → Natural Reformulation → Recall**
+
+Use the cycle with the expressions in this unit:
+
+1. **Practice:** decide whether you agree fully, partly, or not at all.
+2. **Response:** acknowledge the other person's point and give your view.
+3. **Correction:** compare your wording with the answer key or model.
+4. **Natural Reformulation:** make your disagreement clearer and more tactful.
+5. **Recall:** repeat the improved response later without looking.
 
 ### 11. Lesson takeaway
 
