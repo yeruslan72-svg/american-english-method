@@ -385,7 +385,7 @@ Write a response that declines each request but remains friendly.
 
 ### B. Complete the planning dialogue
 
-Use: **Sounds good · What time works for you? · Let's play it by ear · I'm afraid I can't make it**
+Use each expression once: **Sounds good · Let's play it by ear**
 
 **Alex:** “Do you want to grab coffee this weekend?”  
 **Jordan:** “____________________.”  
@@ -646,7 +646,6 @@ Other natural answers may fit. The conversation should acknowledge the problem, 
 
 **B:**
 - “Sounds good.”
-- “What time works for you?”
 - “Let's play it by ear.”
 
 **C — Sample message:**
