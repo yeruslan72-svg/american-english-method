@@ -56,6 +56,21 @@ The nine lessons cover a coherent set of everyday communication functions. They 
 
 The sequence is retained because it moves from expressing one's own thoughts, to responding to others, to managing practical interactions.
 
+## Visual identity and page design
+
+The course must visibly use the existing American English Method emblem: the eagle against the American flag. This is a required brand element, not an optional decoration.
+
+- **Official emblem asset:** `public/images/branding/aem-eagle.jpg`. Reuse this exact artwork throughout the product; do not substitute a newly generated eagle, flag, or unrelated stock image.
+- **Learner's Book cover:** show the emblem prominently near the top, with the full course title, `Everyday American English`, clearly readable.
+- **Practice Workbook cover:** use the same emblem, title treatment, and palette so both books are unmistakably one product family.
+- **Interior page header:** place a compact but clearly visible version of the emblem at the left of the header on every page, alongside the `American English Method` name. Do not rely on a text-only brand name as a substitute for the emblem.
+- **Interior page footer:** include the course or workbook title and page number. Keep the footer restrained so it does not compete with the lesson.
+- **Palette:** deep navy as the main brand color; gold for rules and highlights; white/light neutral backgrounds for readability; restrained red accents for selected labels or emphasis.
+- **Learner's Book:** use consistent expression panels, English/Russian meaning pairs, usage notes, dialogues, and occasional learning-tip callouts.
+- **Practice Workbook:** retain the same header, emblem, palette, typography, and section labels, while providing generous blank space for written answers.
+- **Legibility:** the emblem must remain recognizable at its compact header size. If the original artwork becomes unclear when reduced, use a larger header mark rather than removing it.
+- **Approval gate:** prepare a genuinely viewable two-page sample—one Learner's Book page and one Workbook page—with the emblem visibly rendered. Do not treat HTML source code or a text-only specification as an approved visual sample. Apply the system to all nine units only after the sample has been visually reviewed.
+
 ## Standard lesson template
 
 The nine source lessons were written in two slightly different editorial formats. Units 1–6 use a compact format with examples embedded in the expression notes; Units 7–9 make the examples, dialogue, self-correction, and natural reformulation more visible as separate sections. Both formats contain useful teaching material. Standardization must make the learner's journey consistent without deleting useful explanations or forcing artificial repetition.
