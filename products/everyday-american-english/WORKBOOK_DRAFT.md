@@ -99,7 +99,7 @@ Each response below is understandable but not the most natural choice for the co
    B: “I am confused with the numbers.”
 
 3. A: “Do you understand why the delivery was delayed?”  
-   B: “Now I understand about it.”
+   B: “Now I understand.”
 
 ### C. What would you say?
 
