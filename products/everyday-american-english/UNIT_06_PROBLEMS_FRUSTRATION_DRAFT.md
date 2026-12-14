@@ -223,29 +223,7 @@ This can mean that you are stopping an activity or refusing to continue dealing 
 — Ты собираешься продолжать спорить?  
 — Нет. Я больше не собираюсь спорить.
 
-### 4. Choose the right level of frustration
-
-The scale below is approximate. Tone, context, and the relationship between speakers can change how strong a phrase sounds.
-
-| Expression | Approximate strength | Main idea |
-|---|---|---|
-| It's a bit annoying. | Mild | Немного раздражает. |
-| I'm getting tired of this. | Moderate | Начинает надоедать. |
-| It's getting on my nerves. | Moderate | Действует на нервы. |
-| I'm fed up with this. | Strong | Окончательно надоело. |
-| I'm sick of this. | Strong | Мне это уже осточертело. |
-| I can't stand this. | Strong | Я этого не выношу. |
-| I can't take it anymore. | Very strong | Больше не могу этого терпеть. |
-
-**Practical tip:** If you are speaking to a manager, customer, or someone you don't know well, a calmer sentence is often more effective:
-
-- **I'm concerned about these repeated delays.**
-- **We need to find a way to prevent this from happening again.**
-- **This situation isn't working. Can we discuss a solution?**
-
-These alternatives communicate a problem without sounding like an outburst.
-
-### 5. Conversation — Here We Go Again!
+### 4. Conversation — Here We Go Again!
 
 **Situation:** Two coworkers are dealing with a recurring problem at work.
 
@@ -271,7 +249,7 @@ These alternatives communicate a problem without sounding like an outburst.
 **Джордан:** Мы не можем продолжать работать так. Что-то должно измениться.  
 **Майк:** Абсолютно. Давай поговорим с руководителем.
 
-### 6. Don't mix these up
+### 5. Don't mix these up
 
 | Expression | What it communicates |
 |---|---|
@@ -283,6 +261,28 @@ These alternatives communicate a problem without sounding like an outburst.
 | **I can't stand this.** | You strongly dislike or cannot tolerate it. |
 | **I can't take it anymore.** | You feel you have reached your limit. |
 | **I'm done with this.** | You are stopping or refusing to continue. |
+
+#### Choose the right level of frustration
+
+The scale below is approximate. Tone, context, and the relationship between speakers can change how strong a phrase sounds.
+
+| Expression | Approximate strength | Main idea |
+|---|---|---|
+| It's a bit annoying. | Mild | Немного раздражает. |
+| I'm getting tired of this. | Moderate | Начинает надоедать. |
+| It's getting on my nerves. | Moderate | Действует на нервы. |
+| I'm fed up with this. | Strong | Окончательно надоело. |
+| I'm sick of this. | Strong | Мне это уже осточертело. |
+| I can't stand this. | Strong | Я этого не выношу. |
+| I can't take it anymore. | Very strong | Больше не могу этого терпеть. |
+
+**Practical tip:** If you are speaking to a manager, customer, or someone you don't know well, a calmer sentence is often more effective:
+
+- **I'm concerned about these repeated delays.**
+- **We need to find a way to prevent this from happening again.**
+- **This situation isn't working. Can we discuss a solution?**
+
+These alternatives communicate a problem without sounding like an outburst.
 
 **Three important distinctions**
 
@@ -356,62 +356,16 @@ More than one answer may be possible.
 11. Заполнять все эти документы — настоящая морока.
 12. С меня хватит. Я больше не собираюсь спорить.
 
-#### D. Make it personal
+#### D. Your turn — Make it personal
 
-Answer in English using complete sentences.
+Answer in English using complete sentences. Use examples from your own everyday life.
 
 1. What everyday problem gets on your nerves?
 2. What do you say when the same problem happens again?
 3. Describe something that is a real pain to deal with.
 4. What is one situation in which you would say, “Something has to change”?
 
-### 8. AEM practice cycle
-
-**Practice → Response → Correction → Natural Reformulation → Recall**
-
-Example:
-
-Your first attempt:  
-“I'm tired from this waiting.”
-
-A more natural response:  
-**“I'm getting tired of waiting.”**  
-«Мне уже начинает надоедать ожидание».
-
-Why? When you mean that an activity is becoming frustrating, use **get tired of + noun / -ing form**:
-- tired of the delays
-- tired of waiting
-- tired of hearing the same excuse
-
-Now try a stronger version:
-**“I'm fed up with waiting.”**  
-«Мне уже окончательно надоело ждать».
-
-Notice the difference in strength.
-
-1. Say both versions aloud.
-2. Describe the same problem first mildly, then more strongly.
-3. Add a sentence suggesting a solution.
-4. Recall the expressions tomorrow without looking.
-
-### 9. Quick recall
-
-Cover the English column and say the expression in English.
-
-| Russian prompt | English expression |
-|---|---|
-| Ну вот, опять! | Here we go again! |
-| Мне это начинает надоедать. | I'm getting tired of this. |
-| Мне это окончательно надоело. | I'm fed up with this. |
-| Это действует мне на нервы. | It's getting on my nerves. |
-| Это сводит меня с ума. | It's driving me crazy. |
-| Да брось ты! | Give me a break! |
-| И что такого? | What's the big deal? |
-| Это уже становится нелепым. | This is getting ridiculous. |
-| Я больше не могу этого терпеть. | I can't take it anymore. |
-| Что-то должно измениться. | Something has to change. |
-
-### 10. Answer key
+### 7. Self-correction — Answer key
 
 #### A. Choose the best expression
 
@@ -445,6 +399,60 @@ Cover the English column and say the expression in English.
 12. **I'm done. I'm not arguing anymore.**
 
 Other natural answers may also be correct if they fit the situation and preserve the intended meaning.
+
+### 8. Natural reformulation
+
+Your first attempt:
+
+“I'm tired from this waiting.”
+
+A more natural response:
+
+**“I'm getting tired of waiting.”**  
+«Мне уже начинает надоедать ожидание».
+
+Why? When you mean that an activity is becoming frustrating, use **get tired of + noun / -ing form**:
+- tired of the delays
+- tired of waiting
+- tired of hearing the same excuse
+
+A stronger version:
+
+**“I'm fed up with waiting.”**  
+«Мне уже окончательно надоело ждать».
+
+Notice the difference in intensity: **getting tired of** describes growing frustration; **fed up with** expresses a much stronger feeling.
+
+Try saying both versions aloud, then add a sentence explaining what needs to change.
+
+### 9. Quick recall
+
+Cover the English column and say the expression in English.
+
+| Russian prompt | English expression |
+|---|---|
+| Ну вот, опять! | Here we go again! |
+| Мне это начинает надоедать. | I'm getting tired of this. |
+| Мне это окончательно надоело. | I'm fed up with this. |
+| Это действует мне на нервы. | It's getting on my nerves. |
+| Это сводит меня с ума. | It's driving me crazy. |
+| Да брось ты! | Give me a break! |
+| И что такого? | What's the big deal? |
+| Это уже становится нелепым. | This is getting ridiculous. |
+| Я больше не могу этого терпеть. | I can't take it anymore. |
+| Что-то должно измениться. | Something has to change. |
+
+### 10. AEM learning cycle
+
+**Practice → Response → Correction → Natural Reformulation → Recall**
+
+Use the cycle to move from a complaint to a clear, useful response:
+
+1. **Practice:** describe the problem and how strongly it affects you.
+2. **Response:** choose language that fits the situation and listener.
+3. **Correction:** check the grammar, meaning, and level of intensity.
+4. **Natural Reformulation:** make the complaint clear without making it unnecessarily aggressive.
+5. **Recall:** repeat the improved response later without looking.
 
 ### 11. Lesson takeaway
 
