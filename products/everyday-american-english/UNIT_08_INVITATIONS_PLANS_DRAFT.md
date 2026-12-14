@@ -306,29 +306,29 @@
 ### Exercise 1. Choose the best expression
 
 1. Вы хотите пригласить знакомого выпить кофе в непринуждённой обстановке:  
-   a) Do you want to grab a coffee?  
-   b) I can't make coffee.  
+   a) I can't make coffee.  
+   b) Do you want to grab a coffee?  
    c) I don't care about coffee.
 
 2. Вы спрашиваете, свободен ли человек на выходных:  
-   a) What are you up to this weekend?  
-   b) What did you do last year?  
-   c) How do you make a weekend?
+   a) What did you do last year?  
+   b) How do you make a weekend?  
+   c) What are you up to this weekend? 
 
 3. Вы принимаете приглашение с энтузиазмом:  
-   a) I'm in!  
-   b) I can't make it.  
+   a) I can't make it.  
+   b) I'm in!  
    c) Something came up.
 
 4. Вы хотите узнать, подходит ли собеседнику пятница:  
-   a) Does Friday work for you?  
-   b) Friday is working you?  
+   a) Friday is working you?  
+   b) Does Friday work for you?  
    c) Are you work Friday?
 
 5. Вы хотите перенести встречу на другой день:  
-   a) Can we reschedule?  
-   b) Count me in.  
-   c) Let's keep in touch.
+   a) Count me in.  
+   b) Let's keep in touch.  
+   c) Can we reschedule?
 
 ### Exercise 2. Complete the sentences
 
@@ -370,11 +370,11 @@
 ### Answer key
 
 **Exercise 1**
-1. a  
-2. a  
-3. a  
-4. a  
-5. a
+1. b  
+2. c  
+3. b  
+4. b  
+5. c
 
 **Exercise 2**
 1. going  
