@@ -252,52 +252,16 @@ More than one answer may be possible.
 7. Теперь всё прояснилось.  
 8. А, теперь понятно!
 
-#### D. Make it personal
+#### D. Your turn — Make it personal
 
-Answer in English using complete sentences.
+Answer in English using complete sentences. Use your own experience rather than translating a model sentence.
 
 1. What kind of instructions are difficult for you to follow?
 2. What do you usually say when you need someone to explain something again?
 3. Describe a time when two pieces of information didn't match.
 4. What helps you understand a complicated process?
 
-### 7. AEM practice cycle
-
-**Practice → Response → Correction → Natural Reformulation → Recall**
-
-Example:
-
-Your first attempt:  
-“Please explain me this process.”
-
-A more natural version is:  
-**“Could you walk me through this process?”**  
-«Не мог бы ты объяснить мне этот процесс по порядку?»
-
-Why? In English, we say **explain something to someone**, but **walk someone through something**. The second expression is especially useful when you need step-by-step guidance.
-
-Now:
-1. Say the natural version aloud.
-2. Replace “this process” with a real task or procedure.
-3. Ask the question without looking at the model tomorrow.
-4. Later, recall the difference between “go over it again” and “walk me through it.”
-
-### 8. Quick recall
-
-Cover the English column and say the expression in English.
-
-| Russian prompt | English expression |
-|---|---|
-| Я потерял нить. | I'm lost. |
-| Не мог бы ты ещё раз это объяснить? | Could you go over that again? |
-| Объясни мне всё по порядку. | Could you walk me through it? |
-| Я никак не могу разобраться. | I can't figure it out. |
-| Что-то не сходится. | Something doesn't add up. |
-| Слишком много информации сразу. | It's a lot to take in. |
-| Теперь всё прояснилось. | That clears things up. |
-| Теперь всё понятно. | Now it makes sense. |
-
-### 9. Answer key
+### 7. Self-correction — Answer key
 
 #### A. Choose the best expression
 
@@ -328,7 +292,49 @@ Cover the English column and say the expression in English.
 
 Other natural answers may also be correct if they preserve the meaning and fit the situation.
 
-### 10. Lesson takeaway
+### 8. Natural reformulation
+
+Your first attempt:
+
+“Please explain me this process.”
+
+A more natural version is:
+
+**“Could you walk me through this process?”**  
+«Не мог бы ты объяснить мне этот процесс по порядку?»
+
+Why? In English, we say **explain something to someone**, but **walk someone through something**. The second expression is especially useful when you need step-by-step guidance.
+
+The aim is to make your meaning clear and natural—not to memorize one sentence as the only correct option.
+
+### 9. Quick recall
+
+Cover the English column and say the expression in English.
+
+| Russian prompt | English expression |
+|---|---|
+| Я потерял нить. | I'm lost. |
+| Не мог бы ты ещё раз это объяснить? | Could you go over that again? |
+| Объясни мне всё по порядку. | Could you walk me through it? |
+| Я никак не могу разобраться. | I can't figure it out. |
+| Что-то не сходится. | Something doesn't add up. |
+| Слишком много информации сразу. | It's a lot to take in. |
+| Теперь всё прояснилось. | That clears things up. |
+| Теперь всё понятно. | Now it makes sense. |
+
+### 10. AEM learning cycle
+
+**Practice → Response → Correction → Natural Reformulation → Recall**
+
+Use the cycle with the expressions in this unit:
+
+1. **Practice:** choose an expression for a real moment of confusion.
+2. **Response:** ask your question or explain the problem aloud.
+3. **Correction:** compare your wording with the answer key or model.
+4. **Natural Reformulation:** try a clearer, more natural version.
+5. **Recall:** repeat it later without looking.
+
+### 11. Lesson takeaway
 
 **Final recall**
 
