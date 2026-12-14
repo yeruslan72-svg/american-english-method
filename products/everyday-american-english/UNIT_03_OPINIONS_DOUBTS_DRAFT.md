@@ -210,7 +210,7 @@ This is a way to disagree with someone's wording or conclusion. It can sound cal
 — Ты собираешься принять эту работу?  
 — Зависит от графика и зарплаты.
 
-### 4. Regional expression — I reckon…
+#### Regional expression — I reckon…
 
 **Meaning:** Полагаю… / Думаю… / Считаю…
 
@@ -228,7 +228,7 @@ This is a way to disagree with someone's wording or conclusion. It can sound cal
 
 For a neutral, widely understood American style, use “I think.” Learn “I reckon” so you can recognize it and use it if it suits the voice you want.
 
-### 5. Conversation — What Do You Think?
+### 4. Conversation — What Do You Think?
 
 **Situation:** Two friends are discussing a job opportunity.
 
@@ -256,7 +256,7 @@ For a neutral, widely understood American style, use “I think.” Learn “I r
 **Майк:** Именно. Прежде чем принимать решение, нам стоит задать ещё несколько вопросов.  
 **Джордан:** Логично. Давай сначала узнаем побольше.
 
-### 6. Don't mix these up
+### 5. Don't mix these up
 
 | Expression | Main idea |
 |---|---|
@@ -272,7 +272,7 @@ For a neutral, widely understood American style, use “I think.” Learn “I r
 
 **Remember:** “I see what you mean” does not mean “I agree.” You can understand someone's reasoning and still have a different opinion. Unit 4 focuses on agreement and disagreement.
 
-### 7. Guided practice
+### 6. Guided practice
 
 Try each task before checking the answer key.
 
