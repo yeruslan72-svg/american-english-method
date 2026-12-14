@@ -116,24 +116,24 @@ Write a natural response.
 ### A. Choose the phrase that best matches the meaning
 
 1. You are sharing information that you believe is correct, but it may be incomplete.  
-   a) As far as I know…  
-   b) I've got this.  
+   a) I've got this.  
+   b) As far as I know…  
    c) That sucks.
 
 2. You understand someone's reasoning but have not necessarily agreed.  
-   a) I see what you mean.  
-   b) I reckon you're wrong.  
-   c) I'm lost.
+   a) I reckon you're wrong.  
+   b) I'm lost.  
+   c) I see what you mean.
 
 3. You want to introduce a cautious suggestion.  
-   a) I could be wrong, but…  
-   b) I can handle it.  
-   c) Here we go.
+   a) I can handle it.  
+   b) Here we go.  
+   c) I could be wrong, but…
 
 4. You are drawing a conclusion from what you can observe.  
-   a) As far as I can tell…  
-   b) I'm up for it.  
-   c) Give me a break.
+   a) Give me a break.  
+   b) As far as I can tell…  
+   c) I'm up for it.
 
 ### B. Add a natural ending
 
@@ -201,8 +201,8 @@ Use: **I agree · I see your point · not necessarily · I'm not sure about that
 1. “We should always choose the cheapest option.”  
    “____________________. Sometimes a more reliable option saves money later.”
 
-2. “So you think the new schedule is better?”  
-   “I ____________________. It may work for some people, but not everyone.”
+2. “Do you think the new schedule is better?”  
+   “____________________. It may work for some people, but not everyone.”
 
 3. “This delay means the whole project will fail.”  
    “____________________. We may still be able to catch up.”
@@ -545,7 +545,7 @@ A low score is not a failure. It shows what to practise next. Repeat the relevan
 
 ## Unit 3
 
-**A:** 1 — a; 2 — a; 3 — a; 4 — a.
+**A:** 1 — b; 2 — c; 3 — c; 4 — b.
 
 **B:** Open answers. Check that the ending is grammatical and fits the level of certainty introduced by the opening phrase.
 
