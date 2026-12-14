@@ -170,7 +170,9 @@
 - “You finally showed up!” — “Well, better late than never.”  
   — «Ну наконец-то ты появился!» — «Что ж, лучше поздно, чем никогда».
 
-## 3. Meaning and tone — Значение и оттенки
+## 3. Meaning, tone, and natural examples — Значение, оттенки и примеры
+
+### Meaning and tone — Значение и оттенки
 
 | Выражение | Как звучит | Когда выбрать |
 |---|---|---|
@@ -184,7 +186,62 @@
 
 Не сообщайте «I'm on my way», если вы ещё не отправились и не собираетесь ехать прямо сейчас. Лучше честно сказать: “I'll leave in a few minutes.”
 
-## 4. Don't mix these up — Не путайте
+### Natural examples — Естественные примеры
+
+1. Sorry, I'm running about ten minutes late. — Извини, я опаздываю примерно на десять минут.
+2. I got held up at work. — Меня задержали на работе.
+3. I'm on my way. I'll be there soon. — Я уже в пути. Скоро буду.
+4. I'm almost there. — Я уже почти на месте.
+5. Traffic is backed up near the bridge. — Возле моста пробка.
+6. No rush. Take your time. — Не к спеху. Не торопись.
+7. Can we push the meeting back to 2:30? — Можем перенести встречу на 2:30?
+8. We made it just in time. — Мы успели в самый последний момент.
+
+## 4. Conversation — Диалоги
+
+### Dialogue 1 — Running late
+
+**Situation: Two friends are meeting at a coffee shop.**
+
+**Mike:** Hey, where are you? I'm already here.  
+**John:** Sorry, I'm running late. I'm stuck in traffic.  
+**Mike:** No worries. How much longer?  
+**John:** About fifteen minutes. I'm on my way.  
+**Mike:** All right. Drive safely.  
+**John:** Thanks. I'll text you when I'm close.  
+**Mike:** Sounds good. See you soon!
+
+**Перевод**
+
+**Майк:** Привет, ты где? Я уже здесь.  
+**Джон:** Извини, я задерживаюсь. Застрял в пробке.  
+**Майк:** Ничего страшного. Ещё сколько?  
+**Джон:** Примерно пятнадцать минут. Я уже в пути.  
+**Майк:** Хорошо. Езжай осторожно.  
+**Джон:** Спасибо. Напишу тебе, когда буду рядом.  
+**Майк:** Договорились. До скорого!
+
+### Dialogue 2 — Rescheduling a meeting
+
+**Situation: A coworker needs to move a meeting.**
+
+**Sarah:** Hey, can we push our meeting back by half an hour?  
+**David:** Sure. What time works for you?  
+**Sarah:** Would 2:30 work?  
+**David:** That's fine with me.  
+**Sarah:** Great. Sorry for the change.  
+**David:** No problem. See you then.
+
+**Перевод**
+
+**Сара:** Слушай, можем перенести нашу встречу на полчаса позже?  
+**Дэвид:** Конечно. Какое время тебе подходит?  
+**Сара:** В 2:30 подойдёт?  
+**Дэвид:** Меня устраивает.  
+**Сара:** Отлично. Извини за изменение планов.  
+**Дэвид:** Без проблем. До встречи.
+
+## 5. Don't mix these up — Не путайте
 
 ### A. I'm running late vs. I'm late
 
@@ -222,60 +279,7 @@
 - **Reschedule** — перенести на другую дату или время.
 - **Call it off** — отменить мероприятие или договорённость.
 
-## 5. Natural examples — Естественные примеры
-
-1. Sorry, I'm running about ten minutes late. — Извини, я опаздываю примерно на десять минут.
-2. I got held up at work. — Меня задержали на работе.
-3. I'm on my way. I'll be there soon. — Я уже в пути. Скоро буду.
-4. I'm almost there. — Я уже почти на месте.
-5. Traffic is backed up near the bridge. — Возле моста пробка.
-6. No rush. Take your time. — Не к спеху. Не торопись.
-7. Can we push the meeting back to 2:30? — Можем перенести встречу на 2:30?
-8. We made it just in time. — Мы успели в самый последний момент.
-
-## 6. Mini-dialogue — Друг опаздывает
-
-**Situation: Two friends are meeting at a coffee shop.**
-
-**Mike:** Hey, where are you? I'm already here.  
-**John:** Sorry, I'm running late. I'm stuck in traffic.  
-**Mike:** No worries. How much longer?  
-**John:** About fifteen minutes. I'm on my way.  
-**Mike:** All right. Take your time.  
-**John:** Thanks. I'll text you when I'm close.  
-**Mike:** Sounds good. See you soon!
-
-**Перевод**
-
-**Майк:** Привет, ты где? Я уже здесь.  
-**Джон:** Извини, я задерживаюсь. Застрял в пробке.  
-**Майк:** Ничего страшного. Ещё сколько?  
-**Джон:** Примерно пятнадцать минут. Я уже в пути.  
-**Майк:** Хорошо. Не торопись.  
-**Джон:** Спасибо. Напишу тебе, когда буду рядом.  
-**Майк:** Договорились. До скорого!
-
-## 7. Another dialogue — Перенос времени встречи
-
-**Situation: A coworker needs to move a meeting.**
-
-**Sarah:** Hey, can we push our meeting back by half an hour?  
-**David:** Sure. What time works for you?  
-**Sarah:** Would 2:30 work?  
-**David:** That's fine with me.  
-**Sarah:** Great. Sorry for the change.  
-**David:** No problem. See you then.
-
-**Перевод**
-
-**Сара:** Слушай, можем перенести нашу встречу на полчаса позже?  
-**Дэвид:** Конечно. Какое время тебе подходит?  
-**Сара:** В 2:30 подойдёт?  
-**Дэвид:** Меня устраивает.  
-**Сара:** Отлично. Извини за изменение планов.  
-**Дэвид:** Без проблем. До встречи.
-
-## 8. Guided practice — Практика с опорой
+## 6. Guided practice — Практика с опорой
 
 ### Exercise 1. Choose the best expression
 
@@ -333,7 +337,7 @@
    b) Приходи немедленно.  
    c) Ты уже опоздал.
 
-## 9. Your turn — Ответьте самостоятельно
+### Your turn — Make it personal / Ответьте самостоятельно
 
 Представьте, что вы общаетесь с другом или коллегой в США.
 
@@ -346,7 +350,7 @@
 
 Сначала ответьте без подсказки. Затем произнесите каждую мысль ещё раз, используя другую конструкцию.
 
-## 10. Self-correction — Проверьте себя
+## 7. Self-correction — Answer key
 
 ### Answer key
 
@@ -382,7 +386,7 @@
 
 Это возможные варианты, а не единственные правильные ответы. Главное — передать смысл ясно и естественно.
 
-## 11. Natural reformulation — Скажите естественнее
+## 8. Natural reformulation — Скажите естественнее
 
 Попробуйте заменить дословные или слишком формальные фразы разговорными выражениями.
 
@@ -394,7 +398,7 @@
 
 Повторите каждую пару вслух и придумайте собственный пример.
 
-## 12. Recall — Вспомните без подсказки
+## 9. Quick recall — Вспомните без подсказки
 
 Закройте урок и попробуйте вспомнить:
 
@@ -409,7 +413,7 @@
 
 Вернитесь к разделу 2 только после самостоятельной попытки.
 
-## 13. AEM learning cycle — Цикл обучения
+## 10. AEM learning cycle — Цикл обучения
 
 1. **Practice:** выполните упражнения и произнесите сообщения об опоздании.
 2. **Response:** отвечайте самостоятельно, не открывая ключи.
