@@ -160,7 +160,7 @@
 
 Вы пока не обещаете, что просьба будет выполнена.
 
-## 3. Meaning and tone — Значение и оттенки
+## 3. Meaning, tone, and natural examples — Значение, оттенки и примеры
 
 | Выражение | Как звучит | Когда выбрать |
 |---|---|---|
@@ -173,7 +173,39 @@
 
 Не нужно превращать каждую просьбу в длинную конструкцию. Между коллегами “Can you send me the file?” часто звучит совершенно нормально. Вежливость создаётся не только грамматикой: помогают спокойная интонация, контекст, “please” и благодарность.
 
-## 4. Don't mix these up — Не путайте
+### Natural examples — Естественные примеры
+
+1. Could you send me the updated schedule when you get a chance? — Не мог бы ты прислать мне обновлённое расписание, когда будет возможность?
+2. Do you mind if I make a quick call? — Ты не против, если я быстро позвоню?
+3. I was wondering if you could explain this part again. — Я хотел спросить, не могли бы вы ещё раз объяснить эту часть.
+4. Need a hand carrying those bags? — Помочь донести эти сумки?
+5. I'd be happy to help. — С удовольствием помогу.
+6. Just a moment, please. I'll check that for you. — Одну минуту, пожалуйста. Я это проверю.
+7. I'd appreciate it if you could let me know by Friday. — Буду признателен, если вы сообщите мне до пятницы.
+
+## 4. Conversation — A coworker needs help
+
+**Situation: A coworker needs help with a report.**
+
+**Daniel:** Hey, could I ask you a favor?  
+**Chris:** Sure. What's up?  
+**Daniel:** I was wondering if you could take a look at this report before I send it.  
+**Chris:** Of course. Give me a minute to finish this email.  
+**Daniel:** No problem. I really appreciate it.  
+**Chris:** Happy to help.
+
+**Перевод**
+
+**Дэниел:** Слушай, можно попросить тебя об одолжении?  
+**Крис:** Конечно. Что такое?  
+**Дэниел:** Я хотел спросить, не мог бы ты взглянуть на этот отчёт, прежде чем я его отправлю.  
+**Крис:** Конечно. Дай мне минуту закончить это письмо.  
+**Дэниел:** Без проблем. Я очень ценю твою помощь.  
+**Крис:** Рад помочь.
+
+Обратите внимание: “What's up?” здесь означает «Что такое? / Что случилось?» в непринуждённом разговоре, а не буквальное «Что наверху?».
+
+## 5. Don't mix these up — Не путайте
 
 ### A. Would you mind doing…? vs. Do you mind if I do…?
 
@@ -198,39 +230,7 @@
 
 Вторая фраза звучит как более конкретное обещание взять задачу на себя.
 
-## 5. Natural examples — Естественные примеры
-
-1. Could you send me the updated schedule when you get a chance? — Не мог бы ты прислать мне обновлённое расписание, когда будет возможность?
-2. Do you mind if I make a quick call? — Ты не против, если я быстро позвоню?
-3. I was wondering if you could explain this part again. — Я хотел спросить, не могли бы вы ещё раз объяснить эту часть.
-4. Need a hand carrying those bags? — Помочь донести эти сумки?
-5. I'd be happy to help. — С удовольствием помогу.
-6. Just a moment, please. I'll check that for you. — Одну минуту, пожалуйста. Я это проверю.
-7. I'd appreciate it if you could let me know by Friday. — Буду признателен, если вы сообщите мне до пятницы.
-
-## 6. Mini-dialogue — Диалог
-
-**Situation: A coworker needs help with a report.**
-
-**Daniel:** Hey, could I ask you a favor?  
-**Chris:** Sure. What's up?  
-**Daniel:** I was wondering if you could take a look at this report before I send it.  
-**Chris:** Of course. Give me a minute to finish this email.  
-**Daniel:** No problem. I really appreciate it.  
-**Chris:** Happy to help.
-
-**Перевод**
-
-**Дэниел:** Слушай, можно попросить тебя об одолжении?  
-**Крис:** Конечно. Что такое?  
-**Дэниел:** Я хотел спросить, не мог бы ты взглянуть на этот отчёт, прежде чем я его отправлю.  
-**Крис:** Конечно. Дай мне минуту закончить это письмо.  
-**Дэниел:** Без проблем. Я очень ценю твою помощь.  
-**Крис:** Рад помочь.
-
-Обратите внимание: “What's up?” здесь означает «Что такое? / Что случилось?» в непринуждённом разговоре, а не буквальное «Что наверху?».
-
-## 7. Guided practice — Практика с опорой
+## 6. Guided practice — Практика с опорой
 
 ### Exercise 1. Choose the best expression
 
@@ -278,7 +278,7 @@
 
 Используйте конструкции “Could you…?”, “Would you mind…?” или “I was wondering if you could…”.
 
-## 8. Your turn — Ответьте самостоятельно
+### D. Your turn — Ответьте самостоятельно
 
 Не переводите дословно. Представьте реальную ситуацию и ответьте так, как могли бы сказать в США.
 
@@ -290,7 +290,7 @@
 
 Сначала произнесите ответ вслух без подсказки. Затем сравните его с выражениями урока и попробуйте сказать ту же мысль по-другому.
 
-## 9. Self-correction — Проверьте себя
+## 7. Self-correction — Answer key
 
 ### Answer key
 
@@ -324,7 +324,7 @@
 4. I'd love to, but I'm tied up today. / Sorry, I can't today.
 5. Just a moment, please. Let me check.
 
-## 10. Natural reformulation — Скажите естественнее
+## 8. Natural reformulation — Скажите естественнее
 
 Прочитайте каждую пару. Вторая реплика — не единственно правильный вариант, а пример более естественной формулировки для указанной ситуации.
 
@@ -335,7 +335,7 @@
 
 Ваша задача — научиться менять формулировку в зависимости от ситуации, а не просто заменять одно слово другим.
 
-## 11. Recall — Вспомните без подсказки
+## 9. Quick recall — Вспомните без подсказки
 
 Закройте учебный материал и попробуйте вспомнить:
 
@@ -348,7 +348,7 @@
 
 Вернитесь к разделу 2 только после самостоятельной попытки.
 
-## 12. AEM learning cycle — Цикл обучения
+## 10. AEM learning cycle — Цикл обучения
 
 1. **Practice:** выполните упражнения и произнесите свои ответы.
 2. **Response:** сначала ответьте самостоятельно, не открывая ключи.
@@ -356,7 +356,7 @@
 4. **Natural Reformulation:** повторите мысль другой, более подходящей для ситуации фразой.
 5. **Recall:** на следующий день восстановите основные конструкции по памяти.
 
-### Lesson takeaway
+## 11. Lesson takeaway
 
 **A natural request is clear, considerate, and appropriate to the situation.**
 
