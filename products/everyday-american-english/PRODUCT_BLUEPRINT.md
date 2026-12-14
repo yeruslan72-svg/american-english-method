@@ -58,6 +58,8 @@ The sequence is retained because it moves from expressing one's own thoughts, to
 
 ## Visual identity and page design
 
+![Official American English Method emblem — eagle over the American flag](https://raw.githubusercontent.com/yeruslan72-svg/american-english-method/feature/everyday-american-english-product/public/images/branding/aem-eagle.jpg)
+
 The course must visibly use the existing American English Method emblem: the eagle against the American flag. This is a required brand element, not an optional decoration.
 
 - **Official emblem asset:** `public/images/branding/aem-eagle.jpg`. Reuse this exact artwork throughout the product; do not substitute a newly generated eagle, flag, or unrelated stock image.
