@@ -185,22 +185,7 @@ Use it when someone's reaction or decision seems understandable to you.
 - **I bet!** — Ещё бы! / Могу себе представить! Shows that you can imagine or understand what the other person experienced.
 - **You don't say!** — Да что ты! / Вот как! Depending on intonation, it can show surprise or even sound sarcastic. Use carefully.
 
-### 4. Match the response to the emotion
-
-| Situation | A natural response |
-|---|---|
-| A friend got a new job. | That's awesome! / I'm so happy for you! |
-| Someone shares unexpected news. | Seriously? / Oh, wow! |
-| A friend lost their wallet. | That's too bad. |
-| Someone tells you about a serious problem. | I'm sorry to hear that. |
-| A difficult problem has finally been solved. | What a relief! |
-| A friend describes an exhausting week. | That's rough. |
-| Someone reaches an important goal. | Good for you! |
-| Someone refuses an unreasonable request. | I don't blame you. |
-
-**Remember:** A short, relevant response is usually better than a long phrase that doesn't fit the emotion.
-
-### 5. Conversation — Good News and Bad News
+### 4. Conversation — Good News and Bad News
 
 **Situation:** Two friends meet after work and share their news.
 
@@ -238,7 +223,7 @@ Use it when someone's reaction or decision seems understandable to you.
 **Джордан:** Ну, по крайней мере, я получил новую работу.  
 **Майк:** Это точно. Вот что действительно важно. Молодец!
 
-### 6. Don't mix these up
+### 5. Don't mix these up
 
 | Expression | Meaning and nuance |
 |---|---|
@@ -252,6 +237,21 @@ Use it when someone's reaction or decision seems understandable to you.
 | **You're kidding!** | Expresses disbelief or surprise. |
 | **Seriously?** | Asks whether something is really true; intonation changes the feeling. |
 | **What a relief!** | Expresses relief after a worry or problem has passed. |
+
+#### Match the response to the emotion
+
+| Situation | A natural response |
+|---|---|
+| A friend got a new job. | That's awesome! / I'm so happy for you! |
+| Someone shares unexpected news. | Seriously? / Oh, wow! |
+| A friend lost their wallet. | That's too bad. |
+| Someone tells you about a serious problem. | I'm sorry to hear that. |
+| A difficult problem has finally been solved. | What a relief! |
+| A friend describes an exhausting week. | That's rough. |
+| Someone reaches an important goal. | Good for you! |
+| Someone refuses an unreasonable request. | I don't blame you. |
+
+**Remember:** A short, relevant response is usually better than a long phrase that doesn't fit the emotion.
 
 **Three important distinctions**
 
@@ -325,61 +325,16 @@ More than one answer may be possible.
 11. Слава богу, всё закончилось хорошо!
 12. Должно быть, это было непросто.
 
-#### D. Make it personal
+#### D. Your turn — Make it personal
 
-Answer in English using complete sentences.
+Answer in English using complete sentences. Use your own experience and reactions, not just memorized model answers.
 
 1. What is some good news you would be excited to share?
 2. What would you say to a friend who had a difficult week?
 3. Describe a time when you felt relieved.
 4. What kind of situation would make you say, “I don't blame you”?
 
-### 8. AEM practice cycle
-
-**Practice → Response → Correction → Natural Reformulation → Recall**
-
-Example:
-
-Your first attempt:  
-“I'm sorry for your bad news.”
-
-A more natural response:  
-**“I'm sorry to hear that.”**  
-«Мне жаль это слышать».
-
-Why? In English, **I'm sorry to hear that** is a conventional expression of sympathy. It doesn't mean you caused the problem or are apologizing for it.
-
-Try another:
-- Situation: Your friend has finally solved a stressful problem.
-- First response: “Good, problem finished.”
-- Natural response: **“What a relief! I'm glad it's all worked out.”**
-
-Now:
-1. Say the natural responses aloud.
-2. Change the situation and use the same expressions again.
-3. Record or write five short responses to imaginary news.
-4. Come back tomorrow and recall the phrases without looking.
-
-### 9. Quick recall
-
-Cover the English column and say the expression in English.
-
-| Russian prompt | English expression |
-|---|---|
-| Да ладно! Не может быть! | No way! |
-| Ты шутишь? | You're kidding! |
-| Серьёзно? | Seriously? |
-| Вот это здорово! | That's awesome! |
-| Здорово! / Отлично! | That's great! |
-| Какая жалость! | What a shame! |
-| Очень жаль. | That's too bad. |
-| Вот досада! (неформально) | That sucks. |
-| Молодец! / Рад за тебя! | Good for you! |
-| Я тебя не виню. | I don't blame you. |
-| Мне жаль это слышать. | I'm sorry to hear that. |
-| Какое облегчение! | What a relief! |
-
-### 10. Answer key
+### 7. Self-correction — Answer key
 
 #### A. Choose the best response
 
@@ -413,6 +368,57 @@ Cover the English column and say the expression in English.
 12. **That must have been rough.**
 
 Other natural answers may also be correct if they fit the situation and preserve the intended feeling.
+
+### 8. Natural reformulation
+
+Your first attempt:
+
+“I'm sorry for your bad news.”
+
+A more natural response:
+
+**“I'm sorry to hear that.”**  
+«Мне жаль это слышать».
+
+Why? **“I'm sorry to hear that”** is a conventional expression of sympathy. It doesn't mean you caused the problem or are apologizing for it.
+
+Try another:
+- Situation: Your friend has finally solved a stressful problem.
+- First response: “Good, problem finished.”
+- Natural response: **“What a relief! I'm glad it's all worked out.”**
+
+Notice how the natural response recognizes the emotion and sounds complete in conversation.
+
+### 9. Quick recall
+
+Cover the English column and say the expression in English.
+
+| Russian prompt | English expression |
+|---|---|
+| Да ладно! Не может быть! | No way! |
+| Ты шутишь? | You're kidding! |
+| Серьёзно? | Seriously? |
+| Вот это здорово! | That's awesome! |
+| Здорово! / Отлично! | That's great! |
+| Какая жалость! | What a shame! |
+| Очень жаль. | That's too bad. |
+| Вот досада! (неформально) | That sucks. |
+| Молодец! / Рад за тебя! | Good for you! |
+| Я тебя не виню. | I don't blame you. |
+| Мне жаль это слышать. | I'm sorry to hear that. |
+| Какое облегчение! | What a relief! |
+
+### 10. AEM learning cycle
+
+**Practice → Response → Correction → Natural Reformulation → Recall**
+
+Work through the expressions in a real or imagined exchange:
+
+1. **Practice:** identify the emotion behind the news.
+2. **Response:** choose a phrase that fits the situation and relationship.
+3. **Correction:** check whether your phrase sounds natural and appropriate.
+4. **Natural Reformulation:** improve the wording without changing your intended feeling.
+5. **Recall:** repeat the response later without looking.
 
 ### 11. Lesson takeaway
 
