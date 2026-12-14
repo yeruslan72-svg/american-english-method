@@ -411,7 +411,9 @@ Cover the English column and say the expression in English.
 
 Other natural answers may also be correct if they preserve the meaning and fit the situation.
 
-### 11. Final recall
+### 11. Lesson takeaway
+
+**Final recall**
 
 Without looking back, try to:
 - give a neutral opinion;
