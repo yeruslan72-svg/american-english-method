@@ -348,12 +348,11 @@ Choose the best option for a polite request to a coworker.
 
 ### B. Complete the exchange
 
-Use: **Would you mind · Could you · No problem · I'd be happy to**
+Use each expression once: **Would you mind · Could you · No problem**
 
 1. “____________________ taking a look at this?”  
 2. “Sure. ____________________ send me the latest version first?”  
-3. “Of course. I'll send it now.”  
-4. “Thanks for your help.” — “____________________.”
+3. “Thanks for your help.” — “____________________.”
 
 ### C. Say no politely
 
@@ -635,9 +634,6 @@ Other natural answers may fit. The conversation should acknowledge the problem, 
 1. Would you mind
 2. Could you
 3. No problem
-4. I'd be happy to
-
-Note: In item 3, “Of course. I'll send it now” is the response to the request; item 4 is the reply to thanks. The expressions should be used in the order that makes the exchange natural.
 
 **C — Sample responses:**
 1. “I'd love to help, but I'm working tomorrow. Could we do it another day?”
