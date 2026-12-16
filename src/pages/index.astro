@@ -28,6 +28,22 @@ const directions = [
     <div class="container"><p class="hero-photo-credit">Photo: <a href="https://www.pexels.com/photo/friends-enjoying-coffee-and-conversing-at-a-cafe-36729758/" target="_blank" rel="noopener noreferrer">Vitaly Gariev / Pexels</a></p></div>
   </section>
 
+  <section class="western-poster-section" aria-labelledby="western-poster-title">
+    <div class="western-poster-inner">
+      <div class="western-poster-heading">
+        <p class="western-poster-eyebrow">Discover the spirit of American English</p>
+        <h2 id="western-poster-title">Learn American English. Speak Naturally.</h2>
+        <p>Explore the language, culture, and everyday conversations of the United States.</p>
+        <p class="western-poster-ru">Откройте для себя американский английский, культуру и живое повседневное общение.</p>
+      </div>
+      <a class="western-poster-link" href="/american-english-method/learn/everyday-expressions/" aria-label="Explore American English Method learning materials">
+        <img src="/american-english-method/images/branding/aem-western-poster.png" alt="American English Method — a cowgirl riding a black horse above the Grand Canyon, with the message Learn American English. Speak Naturally." loading="lazy" />
+      </a>
+      <a class="western-poster-cta" href="#directions">Explore the learning directions <span aria-hidden="true">↗</span></a>
+      <p class="western-poster-cta-ru">Перейти к направлениям обучения</p>
+    </div>
+  </section>
+
   <section class="section" id="method">
     <div class="container">
       <div class="section-heading">
@@ -163,6 +179,20 @@ const directions = [
     </div>
   </section>
   <style>
+
+    .western-poster-section{padding:76px 24px 82px;background:linear-gradient(180deg,#101f35 0%,#172b47 100%);color:#fff;text-align:center}
+    .western-poster-inner{width:min(100%,1040px);margin:0 auto}
+    .western-poster-heading{max-width:760px;margin:0 auto 30px}
+    .western-poster-eyebrow{margin:0 0 12px;color:#d7b56d;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+    .western-poster-heading h2{margin:0 0 14px;color:#fff;font:600 clamp(28px,4vw,42px) "Playfair Display",serif;line-height:1.15}
+    .western-poster-heading>p:not(.western-poster-eyebrow){margin:8px 0;color:#e5eaf1;font-size:15px;line-height:1.7}
+    .western-poster-heading .western-poster-ru{color:#c6d0dc;font-size:14px}
+    .western-poster-link{display:block;width:min(100%,820px);margin:0 auto;border:1px solid rgba(215,181,109,.65);box-shadow:0 22px 55px rgba(0,0,0,.32);overflow:hidden}
+    .western-poster-link img{display:block;width:100%;height:auto}
+    .western-poster-cta{display:inline-flex;align-items:center;gap:12px;margin:28px auto 0;padding:13px 22px;border:1px solid #d7b56d;color:#f5e4bd;font-size:12px;font-weight:700;letter-spacing:.08em;text-decoration:none;text-transform:uppercase;transition:background .2s,color .2s}
+    .western-poster-cta:hover{background:#d7b56d;color:#14243a}
+    .western-poster-cta-ru{margin:10px 0 0;color:#c6d0dc;font-size:12px}
+    @media(max-width:600px){.western-poster-section{padding:52px 16px 58px}.western-poster-heading{margin-bottom:22px}.western-poster-link{border-radius:2px}.western-poster-cta{font-size:10px;padding:12px 15px}}
     .direction-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;background:transparent;border:0}
     .direction-card{display:flex;flex-direction:column;padding:0 0 24px;min-height:100%;overflow:hidden;border:1px solid var(--line);background:var(--white);transition:transform .2s ease,box-shadow .2s ease}
     .direction-card:hover{transform:translateY(-3px);background:var(--white);box-shadow:0 12px 28px rgba(13,25,41,.10)}
