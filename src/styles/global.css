@@ -156,3 +156,121 @@ img { display: block; max-width: 100%; }
   .method-steps-ru { line-height: 1.8; }
   .main-nav { align-items: flex-start; }
 }
+
+
+/* AEM signature navigation — refined navy, ivory and antique gold. */
+.site-header {
+  position: relative;
+  z-index: 20;
+  background: linear-gradient(112deg, #0b1727 0%, #142940 62%, #1b3047 100%);
+  border-bottom: 2px solid #b89552;
+  box-shadow: 0 7px 24px rgba(8, 18, 31, .16);
+}
+.header-inner {
+  min-height: 112px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  gap: 24px;
+}
+.brand { gap: 13px; }
+.brand-emblem {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 2px solid #c5a568;
+  box-shadow: 0 0 0 4px rgba(197,165,104,.12), 0 5px 15px rgba(0,0,0,.24);
+}
+.brand-name {
+  display: block;
+  max-width: 190px;
+  color: #f0dfbd;
+  font: 600 19px/1.12 "Playfair Display", Georgia, serif;
+  letter-spacing: .025em;
+}
+.brand-name::after {
+  content: "LEARN · PRACTICE · SPEAK";
+  display: block;
+  margin-top: 8px;
+  color: #c5a568;
+  font: 700 8px/1.2 "DM Sans", sans-serif;
+  letter-spacing: .19em;
+}
+.main-nav {
+  max-width: 790px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  color: #f0e8d9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .055em;
+}
+.main-nav a {
+  min-height: 34px;
+  justify-content: center;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  color: #eee5d5;
+  text-transform: uppercase;
+  transition: color .18s ease, background .18s ease, border-color .18s ease;
+}
+.main-nav a:hover, .main-nav a:focus-visible {
+  color: #f5dfb2;
+  background: rgba(197,165,104,.11);
+  border-color: rgba(197,165,104,.48);
+}
+.main-nav a small {
+  color: #b7c1cc;
+  font-size: 9px;
+  letter-spacing: .02em;
+  text-transform: none;
+}
+.main-nav a:hover small { color: #f0d7a4; }
+.main-nav a[href$="/account/"] {
+  padding: 9px 13px;
+  color: #17263a;
+  background: linear-gradient(135deg, #e1c58f, #b89552);
+  border: 1px solid #e6cd9d;
+  font-weight: 800;
+}
+.main-nav a[href$="/account/"]:hover {
+  color: #101d2d;
+  background: #f0d9aa;
+}
+.watch-intro {
+  min-height: 34px;
+  padding: 7px 11px;
+  border: 1px solid rgba(197,165,104,.68);
+  border-radius: 3px;
+  color: #e8d4ad;
+  background: rgba(255,255,255,.035);
+  font: 700 10px/1.2 "DM Sans", sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  transition: background .18s ease, color .18s ease;
+}
+.watch-intro:hover, .watch-intro:focus-visible {
+  background: #c5a568;
+  color: #14243a;
+}
+.header-note {
+  display: none;
+}
+@media (max-width: 980px) {
+  .header-inner { align-items: flex-start; flex-direction: column; gap: 14px; padding-top: 14px; padding-bottom: 16px; }
+  .main-nav { max-width: none; justify-content: flex-start; }
+}
+@media (max-width: 600px) {
+  .brand-emblem { width: 60px; height: 60px; }
+  .brand-name { font-size: 17px; }
+  .main-nav { gap: 6px; }
+  .main-nav a { min-height: 32px; padding: 7px 8px; font-size: 10px; }
+  .main-nav a small { font-size: 8px; }
+  .watch-intro { min-height: 32px; font-size: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .main-nav a, .watch-intro { transition: none; }
+}
